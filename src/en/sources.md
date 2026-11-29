@@ -27,6 +27,14 @@ This site only treats the following as official. Fan wikis, videos, and third-pa
 - [Patch notes, November 17, 2026](https://store.steampowered.com/news/app/4262460/view/1849458702693254)
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 
+Pre-launch posts (before the November 4, 2026 Early Access launch; later patches may have changed details):
+
+- [ROB RUN: Gameplay Overview](https://store.steampowered.com/news/app/4262460/view/1844115010491502) (September 17, 2026)
+- [ROB RUN: Global Map](https://store.steampowered.com/news/app/4262460/view/1844751498222037) (September 24, 2026)
+- [Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1845383656385404) (October 2, 2026)
+- [ROB RUN: Base Management](https://store.steampowered.com/news/app/4262460/view/1846651706680688) (October 16, 2026)
+- [Playtest News](https://store.steampowered.com/news/app/4262460/view/1847920302245290) (November 1, 2026)
+
 A full list is on the [Steam news page for the game](https://store.steampowered.com/news/app/4262460).
 
 ## Help Center articles used in v1
@@ -53,4 +61,7 @@ A full list is on the [Steam news page for the game](https://store.steampowered.
 - [How do I contact support and find official communities?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1381-how-do-i-contact-support-and-find-official-communities/)
 - [How to invite a friend to a party if it says they are on another server?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1382-how-to-invite-a-friend-to-a-party-if-it-says-they-are-on-another-server/)
 - [Error: Failed to load il2cpp](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1386-error-failed-to-load-il2cpp/)
-- Other articles in [Troubleshooting and Support](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/) (red screen, voice chat, mouse-related FPS drops)
+- [What should I do if my FPS drops drastically when moving the mouse?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1383-what-should-i-do-if-my-fps-drops-drastically-when-moving-the-mouse/)
+- [What should I do if the screen turns red?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/)
+- [What should I do if voice chat is not working?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/)
+- Other articles in [Troubleshooting and Support](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/)

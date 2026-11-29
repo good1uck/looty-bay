@@ -29,6 +29,14 @@ permalink: /zh/sources/
 - [2026 年 11 月 17 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849458702693254)
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 
+上线前的公告（2026 年 11 月 4 日抢先体验上线之前发布；后续补丁可能已改变细节）：
+
+- [ROB RUN: Gameplay Overview](https://store.steampowered.com/news/app/4262460/view/1844115010491502)（2026 年 9 月 17 日）
+- [ROB RUN: Global Map](https://store.steampowered.com/news/app/4262460/view/1844751498222037)（2026 年 9 月 24 日）
+- [Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1845383656385404)（2026 年 10 月 2 日）
+- [ROB RUN: Base Management](https://store.steampowered.com/news/app/4262460/view/1846651706680688)（2026 年 10 月 16 日）
+- [Playtest News](https://store.steampowered.com/news/app/4262460/view/1847920302245290)（2026 年 11 月 1 日）
+
 完整列表见游戏的 [Steam 新闻页](https://store.steampowered.com/news/app/4262460)。
 
 ## 第一版用到的帮助中心条目
@@ -55,4 +63,7 @@ permalink: /zh/sources/
 - [如何联系支持、找到官方社区？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1381-how-do-i-contact-support-and-find-official-communities/)
 - [好友在其他服务器时如何组队？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1382-how-to-invite-a-friend-to-a-party-if-it-says-they-are-on-another-server/)
 - [Error: Failed to load il2cpp](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1386-error-failed-to-load-il2cpp/)
-- [故障排除与支持](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/) 中的其他条目（红屏、语音、移动鼠标时帧数骤降）
+- [移动鼠标时帧数骤降怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1383-what-should-i-do-if-my-fps-drops-drastically-when-moving-the-mouse/)
+- [屏幕变红怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/)
+- [语音聊天无法使用怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/)
+- [故障排除与支持](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/) 中的其他条目
