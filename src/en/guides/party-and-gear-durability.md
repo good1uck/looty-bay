@@ -28,7 +28,7 @@ In the same FAQ ("Can Weapons Be Repaired?"), Kefir said:
 
 ## Not officially stated
 
-We found no official text on how much durability is lost per death, what happens when durability reaches zero, which items count as "gear", or when repair will arrive. We do not guess at any of these. Death and loot loss in general are touched on in the [first-hour guide](/en/guides/beginner/) and the [heists guide](/en/guides/heists/).
+We found no official text on how much durability is lost per death, what happens when durability reaches zero, which items count as "gear", or when repair will arrive. We do not guess at any of these. Death and loot loss in general are covered on the [death, respawn, and loot loss page](/en/guides/death-and-loot-loss/).
 
 <div class="sources">
 
