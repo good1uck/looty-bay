@@ -24,7 +24,7 @@ This matters immediately. The article [What do I lose when I die?](https://kefir
 - **Civilians** who die in the city keep their bag contents and equipped gear.
 - **Police Officers** only lose department-issued gear; their personal items and equipment remain untouched.
 
-In a [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055), Kefir said they considered giving players a pistol after every death and decided not to, because “working your way up from nothing is an important part of ROB RUN.” They also said they made weapons easier to find.
+In a [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055), Kefir said they considered giving players a pistol after every death and decided not to, because “working your way up from nothing is an important part of ROB RUN.” They also said they made weapons easier to find. For the full official picture, see [Death, respawn, and loot loss](/en/guides/death-and-loot-loss/).
 
 ## Weapons, money, and a bank account
 
