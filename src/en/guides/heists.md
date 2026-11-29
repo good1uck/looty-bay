@@ -21,7 +21,7 @@ The Help Center does not publish a building-by-building walkthrough (bank, gun s
 
 ## What happens if you die or get caught
 
-In Looty Bay, [Criminals lose their inventory on death](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1344-what-do-i-lose-when-i-die/), but can surrender to the Police to save equipped gear. [Why surrender to the cops?](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/133-police-and-arrests/) The Help Center says you can surrender: your bag contents are confiscated, but you keep your equipped gear. If you have money in the bank, you can offer a **bribe**; if the cop accepts, you keep everything in your bag, and the cop gets a payout.
+In Looty Bay, [Criminals lose their inventory on death](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1344-what-do-i-lose-when-i-die/), but can surrender to the Police to save equipped gear. [Why surrender to the cops?](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/133-police-and-arrests/) The Help Center says you can surrender: your bag contents are confiscated, but you keep your equipped gear. If you have money in the bank, you can offer a **bribe**; if the cop accepts, you keep everything in your bag, and the cop gets a payout. More detail is in [Death, respawn, and loot loss](/en/guides/death-and-loot-loss/).
 
 ## Selling the take
 

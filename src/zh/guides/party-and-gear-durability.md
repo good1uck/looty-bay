@@ -28,7 +28,7 @@ permalink: /zh/guides/party-and-gear-durability/
 
 ## 官方未说明的内容
 
-我们没有找到官方文字说明：每次死亡损失多少耐久、耐久归零会怎样、哪些物品算“装备”，以及维修何时上线。这些我们都不猜测。关于死亡与战利品的一般情况，见[新手第一小时](/zh/guides/beginner/)和[劫案指南](/zh/guides/heists/)。
+我们没有找到官方文字说明：每次死亡损失多少耐久、耐久归零会怎样、哪些物品算“装备”，以及维修何时上线。这些我们都不猜测。关于死亡与战利品的一般情况，见[死亡、重生与掉落](/zh/guides/death-and-loot-loss/)。
 
 <div class="sources">
 

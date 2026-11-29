@@ -24,7 +24,7 @@ permalink: /zh/guides/beginner/
 - **平民**（Civilian）在城里死亡，会保留背包内容和已装备装备。
 - **警察**（Police Officer）只会失去部门发放的装备，个人物品和装备不受影响。
 
-在[2026 年 11 月 4 日的公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)里，Kefir 说他们曾考虑每次死亡后都给玩家一把手枪，但最终没有这样做，因为“从一无所有往上爬是《ROB RUN》的重要部分”。他们同时表示，已经让武器更容易找到。
+在[2026 年 11 月 4 日的公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)里，Kefir 说他们曾考虑每次死亡后都给玩家一把手枪，但最终没有这样做，因为“从一无所有往上爬是《ROB RUN》的重要部分”。他们同时表示，已经让武器更容易找到。完整的官方说明见[死亡、重生与掉落](/zh/guides/death-and-loot-loss/)。
 
 ## 武器、赚钱和银行账户
 

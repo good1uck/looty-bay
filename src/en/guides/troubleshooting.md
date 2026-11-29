@@ -17,13 +17,13 @@ If these steps do not help, Kefir asks you to contact support. The Help Center l
 
 [If the game crashes](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1379-what-should-i-do-if-the-game-crashes/), close unused applications and restart your PC. If crashes persist, send support your PC specs, a description of the crash, and the error message text.
 
-The Troubleshooting section also has a note for a sharp FPS drop when you move the mouse (the game runs smoothly when you stay still). Use the official article in that section rather than a third-party tweak list; we are not adding unofficial registry or config advice.
+If your **FPS drops sharply when you move the mouse** (the game runs smoothly when you stay still), the Help Center article [What should I do if my FPS drops drastically when moving the mouse?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1383-what-should-i-do-if-my-fps-drops-drastically-when-moving-the-mouse/) says it is caused by an excessively high mouse polling rate and says to lower the "Polling Rate" in your mouse configuration app. The full checklist is on our [voice chat, red screen, and mouse FPS drop page](/en/guides/voice-chat-red-screen-fps-drop/). We are not adding unofficial registry or config advice.
 
-If the **screen turns red**, the Help Center says to open the game’s settings, go to the Graphics tab, and disable HDR. Follow any further steps in that official article.
+If the **screen turns red**, [the Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/) says to open the game’s settings, go to the Graphics tab, and disable HDR; its further steps (reinstall, update graphics drivers, then contact support) are listed on our [voice chat, red screen, and mouse FPS drop page](/en/guides/voice-chat-red-screen-fps-drop/).
 
 If you see **Failed to load il2cpp**, the Help Center says: verify game-file integrity in Steam; reinstall the game; disable your antivirus software; make sure you have the latest Steam client; and make sure you have the latest Windows security updates (check in Windows Update).
 
-If **voice chat** is not working, the Help Center says to check that the game has microphone permissions in your PC settings, then continue with the rest of the official checklist in that article.
+If **voice chat** is not working, [the Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/) says to start by checking that the game has microphone permissions in your PC settings. All eight official steps are on our [voice chat, red screen, and mouse FPS drop page](/en/guides/voice-chat-red-screen-fps-drop/).
 
 ## Easy Anti-Cheat
 

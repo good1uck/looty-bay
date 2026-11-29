@@ -17,13 +17,13 @@ permalink: /zh/guides/troubleshooting/
 
 [如果游戏崩溃](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1379-what-should-i-do-if-the-game-crashes/)，请关闭不用的程序并重启电脑。若仍然崩溃，向支持提交你的电脑配置、崩溃经过，以及错误信息原文。
 
-故障排除栏目里还有一条：移动鼠标时帧数骤降到个位数（静止时却很流畅）。请直接查看该官方条目，不要使用来路不明的修改建议；我们不会补充非官方的注册表或配置文件做法。
+如果**一移动鼠标帧数就骤降**（静止时却很流畅），帮助中心文章 [What should I do if my FPS drops drastically when moving the mouse?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1383-what-should-i-do-if-my-fps-drops-drastically-when-moving-the-mouse/) 称原因是鼠标回报率（polling rate）过高，建议在鼠标配置软件里调低 “Polling Rate”。完整步骤见本站的[语音、红屏与鼠标掉帧页面](/zh/guides/voice-chat-red-screen-fps-drop/)。我们不会补充非官方的注册表或配置文件做法。
 
-如果**屏幕变红**，帮助中心说：打开游戏设置，进入 Graphics（图形）分页，关闭 HDR。请继续按该官方文章里的后续步骤操作。
+如果**屏幕变红**，[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/)说：打开游戏设置，进入 Graphics（图形）分页，关闭 HDR；后续步骤（重装游戏、更新显卡驱动、仍无效再联系客服）见本站的[语音、红屏与鼠标掉帧页面](/zh/guides/voice-chat-red-screen-fps-drop/)。
 
 如果出现 **Failed to load il2cpp**，帮助中心的步骤是：在 Steam 中验证游戏文件完整性；重装游戏；关闭杀毒软件；确认 Steam 客户端是最新版；并确认已安装最新的 Windows 安全更新（可在 Windows Update 中查看）。
 
-如果**语音聊天**无法使用，帮助中心说先检查电脑设置里是否已授予游戏麦克风权限，然后再按该文章中的其余官方步骤排查。
+如果**语音聊天**无法使用，[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/)说先检查电脑设置里是否已授予游戏麦克风权限。全部八个官方步骤见本站的[语音、红屏与鼠标掉帧页面](/zh/guides/voice-chat-red-screen-fps-drop/)。
 
 ## Easy Anti-Cheat
 

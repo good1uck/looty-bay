@@ -21,7 +21,7 @@ permalink: /zh/guides/heists/
 
 ## 死亡或被抓之后
 
-在 Looty Bay，[罪犯死亡会失去背包物品](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1344-what-do-i-lose-when-i-die/)，但可以向警察投降以保住已装备的装备。[为什么向警察投降？](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/133-police-and-arrests/)帮助中心写明：投降后，背包内容会被没收，但已装备的装备会留下。如果你银行里有钱，可以提出**贿赂**（bribe）；如果警察接受，你就能保住背包里的全部东西，警察也会得到一笔收入。
+在 Looty Bay，[罪犯死亡会失去背包物品](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1344-what-do-i-lose-when-i-die/)，但可以向警察投降以保住已装备的装备。[为什么向警察投降？](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/133-police-and-arrests/)帮助中心写明：投降后，背包内容会被没收，但已装备的装备会留下。如果你银行里有钱，可以提出**贿赂**（bribe）；如果警察接受，你就能保住背包里的全部东西，警察也会得到一笔收入。更多说明见[死亡、重生与掉落](/zh/guides/death-and-loot-loss/)。
 
 ## 卖掉得手的东西
 
