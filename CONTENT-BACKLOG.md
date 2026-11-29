@@ -2,7 +2,7 @@
 
 Editorial rule: do not invent mechanics, numbers, or keybinds. A topic moves off this list only when both the English and Chinese pages exist, each claim is cited to an official source, and the source-check date is current.
 
-Verified against official sources as of November 27, 2026 (US Eastern).
+Verified against official sources as of November 29, 2026 (Beijing time). Steam news checked through the November 27, 2026 "Steam Awards: 3 Days to Nominate!" post (no newer post as of November 29, 2026, Beijing time).
 
 ## Published in v1
 
@@ -25,12 +25,13 @@ Verified against official sources as of November 27, 2026 (US Eastern).
 - [x] Support, bug reports, feedback, UID, missing purchases, lost progress, personal data, official communities, community rules
 - [x] Updates, Early Access length, dated patch log, and announced-but-not-shipped plans
 - [x] Death, respawn, and loot loss (Criminal / Civilian / Police Officer, Looty Bay vs desert, surrender and bribes, durability, respawn notes)
+- [x] Voice chat not working, red screen (HDR), and FPS drop when moving the mouse (Help Center articles 1387, 1385, 1383)
 
 ## Next topics (official-source only)
 
 Write these only when a Help Center article, Steam news post, or other official page actually supports them. If the official text is thin, say so.
 
-1. [x] Death and loot loss in more depth (expand from the existing first-hour / heist notes; include desert vs city vs cop / civilian / criminal). (Published November 27, 2026 (US Eastern) as the death-and-loot-loss page.) Follow-up for the next run: add links to it from the beginner, heists, and party-and-gear-durability pages (EN + ZH), and add the pre-launch Gameplay Overview, Global Map, Frequently Asked Questions, Base Management, and Playtest News posts to the Sources pages.
+1. [x] Death and loot loss in more depth (expand from the existing first-hour / heist notes; include desert vs city vs cop / civilian / criminal). (Published November 27, 2026 (US Eastern) as the death-and-loot-loss page.) Follow-up for the next run: add links to it from the beginner, heists, and party-and-gear-durability pages (EN + ZH), and add the pre-launch Gameplay Overview, Global Map, Frequently Asked Questions, Base Management, and Playtest News posts to the Sources pages. (Follow-up done November 29, 2026 (Beijing time).)
 2. [x] Clans: how to join or create one, laundered-funds requirement, territory control (Getting Started mentions this).
 3. [x] Vehicles in full: free rental at a Parking Terminal, owning and upgrading a car, key locker, modules.
 4. [x] Helicopters: central-district purchase rule and loot finds.
@@ -50,9 +51,9 @@ Write these only when a Help Center article, Steam news post, or other official 
 18. Jail time and authority after a wipe, if Kefir later explains how they are used. (November 17, 2026 patch added daily and general jail-time limits; November 23 post says restricted servers may require minimum jail time. Not yet on the wipe page.)
 19. [x] Official communities and support email (standalone directory). (Published November 25, 2026 (US Eastern) on the support-and-feedback page, together with #29.)
 20. [x] Update cadence and the 6–12 month Early Access window; a dated patch log that only quotes Steam news. (Published November 26, 2026 (US Eastern) as the updates-and-patch-log page; add each new Steam change post to it.)
-21. Voice chat issues and official microphone-permission steps.
-22. Red screen / HDR official fix, quoted in full from the Help Center.
-23. Mouse-movement FPS drop: quote the official article once it is captured in full.
+21. [x] Voice chat issues and official microphone-permission steps. (Published November 29, 2026 (Beijing time) on the voice-chat-red-screen-fps-drop page, together with #22 and #23.)
+22. [x] Red screen / HDR official fix, quoted in full from the Help Center.
+23. [x] Mouse-movement FPS drop: quote the official article once it is captured in full. (Captured in full and published November 29, 2026 (Beijing time).)
 24. il2cpp load failure (already in troubleshooting; can split if it stays common).
 25. Police badges by district, and buying badges (November 4 notes), if official pages add detail.
 26. Notoriety levels and fence deals, only if Kefir publishes the level table.

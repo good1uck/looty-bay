@@ -19,6 +19,7 @@ const paths = {
   "support-and-feedback": { en: "/en/guides/support-and-feedback/", zh: "/zh/guides/support-and-feedback/" },
   "updates-and-patch-log": { en: "/en/guides/updates-and-patch-log/", zh: "/zh/guides/updates-and-patch-log/" },
   "death-and-loot-loss": { en: "/en/guides/death-and-loot-loss/", zh: "/zh/guides/death-and-loot-loss/" },
+  "voice-chat-red-screen-fps-drop": { en: "/en/guides/voice-chat-red-screen-fps-drop/", zh: "/zh/guides/voice-chat-red-screen-fps-drop/" },
 };
 
 export default {
