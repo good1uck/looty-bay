@@ -33,6 +33,7 @@ Pre-launch posts (before the November 4, 2026 Early Access launch; later patches
 - [ROB RUN: Global Map](https://store.steampowered.com/news/app/4262460/view/1844751498222037) (September 24, 2026)
 - [Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1845383656385404) (October 2, 2026)
 - [ROB RUN: Base Management](https://store.steampowered.com/news/app/4262460/view/1846651706680688) (October 16, 2026)
+- [ROB RUN's Power Pyramid: From a Hobo to the Shadow Governor](https://store.steampowered.com/news/app/4262460/view/1847920302231404) (October 28, 2026)
 - [Playtest News](https://store.steampowered.com/news/app/4262460/view/1847920302245290) (November 1, 2026)
 
 A full list is on the [Steam news page for the game](https://store.steampowered.com/news/app/4262460).
@@ -42,6 +43,8 @@ A full list is on the [Steam news page for the game](https://store.steampowered.
 - [Getting Started](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-getting-started/) (including what to do after the intro quests, where to find weapons, and clans)
 - [What do I lose when I die?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1344-what-do-i-lose-when-i-die/)
 - [What is the Federal Raid (Wipe)?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/)
+- [How do I rent a plot for my base?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1361-how-do-i-rent-a-plot-for-my-base/)
+- [How do I unlock new goods?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1365-how-do-i-unlock-new-goods/)
 - [How do I pull off heists in Looty Bay?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1347-how-do-i-pull-off-heists-in-looty-bay/)
 - [Looting and Robbing](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/) (stash, selling loot, Notoriety)
 - [How do I sell my loot?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1349-how-do-i-sell-my-loot/)

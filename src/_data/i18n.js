@@ -20,6 +20,7 @@ const paths = {
   "updates-and-patch-log": { en: "/en/guides/updates-and-patch-log/", zh: "/zh/guides/updates-and-patch-log/" },
   "death-and-loot-loss": { en: "/en/guides/death-and-loot-loss/", zh: "/zh/guides/death-and-loot-loss/" },
   "voice-chat-red-screen-fps-drop": { en: "/en/guides/voice-chat-red-screen-fps-drop/", zh: "/zh/guides/voice-chat-red-screen-fps-drop/" },
+  "shipments": { en: "/en/guides/shipments/", zh: "/zh/guides/shipments/" },
 };
 
 export default {

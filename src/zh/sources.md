@@ -35,6 +35,7 @@ permalink: /zh/sources/
 - [ROB RUN: Global Map](https://store.steampowered.com/news/app/4262460/view/1844751498222037)（2026 年 9 月 24 日）
 - [Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1845383656385404)（2026 年 10 月 2 日）
 - [ROB RUN: Base Management](https://store.steampowered.com/news/app/4262460/view/1846651706680688)（2026 年 10 月 16 日）
+- [ROB RUN's Power Pyramid: From a Hobo to the Shadow Governor](https://store.steampowered.com/news/app/4262460/view/1847920302231404)（2026 年 10 月 28 日）
 - [Playtest News](https://store.steampowered.com/news/app/4262460/view/1847920302245290)（2026 年 11 月 1 日）
 
 完整列表见游戏的 [Steam 新闻页](https://store.steampowered.com/news/app/4262460)。
@@ -44,6 +45,8 @@ permalink: /zh/sources/
 - [入门（Getting Started）](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-getting-started/)
 - [死后会失去什么？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1344-what-do-i-lose-when-i-die/)
 - [什么是联邦突袭（Federal Raid / Wipe）？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/)
+- [怎么为基地租地块？（How do I rent a plot for my base?）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1361-how-do-i-rent-a-plot-for-my-base/)
+- [怎么解锁新商品？（How do I unlock new goods?）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1365-how-do-i-unlock-new-goods/)
 - [如何在 Looty Bay 抢劫？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1347-how-do-i-pull-off-heists-in-looty-bay/)
 - [抢劫与搜刮](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/)
 - [如何卖掉赃物？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1349-how-do-i-sell-my-loot/)

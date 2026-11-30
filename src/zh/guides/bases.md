@@ -11,7 +11,7 @@ permalink: /zh/guides/bases/
 
 ## 租用地块
 
-[区域、定居点与基地](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/136-districts-settlements-base/)栏目写明：你只能在已有所有者的定居点（settlement）里建立基地。找到空置地块（plot），在旁边的牌子上支付租金。帮助中心提到地块有不同等级；我们看到的摘要没有完整价目表，因此不编造租金。
+[区域、定居点与基地](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/136-districts-settlements-base/)栏目写明：你只能在已有所有者的定居点（settlement）里建立基地。找到空置地块（plot），在旁边的牌子上支付租金。[How do I rent a plot for my base?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1361-how-do-i-rent-a-plot-for-my-base/) 还写明：2 级和 3 级区域（district）的地块需要从黑市获得特殊文件。文章没有公布价目表，因此我们不编造租金。
 
 [2026 年 11 月 4 日的公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)写明：1 级定居点和地租现在消耗的是**文件**（documents），而不是现金。2 级和 3 级定居点中部分物品的解锁和购买成本被提高。该公告没有说明这些文件如何获得。
 
@@ -33,7 +33,7 @@ Kefir 的[入门](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-
 
 ## 解锁物品（Shipments）
 
-帮助中心说：在沙漠、Lenny’s Motel 或 Looty Bay，按 **H** 键，或打开侧边菜单，查看 **Shipments**（货件）分页。解锁特定物品还需要额外步骤；该摘要没有列出完整的解锁树，所以本站也不编造。**H** 是该帮助中心文章写明的官方按键。除非官方页面另有说明，我们不会补充其他按键。
+帮助中心说：在沙漠、Lenny’s Motel 或 Looty Bay，按 **H** 键，或打开侧边菜单，查看 **Shipments**（货件）分页。文章 [How do I unlock new goods?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1365-how-do-i-unlock-new-goods/) 还写明：解锁特定物品需要你的基地位于达到一定等级的定居点，或者攒够坐牢时长（jail time）。文章没有列出解锁树和具体门槛，所以本站也不编造。官方页面的全部相关说法见[货件指南](/zh/guides/shipments/)（2026 年 11 月 29 日核对，美国东部时间）。**H** 是该帮助中心文章写明的官方按键。除非官方页面另有说明，我们不会补充其他按键。
 
 ## 载具和直升机（简要）
 

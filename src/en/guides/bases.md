@@ -11,7 +11,7 @@ permalink: /en/guides/bases/
 
 ## Renting a plot
 
-The [Districts, Settlements & Base](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/136-districts-settlements-base/) section says you can only set up a base in a settlement that has an owner. Find a vacant plot and pay rent at the sign next to it. The Help Center notes that plots in different levels exist; the excerpt we have does not publish a full price table, so we do not invent rents.
+The [Districts, Settlements & Base](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/136-districts-settlements-base/) section says you can only set up a base in a settlement that has an owner. Find a vacant plot and pay rent at the sign next to it. [How do I rent a plot for my base?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1361-how-do-i-rent-a-plot-for-my-base/) adds that plots in level 2 and level 3 districts require special documents from the Black Market. It does not publish a price table, so we do not invent rents.
 
 The [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) says Tier 1 settlements and land rentals now cost **documents** instead of cash. Unlock and purchase costs of certain items in Tier 2 and Tier 3 settlements were increased. That post does not explain how to obtain those documents.
 
@@ -33,7 +33,7 @@ In the November 13 FAQ, Kefir said property fences were not designed to be the u
 
 ## Unlocking goods (Shipments)
 
-The Help Center says to check the **Shipments** tab by pressing **H**, or by opening the side menu, in the desert, Lenny’s Motel, or Looty Bay. Unlocking specific items requires further steps; the excerpt does not list every unlock tree, so this site does not invent one. **H** is an official keybind from that Help Center article. We do not add other keys unless an official page names them.
+The Help Center says to check the **Shipments** tab by pressing **H**, or by opening the side menu, in the desert, Lenny’s Motel, or Looty Bay. The article [How do I unlock new goods?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1365-how-do-i-unlock-new-goods/) adds that unlocking specific items requires your base to be in a settlement of a certain level, or requires racking up jail time. It does not list the unlock tree or the thresholds, so this site does not invent them. See the [Shipments guide](/en/guides/shipments/) for everything official pages say (checked November 29, 2026, US Eastern). **H** is an official keybind from that Help Center article. We do not add other keys unless an official page names them.
 
 ## Vehicles and a helicopter (short version)
 
