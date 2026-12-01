@@ -21,6 +21,7 @@ const paths = {
   "death-and-loot-loss": { en: "/en/guides/death-and-loot-loss/", zh: "/zh/guides/death-and-loot-loss/" },
   "voice-chat-red-screen-fps-drop": { en: "/en/guides/voice-chat-red-screen-fps-drop/", zh: "/zh/guides/voice-chat-red-screen-fps-drop/" },
   "shipments": { en: "/en/guides/shipments/", zh: "/zh/guides/shipments/" },
+  "settlement-ownership": { en: "/en/guides/settlement-ownership/", zh: "/zh/guides/settlement-ownership/" },
 };
 
 export default {

@@ -19,7 +19,7 @@ Kefir’s [Getting Started](https://kefirgames.helpshift.com/hc/en/14-rob-run/se
 
 ## Owning a settlement
 
-The same Help Center section says: buy a settlement with rentable plots, and you will receive a cut of the money your tenants spend and launder. You have to collect your cut in person. The November 20 patch also hides settlement owners’ nicknames after they exit the server, to avoid confusion when they re-enter the same server.
+The same Help Center section says: buy a settlement with rentable plots, and you will receive a cut of the money your tenants spend and launder. You have to collect your cut in person. The November 20 patch also hides settlement owners’ nicknames after they exit the server, to avoid confusion when they re-enter the same server. See the [settlement ownership guide](/en/guides/settlement-ownership/) for everything official pages say about owners and taxes (checked November 30, 2026, US Eastern).
 
 ## Defense and raids
 
