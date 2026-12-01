@@ -2,7 +2,7 @@
 
 Editorial rule: do not invent mechanics, numbers, or keybinds. A topic moves off this list only when both the English and Chinese pages exist, each claim is cited to an official source, and the source-check date is current.
 
-Verified against official sources as of November 29, 2026 (US Eastern). Steam news checked through the November 27, 2026 "Steam Awards: 3 Days to Nominate!" post (no newer post as of November 29, 2026, US Eastern). Help Center checked: no articles newer than #1387; robrun.com unchanged.
+Verified against official sources as of November 30, 2026 (US Eastern). Steam news checked through the November 27, 2026 "Steam Awards: 3 Days to Nominate!" post (no newer post as of November 30, 2026, US Eastern). Help Center checked: no articles newer than #1387 (#1388–#1400 return 404); robrun.com unchanged.
 
 ## Published in v1
 
@@ -27,6 +27,7 @@ Verified against official sources as of November 29, 2026 (US Eastern). Steam ne
 - [x] Death, respawn, and loot loss (Criminal / Civilian / Police Officer, Looty Bay vs desert, surrender and bribes, durability, respawn notes)
 - [x] Voice chat not working, red screen (HDR), and FPS drop when moving the mouse (Help Center articles 1387, 1385, 1383)
 - [x] Shipments tab: unlocking new goods (H key, settlement level or jail time; Help Center article 1365)
+- [x] Settlement ownership and collecting tax (Help Center article 1362, pre-launch Global Map and Power Pyramid posts, November 4 and November 20 patch notes)
 
 ## Next topics (official-source only)
 
@@ -40,7 +41,7 @@ Write these only when a Help Center article, Steam news post, or other official 
 6. Cargo: hauling and flipping, versus dumpster cash (patch notes mention both).
 7. Base production: farms, labs, and contraband, without inventing recipes or cycle times.
 8. [x] Shipments unlock tree, but only if Kefir publishes one; otherwise a short “what official pages say about the H key tab.” (Published November 29, 2026 (US Eastern) as the shipments page, built on Help Center article 1365 “How do I unlock new goods?”. No unlock tree has been published; update the page if Kefir publishes one. The bases page now links to it.)
-9. Settlement ownership and collecting tax in person.
+9. [x] Settlement ownership and collecting tax in person. (Published November 30, 2026 (US Eastern) as the settlement-ownership page, built on Help Center article 1362. No prices, tax rates, or collection details are published; update the page if Kefir publishes them. The bases and clans pages now link to it.)
 10. Fresh servers versus aged servers (pistol-only patrol cops at open).
 11. Playing from Asia or Oceania: cite only the November 13, 2026 FAQ (no expansion until at least the end of 2026) plus current EU / East US schedule. No invented ping fixes.
 12. Changing servers and the promised simpler server selector (track later patches).
