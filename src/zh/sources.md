@@ -47,6 +47,7 @@ permalink: /zh/sources/
 - [什么是联邦突袭（Federal Raid / Wipe）？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/)
 - [怎么为基地租地块？（How do I rent a plot for my base?）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1361-how-do-i-rent-a-plot-for-my-base/)
 - [怎么解锁新商品？（How do I unlock new goods?）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1365-how-do-i-unlock-new-goods/)
+- [怎么成为定居点所有者并赚取收入？（How do I become a settlement owner and earn income?）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1362-how-do-i-become-a-settlement-owner-and-earn-income/)
 - [如何在 Looty Bay 抢劫？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1347-how-do-i-pull-off-heists-in-looty-bay/)
 - [抢劫与搜刮](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/)
 - [如何卖掉赃物？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1349-how-do-i-sell-my-loot/)
