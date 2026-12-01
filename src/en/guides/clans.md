@@ -49,7 +49,7 @@ Kefir’s posts describe clans as the way to control territory above the level o
 - **District Owner:** controlling an entire district requires a clan. The controlling clan collects a cut of all taxes paid to settlement owners on its turf and gets a boost to **money-laundering speed**; the higher the district’s level, the bigger the boost.
 - **Shadow Governor:** the leader of the clan controlling the central **Highlands** district. There can only be one in the game world. That clan gets the best laundering rates and taxes every other clan on the map.
 
-The post does not give tax rates, boost sizes, or how district control is captured or lost. Settlement ownership itself is covered in the [bases guide](/en/guides/bases/).
+The post does not give tax rates, boost sizes, or how district control is captured or lost. Settlement ownership itself is covered in the [bases guide](/en/guides/bases/) and the [settlement ownership guide](/en/guides/settlement-ownership/).
 
 ## Clans and base defense
 
