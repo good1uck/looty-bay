@@ -9,7 +9,7 @@ description: How Kefir describes buying a settlement, earning a cut from tenants
 permalink: /en/guides/settlement-ownership/
 ---
 
-This page collects what official sources say about **owning a settlement** in ROB RUN and earning money from the players who live there. The Help Center article on this is one short paragraph, so most of the extra detail comes from developer posts published **before** the November 4, 2026 Early Access launch. Those are marked "pre-launch", because details may have changed since. Kefir has **not** published settlement prices, tax percentages, how often you can collect, or a list of district levels, so this page does not list any. Source check: November 30, 2026 (verified as of November 30, 2026, US Eastern). This is an unofficial fan site; if an official page changes, trust the official page.
+This page collects what official sources say about **owning a settlement** in ROB RUN and earning money from the players who live there. The Help Center article on this is one short paragraph, so most of the extra detail comes from developer posts published **before** the November 4, 2026 Early Access launch. Those are marked "pre-launch", because details may have changed since. Kefir has **not** published settlement prices, tax percentages, how often you can collect, or a list of district levels, so this page does not list any. Source check: December 1, 2026 (verified as of December 1, 2026, US Eastern). This is an unofficial fan site; if an official page changes, trust the official page.
 
 ## What the Help Center says
 
@@ -67,6 +67,7 @@ The Power Pyramid post says the clan that controls a district "collects a cut of
 
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538): "Settlement owners' nicknames now get hidden after they exit the server to eliminate confusion when they reenter the same server."
 - November 4, 2026: Tier 1 settlements cost documents instead of cash (see above).
+- [ROB RUN: Update, December 1, 2026](https://store.steampowered.com/news/app/4262460/view/1850460853003599): city matchmaking now pairs servers closer in wipe age, but "it is still possible to find any item in the city during the first minutes of a match, including rare weapons, vehicles, and settlement titles." The same update expanded the hiding of settlement data in Streamer Mode, which, per the [Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1389-what-is-streamer-mode/), replaces settlement names with "Hidden" and removes tax collection point markers from the global map. See [Streamer Mode](/en/guides/streamer-mode/).
 
 ## The weekly wipe
 

@@ -23,7 +23,7 @@ The same Help Center section says: buy a settlement with rentable plots, and you
 
 ## Defense and raids
 
-To protect a base, the Help Center says to install **fuses** in your **Security System**: attackers will have to spend far more time and resources trying to hack it. The same article also mentions defense modules. Official pages do not publish fuse costs in the text we checked, so we omit them.
+To protect a base, the Help Center says to install **fuses** in your **Security System**: attackers will have to spend far more time and resources trying to hack it. The same article also mentions defense modules. Official pages do not publish fuse costs in the text we checked, so we omit them. The [December 1, 2026 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) added a **red fuse** variant with enhanced protection that "can only be found as loot with a low drop chance"; the post does not quantify the extra protection or the drop chance.
 
 To raid another player’s base, use a **decoder** on their Security System to gain temporary access. Act fast: the owners can repair the system. The November 4 announcement increased the maximum stack size for decoders, gold bars, and several other items, but did not publish the new stack caps.
 
