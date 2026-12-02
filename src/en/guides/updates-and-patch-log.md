@@ -9,7 +9,7 @@ description: How long Kefir expects ROB RUN to stay in Early Access, where updat
 permalink: /en/guides/updates-and-patch-log/
 ---
 
-This page only summarizes what Kefir has posted on the [ROB RUN Steam news page](https://store.steampowered.com/news/app/4262460), the [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/), and the [Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/). Each entry links to the original post, and the official post is the one to trust. Source check: November 27, 2026 (verified as of November 27, 2026, US Eastern). This is an unofficial fan site.
+This page only summarizes what Kefir has posted on the [ROB RUN Steam news page](https://store.steampowered.com/news/app/4262460), the [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/), and the [Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/). Each entry links to the original post, and the official post is the one to trust. Source check: December 1, 2026 (verified as of December 1, 2026, US Eastern). This is an unofficial fan site.
 
 ## How long Early Access is expected to last
 
@@ -76,6 +76,24 @@ Kefir added that "None of these changes are set in stone."
 
 Kefir's [November 24, 2026 post](https://store.steampowered.com/news/app/4262460/view/1849827110446112) asked players to nominate ROB RUN in the Steam Awards and did not list any game changes. A [November 27, 2026 follow-up](https://store.steampowered.com/news/app/4262460/view/1850460852989024) ("Steam Awards: 3 Days to Nominate!") asked for nominations in the Defies Description and Best Game You Suck At categories, said nominations close on November 30, and also listed no game changes.
 
+### December 1, 2026: ROB RUN: Update
+
+[Read the post](https://store.steampowered.com/news/app/4262460/view/1850460853003599). Kefir split the changes into two groups.
+
+**Anti-cheat**
+
+- "a number of technical changes to combat cheaters." Kefir says it is still testing and improving its anti-cheat systems, "including hardware bans," and calls this its top priority;
+- **separate restricted servers are launching** with extra entry requirements, to restrict access for mass-created accounts. Depending on the server, joining requires either **at least 500 years of jail time** or **at least $17.99 in total in-game purchases**, and your device must have **TPM 2.0 and Secure Boot** enabled. Kefir may adjust these requirements later. Players on restricted servers do not cross paths with players on standard servers, and anti-cheat is the same on all server types. Details: [anti-cheat and bans guide](/en/guides/anti-cheat-bans/);
+- fixed several issues that sometimes prevented player reports from being sent.
+
+**Other changes**
+
+- improved city matchmaking: it now matches players from servers that are even closer in wipe age. The post adds that it is still possible to find any item in the city during the first minutes of a match, "including rare weapons, vehicles, and settlement titles";
+- a **red fuse** variant with enhanced protection, found only as loot with a low drop chance (see [bases](/en/guides/bases/));
+- Streamer Mode now hides more settlement data and has experimental OBS Studio and Streamlabs Desktop integration (see [Streamer Mode](/en/guides/streamer-mode/));
+- several connection improvements;
+- fixes for some visual and audio bugs, and localization adjustments.
+
 ## Announced, but not shipped yet
 
 These come from official posts and are plans, not features. None has an announced release date unless one is stated.
@@ -86,7 +104,7 @@ These come from official posts and are plans, not features. None has an announce
 - **Property defenses:** Kefir will work on making it harder to breach someone else's territory on foot or by car (November 13 FAQ).
 - **Valuable items:** Kefir will look into making the purpose of valuable items clearer and protecting them from accidental sale (November 13 FAQ).
 - **Asia or Oceania servers:** being explored, but "such an expansion won't be possible until at least the end of this year" (November 13 FAQ).
-- **Anti-cheat:** hardware bans are being explored, and separate restricted servers that require either a minimum amount of jail time or a certain total of in-game purchases are planned first. Kefir says it is temporarily delaying some upcoming in-game mechanics to prioritize this ([November 23 post](https://store.steampowered.com/news/app/4262460/view/1849827110441426)).
+- **Anti-cheat:** Kefir says it is still testing and improving its anti-cheat systems, including hardware bans, and was temporarily delaying some upcoming in-game mechanics to prioritize this ([November 23 post](https://store.steampowered.com/news/app/4262460/view/1849827110441426)). The restricted servers announced on November 23 shipped in the [December 1 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599); hardware bans are not described as live.
 
 ## What we do not know
 
@@ -105,5 +123,6 @@ Kefir has not published version numbers, patch sizes, a roadmap with dates, or a
 - [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426) (November 23, 2026)
 - [STEAM AWARDS](https://store.steampowered.com/news/app/4262460/view/1849827110446112) (November 24, 2026)
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024) (November 27, 2026)
+- [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 
 </div>
