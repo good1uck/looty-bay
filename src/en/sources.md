@@ -26,6 +26,10 @@ This site only treats the following as official. Fan wikis, videos, and third-pa
 - [ROB RUN: Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218) (November 13, 2026)
 - [Patch notes, November 17, 2026](https://store.steampowered.com/news/app/4262460/view/1849458702693254)
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
+- [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426) (November 23, 2026)
+- [STEAM AWARDS](https://store.steampowered.com/news/app/4262460/view/1849827110446112) (November 24, 2026)
+- [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024) (November 27, 2026)
+- [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 
 Pre-launch posts (before the November 4, 2026 Early Access launch; later patches may have changed details):
 
@@ -68,4 +72,5 @@ A full list is on the [Steam news page for the game](https://store.steampowered.
 - [What should I do if my FPS drops drastically when moving the mouse?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1383-what-should-i-do-if-my-fps-drops-drastically-when-moving-the-mouse/)
 - [What should I do if the screen turns red?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/)
 - [What should I do if voice chat is not working?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/)
+- [What is Streamer Mode?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1389-what-is-streamer-mode/)
 - Other articles in [Troubleshooting and Support](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/)

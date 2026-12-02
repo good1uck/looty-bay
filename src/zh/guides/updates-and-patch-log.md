@@ -9,7 +9,7 @@ description: Kefir 预计《ROB RUN》的抢先体验会持续多久、更新在
 permalink: /zh/guides/updates-and-patch-log/
 ---
 
-本页只整理 Kefir 在 [ROB RUN 的 Steam 新闻页](https://store.steampowered.com/news/app/4262460)、[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)和[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/)上发布的内容。每一条都附有原帖链接，内容以官方原文为准。来源核对日期：2026 年 11 月 27 日（verified as of November 27, 2026，美国东部时间）。本站为非官方粉丝站点。
+本页只整理 Kefir 在 [ROB RUN 的 Steam 新闻页](https://store.steampowered.com/news/app/4262460)、[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)和[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/)上发布的内容。每一条都附有原帖链接，内容以官方原文为准。来源核对日期：2026 年 12 月 1 日（verified as of December 1, 2026，美国东部时间）。本站为非官方粉丝站点。
 
 ## 抢先体验预计持续多久
 
@@ -76,6 +76,24 @@ Kefir 还表示，这些改动“都不是定死的”（None of these changes a
 
 Kefir [2026 年 11 月 24 日的公告](https://store.steampowered.com/news/app/4262460/view/1849827110446112)是请玩家在 Steam 大奖（Steam Awards）中提名《ROB RUN》，没有列出任何游戏改动。[2026 年 11 月 27 日的后续公告](https://store.steampowered.com/news/app/4262460/view/1850460852989024)（“Steam Awards: 3 Days to Nominate!”）请玩家在 Defies Description 和 Best Game You Suck At 两个类别中提名，并说明提名在 11 月 30 日截止，同样没有列出游戏改动。
 
+### 2026 年 12 月 1 日：ROB RUN: Update
+
+[阅读原帖](https://store.steampowered.com/news/app/4262460/view/1850460853003599)。Kefir 把改动分成两类。
+
+**反作弊（Anti-Cheat）**
+
+- 做了“一系列打击作弊者的技术改动”。Kefir 表示仍在测试和改进反作弊系统，“包括硬件封禁”（hardware bans），并称这是最优先的工作；
+- **单独的限制服务器开始上线**，用额外的准入要求挡住批量注册的账号。视服务器不同，进入条件是**至少 500 年刑期（jail time）**，或**游戏内消费累计至少 17.99 美元**，二者之一；设备还必须开启 **TPM 2.0 和安全启动（Secure Boot）**。Kefir 可能会视情况调整这些条件。限制服务器上的玩家不会与普通服务器的玩家相遇，各类服务器的反作弊相同。详见[反作弊与封禁指南](/zh/guides/anti-cheat-bans/)；
+- 修复了几个有时导致玩家举报发送失败的问题。
+
+**其他改动（Other Changes）**
+
+- 改进城市内的匹配：现在会把清档时间（wipe age）更接近的服务器的玩家匹配到一起。公告补充说，开局最初几分钟内仍然可能在城市里找到任何物品，“包括稀有武器、载具和定居点产权（settlement titles）”；
+- 新增一种防护更强的**红色保险丝**（red fuse），只能作为战利品获得，掉落几率低（见[基地](/zh/guides/bases/)）；
+- 主播模式（Streamer Mode）隐藏更多定居点数据，并加入与 OBS Studio、Streamlabs Desktop 的实验性联动（见[主播模式](/zh/guides/streamer-mode/)）；
+- 若干连接改进；
+- 修复部分画面和音效 Bug，并调整本地化。
+
 ## 已宣布、尚未上线
 
 以下来自官方公告，属于计划而不是已有功能。除非另有说明，都没有公布上线日期。
@@ -86,7 +104,7 @@ Kefir [2026 年 11 月 24 日的公告](https://store.steampowered.com/news/app/
 - **领地防御**：Kefir 会让步行或开车闯入他人领地变得更难（11 月 13 日常见问题）。
 - **贵重物品**：Kefir 会研究如何让贵重物品的用途更清楚，并防止误卖（11 月 13 日常见问题）。
 - **亚洲或大洋洲服务器**：正在研究，但“至少在今年年底之前无法实现”（11 月 13 日常见问题）。
-- **反作弊**：正在研究硬件封禁；计划先推出单独的限制服务器，进入条件是最低刑期或一定的游戏内消费总额。Kefir 表示为此暂时推迟了部分即将推出的游戏机制（[11 月 23 日公告](https://store.steampowered.com/news/app/4262460/view/1849827110441426)）。
+- **反作弊**：Kefir 表示仍在测试和改进反作弊系统，包括硬件封禁，并曾为此暂时推迟部分即将推出的游戏机制（[11 月 23 日公告](https://store.steampowered.com/news/app/4262460/view/1849827110441426)）。11 月 23 日宣布的限制服务器已在 [12 月 1 日的更新](https://store.steampowered.com/news/app/4262460/view/1850460853003599)中上线；官方没有说硬件封禁已经实施。
 
 ## 官方未说明的内容
 
@@ -105,5 +123,6 @@ Kefir 没有公布版本号、更新包大小、带日期的路线图，也没�
 - [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426)（2026 年 11 月 23 日）
 - [STEAM AWARDS](https://store.steampowered.com/news/app/4262460/view/1849827110446112)（2026 年 11 月 24 日）
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024)（2026 年 11 月 27 日）
+- [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
 
 </div>

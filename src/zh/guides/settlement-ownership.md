@@ -9,7 +9,7 @@ description: 官方如何描述买下定居点、从租户身上抽成、亲自�
 permalink: /zh/guides/settlement-ownership/
 ---
 
-本页汇总官方资料里关于在《ROB RUN》中**拥有定居点**（settlement），以及从住在里面的玩家身上赚钱的说法。帮助中心对此只有一小段话，所以更多细节来自 2026 年 11 月 4 日抢先体验（Early Access）上线**之前**的开发者文章。这些内容会标注“上线前”，因为细节可能已有变化。Kefir **没有**公布定居点价格、税率或抽成比例、多久能收一次，也没有公布区域等级清单，所以本页一概不列。来源核对日期：2026 年 11 月 30 日（verified as of November 30, 2026，美国东部时间）。本站是非官方粉丝站；如果官方页面有改动，以官方为准。
+本页汇总官方资料里关于在《ROB RUN》中**拥有定居点**（settlement），以及从住在里面的玩家身上赚钱的说法。帮助中心对此只有一小段话，所以更多细节来自 2026 年 11 月 4 日抢先体验（Early Access）上线**之前**的开发者文章。这些内容会标注“上线前”，因为细节可能已有变化。Kefir **没有**公布定居点价格、税率或抽成比例、多久能收一次，也没有公布区域等级清单，所以本页一概不列。来源核对日期：2026 年 12 月 1 日（verified as of December 1, 2026，美国东部时间）。本站是非官方粉丝站；如果官方页面有改动，以官方为准。
 
 ## 帮助中心原文
 
@@ -67,6 +67,7 @@ Power Pyramid 文章说，控制某个区域的帮派（clan）“collects a cut
 
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)：“Settlement owners' nicknames now get hidden after they exit the server to eliminate confusion when they reenter the same server”，即定居点所有者离开服务器后，其昵称会被隐藏，以免他们再次进入同一服务器时造成混淆。
 - 2026 年 11 月 4 日：1 级定居点改为消耗文件，而不是现金（见上文）。
+- [ROB RUN: Update，2026 年 12 月 1 日](https://store.steampowered.com/news/app/4262460/view/1850460853003599)：城市匹配现在会把清档时间更接近的服务器配到一起，但“开局最初几分钟内仍然可能在城市里找到任何物品，包括稀有武器、载具和定居点产权（settlement titles）”。同一次更新还扩大了主播模式（Streamer Mode）对定居点数据的隐藏；据[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1389-what-is-streamer-mode/)，该模式会把定居点名称替换为 “Hidden”，并从全局地图上移除收税点标记。见[主播模式](/zh/guides/streamer-mode/)。
 
 ## 每周清档
 

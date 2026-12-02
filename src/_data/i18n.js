@@ -22,6 +22,7 @@ const paths = {
   "voice-chat-red-screen-fps-drop": { en: "/en/guides/voice-chat-red-screen-fps-drop/", zh: "/zh/guides/voice-chat-red-screen-fps-drop/" },
   "shipments": { en: "/en/guides/shipments/", zh: "/zh/guides/shipments/" },
   "settlement-ownership": { en: "/en/guides/settlement-ownership/", zh: "/zh/guides/settlement-ownership/" },
+  "streamer-mode": { en: "/en/guides/streamer-mode/", zh: "/zh/guides/streamer-mode/" },
 };
 
 export default {

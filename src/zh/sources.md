@@ -28,6 +28,10 @@ permalink: /zh/sources/
 - [ROB RUN: Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)（2026 年 11 月 13 日）
 - [2026 年 11 月 17 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849458702693254)
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
+- [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426)（2026 年 11 月 23 日）
+- [STEAM AWARDS](https://store.steampowered.com/news/app/4262460/view/1849827110446112)（2026 年 11 月 24 日）
+- [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024)（2026 年 11 月 27 日）
+- [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
 
 上线前的公告（2026 年 11 月 4 日抢先体验上线之前发布；后续补丁可能已改变细节）：
 
@@ -70,4 +74,5 @@ permalink: /zh/sources/
 - [移动鼠标时帧数骤降怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1383-what-should-i-do-if-my-fps-drops-drastically-when-moving-the-mouse/)
 - [屏幕变红怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/)
 - [语音聊天无法使用怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/)
+- [主播模式是什么？（What is Streamer Mode?）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1389-what-is-streamer-mode/)
 - [故障排除与支持](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/) 中的其他条目

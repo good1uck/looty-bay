@@ -3,13 +3,13 @@ layout: guide.njk
 lang: en
 translationKey: anti-cheat-bans
 order: 12
-title: Anti-cheat, bans, and the planned restricted servers
+title: Anti-cheat, bans, and the restricted servers
 shortTitle: Anti-cheat and bans
-description: What Kefir officially says about Easy Anti-Cheat, the ROB RUN ban policy, ban appeals, and the November 23, 2026 plan for stricter-access servers.
+description: What Kefir officially says about Easy Anti-Cheat, the ROB RUN ban policy, ban appeals, and the restricted servers announced on November 23 and launched on December 1, 2026.
 permalink: /en/guides/anti-cheat-bans/
 ---
 
-This page collects what official sources say about cheating and bans: the Steam store page, two Help Center articles, and Kefir’s Steam posts up to November 23, 2026. It is not legal advice and does not replace the official text. Official pages do not publish detection methods, and Kefir says it may keep them private, so this page does not speculate about them.
+This page collects what official sources say about cheating and bans: the Steam store page, two Help Center articles, and Kefir’s Steam posts up to December 1, 2026. Source check: December 1, 2026 (verified as of December 1, 2026, US Eastern). It is not legal advice and does not replace the official text. Official pages do not publish detection methods, and Kefir says it may keep them private, so this page does not speculate about them.
 
 ## Easy Anti-Cheat
 
@@ -45,7 +45,7 @@ The ban policy says a ban may be given for, among other things:
 
 If you disagree with a ban, the policy says you can appeal to customer support through [How do I contact support and find official communities?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1381-how-do-i-contact-support-and-find-official-communities/) (support email: **robrun.support@kefircyprus.com**). Kefir may review its decision but says it is not obliged to explain the grounds for a ban or the details of the review.
 
-## Recent anti-cheat news (November 2026)
+## Recent anti-cheat news (November–December 2026)
 
 - The [November 17, 2026 patch](https://store.steampowered.com/news/app/4262460/view/1849458702693254) made the **Report** button on the death screen more noticeable.
 - The [November 20, 2026 patch](https://store.steampowered.com/news/app/4262460/view/1849827110432538) “added more methods of cheaters detection.”
@@ -55,7 +55,7 @@ If you disagree with a ban, the policy says you can appeal to customer support t
   - Kefir is discussing more security measures with the EAC team, building its own cheat-detection tools, and expanding its in-house anti-cheat team.
   - Because a normal ban is easy to evade in a free-to-play game, Kefir is **exploring hardware bans**.
 
-### Planned servers with stricter access
+### Restricted servers: the November 23 plan
 
 The same November 23 post says Kefir plans to launch **separate servers with stricter access requirements** first, because those can be set up faster than hardware bans:
 
@@ -63,11 +63,24 @@ The same November 23 post says Kefir plans to launch **separate servers with str
 - Players on these servers will be **matchmade separately** from standard servers, **including in Looty Bay**.
 - Kefir expects this to sharply reduce ban evasion and encounters with cheaters, and says it will keep improving anti-cheat on all servers.
 
-This is a plan, not a released feature as of November 24, 2026 (Beijing time). The post gives **no launch date, no jail-time or purchase thresholds, and no regions**, and it does not say hardware bans are live. We will update this page when Kefir publishes those details. Jail time itself is explained in the [Federal Raid guide](/en/guides/wipe/).
+At the time, this was a plan with no launch date or thresholds. The December 1 update below supplies them. Jail time itself is explained in the [Federal Raid guide](/en/guides/wipe/).
+
+### December 1, 2026: restricted servers launch
+
+The [December 1, 2026 update post](https://store.steampowered.com/news/app/4262460/view/1850460853003599) says:
+
+- Kefir made "a number of technical changes to combat cheaters," is aware of existing issues, and continues to test and improve its anti-cheat systems, "including hardware bans." It calls this its top priority. The post does not say hardware bans are live.
+- "By popular demand," Kefir is **launching separate servers with additional entry requirements** to restrict access for mass-created accounts. Depending on the server, joining requires either **jail time of at least 500 years** or **at least $17.99 in total in-game purchases**.
+- To play on these servers, your device must have **TPM 2.0 and Secure Boot** enabled.
+- Kefir "may adjust these entry requirements later depending on how things go."
+- Players on restricted servers **do not cross paths** with players on standard servers. Protection methods, anti-cheat, and its updates stay the same across all server types.
+- Kefir also fixed several issues that sometimes prevented **player reports** from being sent.
+
+The post does not say which regions have restricted servers, how many there are, or how to pick one in the server list, so we do not guess. How to turn TPM 2.0 or Secure Boot on depends on your PC and is not explained in official ROB RUN pages.
 
 ## Not officially stated
 
-We could not find official text on: how to report a cheater beyond the death-screen Report button, how long an appeal takes, how many bans were permanent versus temporary, or when the restricted servers or hardware bans will arrive. Unofficial “unban” services or tools are not something we can verify, and the ban policy lists bypassing restrictions as a violation in itself.
+We could not find official text on: how to report a cheater beyond the death-screen Report button, how long an appeal takes, how many bans were permanent versus temporary, which regions have restricted servers, or when hardware bans will arrive. Unofficial “unban” services or tools are not something we can verify, and the ban policy lists bypassing restrictions as a violation in itself.
 
 <div class="sources">
 
@@ -80,5 +93,6 @@ We could not find official text on: how to report a cheater beyond the death-scr
 - [Patch notes, November 17, 2026](https://store.steampowered.com/news/app/4262460/view/1849458702693254)
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 - [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426) (November 23, 2026)
+- [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 
 </div>
