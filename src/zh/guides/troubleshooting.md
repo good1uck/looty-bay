@@ -31,6 +31,8 @@ Steam 商店页写明，《ROB RUN》使用**内核级** Easy Anti-Cheat。帮�
 
 2026 年 11 月 23 日，Kefir 发布了 [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426)：迄今已封禁超过 20 万个账号，正在研究硬件封禁，并计划单独开设需要最低刑期（Jail Time）或一定游戏内消费累计才能进入的服务器。帮助中心另有一篇 [ROB RUN Ban Policy](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1384-rob-run-ban-policy/)（封禁时长与申诉）。两者的要点见[反作弊与封禁](/zh/guides/anti-cheat-bans/)。
 
+2026 年 12 月 1 日，[ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) 公告上线了单独的限制服务器：视服务器不同，进入条件是刑期至少 500 年，或游戏内消费累计至少 17.99 美元；设备还必须开启 TPM 2.0 和安全启动（Secure Boot）。详见[反作弊与封禁](/zh/guides/anti-cheat-bans/)。
+
 ## 错误代码
 
 下表中的代码和解决办法，全部来自[出现错误代码该怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1377-what-should-i-do-if-i-get-an-error-code/)。如果代码不在该文中，请复制错误窗口里的文字发给支持，不要轻信非官方对照表。

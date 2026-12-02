@@ -46,7 +46,7 @@ permalink: /zh/guides/shipments/
 
 帮助中心的[联邦突袭（Federal Raid / Wipe）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/)文章写明：每七天，地块、基地、武器和现金都会被清空，并转换为坐牢时长和权威值（authority）；累计的坐牢时长会保留。所以坐牢时长是一条在清档后依然保留的解锁途径。详见[清档指南](/zh/guides/wipe/)。
 
-11 月 17 日的更新还“为坐牢时长引入了每日上限和总上限”，但没有公布具体数值。另外，11 月 23 日的 [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426) 公告说，计划中的限制服务器可能要求最低坐牢时长。这只是计划，还不是已上线的功能。详见[反作弊指南](/zh/guides/anti-cheat-bans/)。
+11 月 17 日的更新还“为坐牢时长引入了每日上限和总上限”，但没有公布具体数值。另外，11 月 23 日的 [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426) 公告说，计划中的限制服务器可能要求最低坐牢时长。[2026 年 12 月 1 日的更新](https://store.steampowered.com/news/app/4262460/view/1850460853003599)已让它们上线：视服务器不同，进入条件是坐牢时长至少 500 年，或游戏内消费累计至少 17.99 美元。详见[反作弊指南](/zh/guides/anti-cheat-bans/)。
 
 ## 作为物品的“货件”
 
