@@ -2,7 +2,7 @@
 
 Editorial rule: do not invent mechanics, numbers, or keybinds. A topic moves off this list only when both the English and Chinese pages exist, each claim is cited to an official source, and the source-check date is current.
 
-Verified against official sources as of November 30, 2026 (US Eastern). Steam news checked through the November 27, 2026 "Steam Awards: 3 Days to Nominate!" post (no newer post as of November 30, 2026, US Eastern). Help Center checked: no articles newer than #1387 (#1388–#1400 return 404); robrun.com unchanged.
+Verified against official sources as of December 1, 2026 (US Eastern). Steam news checked through the December 1, 2026 "ROB RUN: Update" post (restricted servers, red fuse, Streamer Mode OBS / Streamlabs integration, wipe-age matchmaking). Help Center checked: new article #1389 "What is Streamer Mode?"; #1388 and #1390–#1405 return 404; robrun.com unchanged.
 
 ## Published in v1
 
@@ -28,6 +28,8 @@ Verified against official sources as of November 30, 2026 (US Eastern). Steam ne
 - [x] Voice chat not working, red screen (HDR), and FPS drop when moving the mouse (Help Center articles 1387, 1385, 1383)
 - [x] Shipments tab: unlocking new goods (H key, settlement level or jail time; Help Center article 1365)
 - [x] Settlement ownership and collecting tax (Help Center article 1362, pre-launch Global Map and Power Pyramid posts, November 4 and November 20 patch notes)
+- [x] Streamer Mode and OBS / Streamlabs integration (Help Center article 1389, December 1, 2026 update)
+- [x] December 1, 2026 update applied: patch log, anti-cheat (restricted servers launched: 500 years jail time or $17.99 purchases, TPM 2.0 + Secure Boot), troubleshooting, shipments, bases (red fuse), settlement ownership
 
 ## Next topics (official-source only)
 
@@ -50,7 +52,7 @@ Write these only when a Help Center article, Steam news post, or other official 
 15. B-Coins and cosmetics / not pay-to-win (short dedicated page if the shop changes).
 16. [x] Kernel-level Easy Anti-Cheat and ban policy, expanded for new players. (Published November 24, 2026; update when restricted servers or hardware bans ship.)
 17. Steam Deck, macOS, and Linux: keep as “not listed on the Steam page” until official requirements change.
-18. Jail time and authority after a wipe, if Kefir later explains how they are used. (November 17, 2026 patch added daily and general jail-time limits; November 23 post says restricted servers may require minimum jail time. Not yet on the wipe page.)
+18. Jail time and authority after a wipe, if Kefir later explains how they are used. (November 17, 2026 patch added daily and general jail-time limits; December 1, 2026 update launched restricted servers, some requiring at least 500 years of jail time. Not yet on the wipe page.)
 19. [x] Official communities and support email (standalone directory). (Published November 25, 2026 (US Eastern) on the support-and-feedback page, together with #29.)
 20. [x] Update cadence and the 6–12 month Early Access window; a dated patch log that only quotes Steam news. (Published November 26, 2026 (US Eastern) as the updates-and-patch-log page; add each new Steam change post to it.)
 21. [x] Voice chat issues and official microphone-permission steps. (Published November 29, 2026 (Beijing time) on the voice-chat-red-screen-fps-drop page, together with #22 and #23.)
@@ -65,3 +67,4 @@ Write these only when a Help Center article, Steam news post, or other official 
 30. Mature-content and AI-disclosure summary that points at the Steam wording (already sketched on the “what is” page).
 31. Languages: when an official Chinese client or a named sixth Steam language appears, update the platforms page.
 32. Friend list on the server browser (November 20, 2026 patch) once the UI is described officially in more detail.
+33. [x] Streamer Mode and OBS / Streamlabs integration. (Published December 1, 2026 (US Eastern) as the streamer-mode page, from Help Center article 1389 and the December 1 update. Update it if Kefir lists which screens trigger the overlay.)
