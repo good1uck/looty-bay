@@ -5,11 +5,11 @@ translationKey: anti-cheat-bans
 order: 12
 title: Anti-cheat, bans, and the restricted servers
 shortTitle: Anti-cheat and bans
-description: What Kefir officially says about Easy Anti-Cheat, the ROB RUN ban policy, ban appeals, and the restricted servers announced on November 23 and launched on December 1, 2026.
+description: What Kefir officially says about Easy Anti-Cheat, the ROB RUN ban policy, ban appeals, and the restricted servers announced on November 23 and launched on December 1, 2026, including the Help Center’s First-timers / Veterans / Repeat Offenders server options.
 permalink: /en/guides/anti-cheat-bans/
 ---
 
-This page collects what official sources say about cheating and bans: the Steam store page, two Help Center articles, and Kefir’s Steam posts up to December 1, 2026. Source check: December 1, 2026 (verified as of December 1, 2026, US Eastern). It is not legal advice and does not replace the official text. Official pages do not publish detection methods, and Kefir says it may keep them private, so this page does not speculate about them.
+This page collects what official sources say about cheating and bans: the Steam store page, three Help Center articles, and Kefir’s Steam posts up to December 1, 2026. Source check: December 2, 2026 (verified as of December 2, 2026, US Eastern). It is not legal advice and does not replace the official text. Official pages do not publish detection methods, and Kefir says it may keep them private, so this page does not speculate about them.
 
 ## Easy Anti-Cheat
 
@@ -76,11 +76,21 @@ The [December 1, 2026 update post](https://store.steampowered.com/news/app/42624
 - Players on restricted servers **do not cross paths** with players on standard servers. Protection methods, anti-cheat, and its updates stay the same across all server types.
 - Kefir also fixed several issues that sometimes prevented **player reports** from being sent.
 
-The post does not say which regions have restricted servers, how many there are, or how to pick one in the server list, so we do not guess. How to turn TPM 2.0 or Secure Boot on depends on your PC and is not explained in official ROB RUN pages.
+The post does not say which regions have restricted servers or how many there are, so we do not guess. How to turn TPM 2.0 or Secure Boot on depends on your PC and is not explained in official ROB RUN pages.
+
+### Help Center: First-timers, Veterans, and Repeat Offenders
+
+A Help Center article in the Getting Started section, [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/) (checked December 2, 2026, US Eastern), names the options in the **Server** window:
+
+- **First-timers:** available for any player to join.
+- **Veterans:** "currently," joining requires **at least 500 years of jail time** in the game **or** a set amount of purchases (**at least $17.99**), and you must also have **TPM 2.0 and Secure Boot** enabled on your PC.
+- **Repeat Offenders:** "will be available in the future" and is "currently in development." The article does not say what it will require.
+
+The article does not say that First-timers servers need TPM 2.0 or Secure Boot. The word "currently" matches the December 1 post’s note that Kefir may adjust the entry requirements later, so check the article again before you plan around them. More on server types: [Federal Raid, wipes, and servers](/en/guides/wipe/).
 
 ## Not officially stated
 
-We could not find official text on: how to report a cheater beyond the death-screen Report button, how long an appeal takes, how many bans were permanent versus temporary, which regions have restricted servers, or when hardware bans will arrive. Unofficial “unban” services or tools are not something we can verify, and the ban policy lists bypassing restrictions as a violation in itself.
+We could not find official text on: how to report a cheater beyond the death-screen Report button, how long an appeal takes, how many bans were permanent versus temporary, which regions have restricted servers, what Repeat Offenders servers will require or when they open, or when hardware bans will arrive. Unofficial “unban” services or tools are not something we can verify, and the ban policy lists bypassing restrictions as a violation in itself.
 
 <div class="sources">
 
@@ -94,5 +104,6 @@ We could not find official text on: how to report a cheater beyond the death-scr
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 - [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426) (November 23, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
+- [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 
 </div>

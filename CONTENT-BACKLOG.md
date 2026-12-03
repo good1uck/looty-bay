@@ -2,7 +2,7 @@
 
 Editorial rule: do not invent mechanics, numbers, or keybinds. A topic moves off this list only when both the English and Chinese pages exist, each claim is cited to an official source, and the source-check date is current.
 
-Verified against official sources as of December 1, 2026 (US Eastern). Steam news checked through the December 1, 2026 "ROB RUN: Update" post (restricted servers, red fuse, Streamer Mode OBS / Streamlabs integration, wipe-age matchmaking). Help Center checked: new article #1389 "What is Streamer Mode?"; #1388 and #1390–#1405 return 404; robrun.com unchanged.
+Verified against official sources as of December 2, 2026 (US Eastern). Steam news checked through the December 1, 2026 "ROB RUN: Update" post; no new Kefir Steam post on December 2 (only a third-party PlayGround.ru press item, not used as a source). Help Center checked: new article #1396 "Which Server should you choose and how to get access?" (First-timers / Veterans / Repeat Offenders); #1388, #1390–#1395 and #1397–#1415 return 404; robrun.com unchanged.
 
 ## Published in v1
 
@@ -29,6 +29,7 @@ Verified against official sources as of December 1, 2026 (US Eastern). Steam new
 - [x] Shipments tab: unlocking new goods (H key, settlement level or jail time; Help Center article 1365)
 - [x] Settlement ownership and collecting tax (Help Center article 1362, pre-launch Global Map and Power Pyramid posts, November 4 and November 20 patch notes)
 - [x] Streamer Mode and OBS / Streamlabs integration (Help Center article 1389, December 1, 2026 update)
+- [x] December 2, 2026: Help Center #1396 server types (First-timers / Veterans / Repeat Offenders) applied to wipe, anti-cheat, patch log, sources (EN + ZH)
 - [x] December 1, 2026 update applied: patch log, anti-cheat (restricted servers launched: 500 years jail time or $17.99 purchases, TPM 2.0 + Secure Boot), troubleshooting, shipments, bases (red fuse), settlement ownership
 
 ## Next topics (official-source only)
@@ -46,7 +47,7 @@ Write these only when a Help Center article, Steam news post, or other official 
 9. [x] Settlement ownership and collecting tax in person. (Published November 30, 2026 (US Eastern) as the settlement-ownership page, built on Help Center article 1362. No prices, tax rates, or collection details are published; update the page if Kefir publishes them. The bases and clans pages now link to it.)
 10. Fresh servers versus aged servers (pistol-only patrol cops at open).
 11. Playing from Asia or Oceania: cite only the November 13, 2026 FAQ (no expansion until at least the end of 2026) plus current EU / East US schedule. No invented ping fixes.
-12. Changing servers and the promised simpler server selector (track later patches).
+12. Changing servers and the promised simpler server selector (track later patches). (Partial, December 2, 2026: the Server window's First-timers / Veterans / Repeat Offenders options from Help Center #1396 are now on the wipe page. Switching servers still uses the surrender-to-Feds method; keep open until Kefir ships the simpler selector or Repeat Offenders opens.)
 13. [x] Party size: Kefir is not expanding it for now (November 13 FAQ). (Published November 25, 2026, together with #14.)
 14. [x] Weapon durability and the statement that weapons cannot be repaired yet. (Published November 25, 2026 on the party-and-gear-durability page.)
 15. B-Coins and cosmetics / not pay-to-win (short dedicated page if the shop changes).

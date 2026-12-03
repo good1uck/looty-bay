@@ -9,7 +9,7 @@ description: How long Kefir expects ROB RUN to stay in Early Access, where updat
 permalink: /en/guides/updates-and-patch-log/
 ---
 
-This page only summarizes what Kefir has posted on the [ROB RUN Steam news page](https://store.steampowered.com/news/app/4262460), the [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/), and the [Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/). Each entry links to the original post, and the official post is the one to trust. Source check: December 1, 2026 (verified as of December 1, 2026, US Eastern). This is an unofficial fan site.
+This page only summarizes what Kefir has posted on the [ROB RUN Steam news page](https://store.steampowered.com/news/app/4262460), the [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/), and the [Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/). Each entry links to the original post, and the official post is the one to trust. Source check: December 2, 2026 (verified as of December 2, 2026, US Eastern). This is an unofficial fan site.
 
 ## How long Early Access is expected to last
 
@@ -94,12 +94,15 @@ Kefir's [November 24, 2026 post](https://store.steampowered.com/news/app/4262460
 - several connection improvements;
 - fixes for some visual and audio bugs, and localization adjustments.
 
+**Help Center follow-up (checked December 2, 2026):** the new article [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/) names the Server window options **First-timers** (open to anyone), **Veterans** (currently at least 500 years of jail time or at least $17.99 in purchases, plus TPM 2.0 and Secure Boot), and **Repeat Offenders** (in development). There was no new Steam change post on December 2, 2026. See [wipes and servers](/en/guides/wipe/).
+
 ## Announced, but not shipped yet
 
 These come from official posts and are plans, not features. None has an announced release date unless one is stated.
 
 - **Weapon repair:** not possible at the moment, but "already planned for future updates" ([November 13 FAQ](https://store.steampowered.com/news/app/4262460/view/1849192144187218); see [party size and gear durability](/en/guides/party-and-gear-durability/)).
 - **Simpler server selection:** Kefir plans to make it "much simpler and more straightforward." For now, switching means surrendering and going back to prison (November 13 FAQ).
+- **Repeat Offenders servers:** listed in the Server window as "will be available in the future" and "currently in development"; no date or requirements published ([Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)).
 - **Police duty:** Kefir says it "will definitely work on improving police duty," because waiting for an open Police Officer slot is inconvenient (November 13 FAQ).
 - **Property defenses:** Kefir will work on making it harder to breach someone else's territory on foot or by car (November 13 FAQ).
 - **Valuable items:** Kefir will look into making the purpose of valuable items clearer and protecting them from accidental sale (November 13 FAQ).
@@ -124,5 +127,6 @@ Kefir has not published version numbers, patch sizes, a roadmap with dates, or a
 - [STEAM AWARDS](https://store.steampowered.com/news/app/4262460/view/1849827110446112) (November 24, 2026)
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024) (November 27, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
+- [Help Center: Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 
 </div>

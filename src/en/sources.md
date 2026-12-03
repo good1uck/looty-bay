@@ -73,4 +73,5 @@ A full list is on the [Steam news page for the game](https://store.steampowered.
 - [What should I do if the screen turns red?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/)
 - [What should I do if voice chat is not working?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/)
 - [What is Streamer Mode?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1389-what-is-streamer-mode/)
+- [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 - Other articles in [Troubleshooting and Support](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/)

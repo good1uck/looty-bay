@@ -9,7 +9,7 @@ description: Kefir 预计《ROB RUN》的抢先体验会持续多久、更新在
 permalink: /zh/guides/updates-and-patch-log/
 ---
 
-本页只整理 Kefir 在 [ROB RUN 的 Steam 新闻页](https://store.steampowered.com/news/app/4262460)、[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)和[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/)上发布的内容。每一条都附有原帖链接，内容以官方原文为准。来源核对日期：2026 年 12 月 1 日（verified as of December 1, 2026，美国东部时间）。本站为非官方粉丝站点。
+本页只整理 Kefir 在 [ROB RUN 的 Steam 新闻页](https://store.steampowered.com/news/app/4262460)、[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)和[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/)上发布的内容。每一条都附有原帖链接，内容以官方原文为准。来源核对日期：2026 年 12 月 2 日（verified as of December 2, 2026，美国东部时间）。本站为非官方粉丝站点。
 
 ## 抢先体验预计持续多久
 
@@ -94,11 +94,14 @@ Kefir [2026 年 11 月 24 日的公告](https://store.steampowered.com/news/app/
 - 若干连接改进；
 - 修复部分画面和音效 Bug，并调整本地化。
 
+**帮助中心后续（2026 年 12 月 2 日核对）**：新文章 [Which Server should you choose and how to get access?（该选哪个服务器？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/) 列出了服务器窗口里的选项：**新手服（First-timers）**（所有人可进）、**老手服（Veterans）**（目前要求刑期至少 500 年或消费至少 17.99 美元，并开启 TPM 2.0 和安全启动）以及**惯犯服（Repeat Offenders）**（开发中）。2026 年 12 月 2 日 Steam 上没有新的改动公告。详见[清档与服务器](/zh/guides/wipe/)。
+
 ## 已宣布、尚未上线
 
 以下来自官方公告，属于计划而不是已有功能。除非另有说明，都没有公布上线日期。
 
 - **武器维修**：目前不能维修，但已“计划在未来更新中加入”（[11 月 13 日常见问题](https://store.steampowered.com/news/app/4262460/view/1849192144187218)；见[组队人数与装备耐久](/zh/guides/party-and-gear-durability/)）。
+- **惯犯服（Repeat Offenders）**：服务器窗口中标注为“将在未来开放”“仍在开发中”，未公布日期和进入条件（[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)）。
 - **更简单的服务器选择**：Kefir 计划让换服“简单直接得多”。目前换服需要投降并回到监狱（11 月 13 日常见问题）。
 - **警察职务**：由于等待空余警察名额不方便，Kefir 表示“一定会改进警察职务”（11 月 13 日常见问题）。
 - **领地防御**：Kefir 会让步行或开车闯入他人领地变得更难（11 月 13 日常见问题）。
@@ -124,5 +127,6 @@ Kefir 没有公布版本号、更新包大小、带日期的路线图，也没�
 - [STEAM AWARDS](https://store.steampowered.com/news/app/4262460/view/1849827110446112)（2026 年 11 月 24 日）
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024)（2026 年 11 月 27 日）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
+- [帮助中心：Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 
 </div>

@@ -5,11 +5,11 @@ translationKey: anti-cheat-bans
 order: 12
 title: 反作弊、封禁与限制服务器
 shortTitle: 反作弊与封禁
-description: Kefir 官方对 Easy Anti-Cheat、《ROB RUN》封禁政策、封禁申诉，以及 11 月 23 日宣布、2026 年 12 月 1 日上线的限制服务器的说明。
+description: Kefir 官方对 Easy Anti-Cheat、《ROB RUN》封禁政策、封禁申诉，以及 11 月 23 日宣布、2026 年 12 月 1 日上线的限制服务器的说明，包括帮助中心列出的 First-timers / Veterans / Repeat Offenders 三类服务器。
 permalink: /zh/guides/anti-cheat-bans/
 ---
 
-本页汇总官方来源中关于作弊和封禁的内容：Steam 商店页、两篇帮助中心文章，以及 Kefir 截至 2026 年 12 月 1 日发布的 Steam 公告。来源核对日期：2026 年 12 月 1 日（verified as of December 1, 2026，美国东部时间）。本页不构成法律意见，也不能替代官方原文。官方没有公开检测手段，并表示可以不予披露，所以本页不对此做任何猜测。
+本页汇总官方来源中关于作弊和封禁的内容：Steam 商店页、三篇帮助中心文章，以及 Kefir 截至 2026 年 12 月 1 日发布的 Steam 公告。来源核对日期：2026 年 12 月 2 日（verified as of December 2, 2026，美国东部时间）。本页不构成法律意见，也不能替代官方原文。官方没有公开检测手段，并表示可以不予披露，所以本页不对此做任何猜测。
 
 ## Easy Anti-Cheat
 
@@ -76,11 +76,21 @@ EAC 相关错误代码（E-0501、E-0502、E-0503）及官方解决办法见[故
 - 限制服务器上的玩家与普通服务器的玩家**不会相遇**。各类服务器的防护手段、反作弊及其更新都相同。
 - Kefir 还修复了几个有时导致**玩家举报**发送失败的问题。
 
-公告没有说明哪些地区有限制服务器、共有多少台，也没有说明如何在服务器列表中选择，所以我们不做猜测。如何开启 TPM 2.0 或安全启动取决于你的电脑，《ROB RUN》官方页面没有说明。
+公告没有说明哪些地区有限制服务器、共有多少台，所以我们不做猜测。如何开启 TPM 2.0 或安全启动取决于你的电脑，《ROB RUN》官方页面没有说明。
+
+### 帮助中心：新手服、老手服和惯犯服
+
+帮助中心“入门”（Getting Started）分类下的文章 [Which Server should you choose and how to get access?（该选哪个服务器、如何获得进入资格？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)（2026 年 12 月 2 日核对，美国东部时间）列出了**服务器**（Server）窗口里的选项：
+
+- **新手服（First-timers）**：所有玩家都可以加入。
+- **老手服（Veterans）**：“目前”的进入条件是游戏内**刑期至少 500 年**，**或**消费达到一定金额（**至少 17.99 美元**），同时电脑必须开启 **TPM 2.0 和安全启动（Secure Boot）**。
+- **惯犯服（Repeat Offenders）**：“将在未来开放”，目前“仍在开发中”。文章没有说明它的进入条件。
+
+文章没有说新手服需要 TPM 2.0 或安全启动。“目前”一词与 12 月 1 日公告中“之后可能调整准入要求”的说法一致，所以做计划前请再看一遍原文。服务器类型的更多说明见[联邦突袭、每周清档与服务器](/zh/guides/wipe/)。（中文服务器名称为本站意译，游戏内以英文名称为准。）
 
 ## 官方未说明的内容
 
-我们没有找到以下内容的官方说明：除死亡界面的举报按钮外如何举报作弊者、申诉需要多久、永久封禁与临时封禁各占多少，哪些地区有限制服务器，以及硬件封禁何时推出。第三方“解封”服务或工具我们无法核实，而且封禁政策本身就把绕过限制列为违规。
+我们没有找到以下内容的官方说明：除死亡界面的举报按钮外如何举报作弊者、申诉需要多久、永久封禁与临时封禁各占多少，哪些地区有限制服务器，惯犯服的进入条件和开放时间，以及硬件封禁何时推出。第三方“解封”服务或工具我们无法核实，而且封禁政策本身就把绕过限制列为违规。
 
 <div class="sources">
 
@@ -94,5 +104,6 @@ EAC 相关错误代码（E-0501、E-0502、E-0503）及官方解决办法见[故
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 - [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426)（2026 年 11 月 23 日）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
+- [Which Server should you choose and how to get access?（该选哪个服务器？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 
 </div>

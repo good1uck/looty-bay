@@ -75,4 +75,5 @@ permalink: /zh/sources/
 - [屏幕变红怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/)
 - [语音聊天无法使用怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/)
 - [主播模式是什么？（What is Streamer Mode?）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1389-what-is-streamer-mode/)
+- [该选哪个服务器、如何获得进入资格？（Which Server should you choose and how to get access?）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 - [故障排除与支持](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/) 中的其他条目
