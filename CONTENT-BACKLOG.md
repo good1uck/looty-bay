@@ -2,7 +2,7 @@
 
 Editorial rule: do not invent mechanics, numbers, or keybinds. A topic moves off this list only when both the English and Chinese pages exist, each claim is cited to an official source, and the source-check date is current.
 
-Verified against official sources as of December 2, 2026 (US Eastern). Steam news checked through the December 1, 2026 "ROB RUN: Update" post; no new Kefir Steam post on December 2 (only a third-party PlayGround.ru press item, not used as a source). Help Center checked: new article #1396 "Which Server should you choose and how to get access?" (First-timers / Veterans / Repeat Offenders); #1388, #1390–#1395 and #1397–#1415 return 404; robrun.com unchanged.
+Verified against official sources as of December 3, 2026 (US Eastern). Steam news checked through the December 1, 2026 "ROB RUN: Update" post; no new Kefir Steam post on December 2 or 3 (only a December 2 third-party PlayGround.ru press item, not used as a source). Help Center checked December 3: no new article after #1396; #1388, #1390–#1395 and #1397–#1430 return 404; robrun.com unchanged.
 
 ## Published in v1
 
@@ -29,6 +29,7 @@ Verified against official sources as of December 2, 2026 (US Eastern). Steam new
 - [x] Shipments tab: unlocking new goods (H key, settlement level or jail time; Help Center article 1365)
 - [x] Settlement ownership and collecting tax (Help Center article 1362, pre-launch Global Map and Power Pyramid posts, November 4 and November 20 patch notes)
 - [x] Streamer Mode and OBS / Streamlabs integration (Help Center article 1389, December 1, 2026 update)
+- [x] Jail time and authority after a wipe (December 3, 2026; Help Center 1346, 1365, 1396; November 17 patch notes; December 1 update; November 13 and October 2 FAQs; Power Pyramid)
 - [x] December 2, 2026: Help Center #1396 server types (First-timers / Veterans / Repeat Offenders) applied to wipe, anti-cheat, patch log, sources (EN + ZH)
 - [x] December 1, 2026 update applied: patch log, anti-cheat (restricted servers launched: 500 years jail time or $17.99 purchases, TPM 2.0 + Secure Boot), troubleshooting, shipments, bases (red fuse), settlement ownership
 
@@ -53,7 +54,7 @@ Write these only when a Help Center article, Steam news post, or other official 
 15. B-Coins and cosmetics / not pay-to-win (short dedicated page if the shop changes).
 16. [x] Kernel-level Easy Anti-Cheat and ban policy, expanded for new players. (Published November 24, 2026; update when restricted servers or hardware bans ship.)
 17. Steam Deck, macOS, and Linux: keep as “not listed on the Steam page” until official requirements change.
-18. Jail time and authority after a wipe, if Kefir later explains how they are used. (November 17, 2026 patch added daily and general jail-time limits; December 1, 2026 update launched restricted servers, some requiring at least 500 years of jail time. Not yet on the wipe page.)
+18. [x] Jail time and authority after a wipe, if Kefir later explains how they are used. (November 17, 2026 patch added daily and general jail-time limits; December 1, 2026 update launched restricted servers, some requiring at least 500 years of jail time.) (Published December 3, 2026 (US Eastern) as the jail-time page: Federal Raid conversion, Shipments unlocks, Veterans servers, voice chat in Prison / Lenny's Motel, the unpublished limits, and a list of what is unconfirmed. Kefir has not explained conversion rates, limit values, or what authority does; update the page if they do. Linked from the wipe, shipments, and anti-cheat pages.)
 19. [x] Official communities and support email (standalone directory). (Published November 25, 2026 (US Eastern) on the support-and-feedback page, together with #29.)
 20. [x] Update cadence and the 6–12 month Early Access window; a dated patch log that only quotes Steam news. (Published November 26, 2026 (US Eastern) as the updates-and-patch-log page; add each new Steam change post to it.)
 21. [x] Voice chat issues and official microphone-permission steps. (Published November 29, 2026 (Beijing time) on the voice-chat-red-screen-fps-drop page, together with #22 and #23.)

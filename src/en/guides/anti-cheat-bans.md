@@ -63,7 +63,7 @@ The same November 23 post says Kefir plans to launch **separate servers with str
 - Players on these servers will be **matchmade separately** from standard servers, **including in Looty Bay**.
 - Kefir expects this to sharply reduce ban evasion and encounters with cheaters, and says it will keep improving anti-cheat on all servers.
 
-At the time, this was a plan with no launch date or thresholds. The December 1 update below supplies them. Jail time itself is explained in the [Federal Raid guide](/en/guides/wipe/).
+At the time, this was a plan with no launch date or thresholds. The December 1 update below supplies them. Jail time itself is explained in the [Federal Raid guide](/en/guides/wipe/) and the [jail time guide](/en/guides/jail-time/).
 
 ### December 1, 2026: restricted servers launch
 

@@ -23,6 +23,7 @@ const paths = {
   "shipments": { en: "/en/guides/shipments/", zh: "/zh/guides/shipments/" },
   "settlement-ownership": { en: "/en/guides/settlement-ownership/", zh: "/zh/guides/settlement-ownership/" },
   "streamer-mode": { en: "/en/guides/streamer-mode/", zh: "/zh/guides/streamer-mode/" },
+  "jail-time": { en: "/en/guides/jail-time/", zh: "/zh/guides/jail-time/" },
 };
 
 export default {

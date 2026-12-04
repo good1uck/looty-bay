@@ -44,7 +44,7 @@ The Help Center article [Which Server should you choose and how to get access?](
 - **Veterans:** currently requires **at least 500 years of jail time** or purchases of **at least $17.99**, plus **TPM 2.0 and Secure Boot** enabled on your PC.
 - **Repeat Offenders:** "will be available in the future"; currently in development.
 
-These are the restricted servers launched in the [December 1, 2026 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599), which says players on them do not cross paths with players on standard servers and that Kefir may adjust the requirements later. Accumulated jail time carries over between wipes (see above), but official pages do not spell out how the Veterans check counts it or where to see your current total, so we do not guess. Details and the anti-cheat background: [anti-cheat and bans](/en/guides/anti-cheat-bans/).
+These are the restricted servers launched in the [December 1, 2026 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599), which says players on them do not cross paths with players on standard servers and that Kefir may adjust the requirements later. Accumulated jail time carries over between wipes (see above), but official pages do not spell out how the Veterans check counts it or where to see your current total, so we do not guess. Details and the anti-cheat background: [anti-cheat and bans](/en/guides/anti-cheat-bans/). Everything official about jail time and authority is collected in the [jail time guide](/en/guides/jail-time/).
 
 <div class="sources">
 
