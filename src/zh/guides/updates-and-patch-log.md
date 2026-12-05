@@ -9,7 +9,7 @@ description: Kefir 预计《ROB RUN》的抢先体验会持续多久、更新在
 permalink: /zh/guides/updates-and-patch-log/
 ---
 
-本页只整理 Kefir 在 [ROB RUN 的 Steam 新闻页](https://store.steampowered.com/news/app/4262460)、[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)和[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/)上发布的内容。每一条都附有原帖链接，内容以官方原文为准。来源核对日期：2026 年 12 月 2 日（verified as of December 2, 2026，美国东部时间）。本站为非官方粉丝站点。
+本页只整理 Kefir 在 [ROB RUN 的 Steam 新闻页](https://store.steampowered.com/news/app/4262460)、[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)和[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/)上发布的内容。每一条都附有原帖链接，内容以官方原文为准。来源核对日期：2026 年 12 月 4 日（verified as of December 4, 2026，美国东部时间）。本站为非官方粉丝站点。
 
 ## 抢先体验预计持续多久
 
@@ -96,6 +96,23 @@ Kefir [2026 年 11 月 24 日的公告](https://store.steampowered.com/news/app/
 
 **帮助中心后续（2026 年 12 月 2 日核对）**：新文章 [Which Server should you choose and how to get access?（该选哪个服务器？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/) 列出了服务器窗口里的选项：**新手服（First-timers）**（所有人可进）、**老手服（Veterans）**（目前要求刑期至少 500 年或消费至少 17.99 美元，并开启 TPM 2.0 和安全启动）以及**惯犯服（Repeat Offenders）**（开发中）。2026 年 12 月 2 日 Steam 上没有新的改动公告。详见[清档与服务器](/zh/guides/wipe/)。
 
+### 2026 年 12 月 4 日：Update
+
+[阅读原帖](https://store.steampowered.com/news/app/4262460/view/1851095567578528)。Kefir 表示当前重点是打击作弊者，因此原计划中的更新会推迟，在它发布之前将主要推出小型更新。这篇公告就是其中一次小型更新。改动列表如下：
+
+- 把同一台服务器上通过成长（progression）累计的 **jail time+** 限制为总计 **40 年**；每日上限仍为 **40 年**。公告使用的原文是 “jail time+”，没有解释加号的含义；见[刑期指南](/zh/guides/jail-time/)。
+- 进入 **Seasoned servers** 时，如果游戏检测到 TPM 2.0 或安全启动（Secure Boot）错误，会显示更详细的提示。这些错误的官方步骤见帮助中心的[错误代码指南（Error Code Guide）](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)，以及本站的[错误代码页](/zh/guides/error-codes/)。该公告使用的名称是 “Seasoned servers”；帮助中心介绍服务器窗口时，列出的仍是 **First-timers**（新手服）、**Veterans**（老手服）和 **Repeat Offenders**（惯犯服）。Kefir 没有说明 “Seasoned” 是不是其中某一项的别称，因此我们不把它们当成同一个名称。
+- 定居点所有者的昵称只对自己、自己的队伍（party）和帮派（clan）成员可见，对其他玩家隐藏（见[定居点所有权](/zh/guides/settlement-ownership/)）。
+- 玩家在躲藏时（例如躲在衣柜 wardrobe 或垃圾箱 dumpster 里）不能通过语音频道交流（见[语音聊天](/zh/guides/voice-chat-red-screen-fps-drop/)）。
+- 调整了载具与角色之间的碰撞处理方式。公告没有说明具体变成什么样（见[载具](/zh/guides/vehicles/)）。
+- 修复了地块上 Mesh Fence 的问题（见[基地](/zh/guides/bases/)）。
+- 对反作弊系统做了技术改进（没有更多细节）。
+- 改进了连接性能。
+- 提高了游戏设置里的最低画质选项。公告没有公布新的最低值。
+- 修复了若干视觉错误，并更新了本地化。
+
+**帮助中心后续（2026 年 12 月 4 日核对）：** Kefir 新发布了[错误代码指南（Error Code Guide）](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)栏目（文章 1398–1402），其中包含此前未公布的 Easy Anti-Cheat、TPM 2.0 和安全启动代码（E-0510–E-0532）。旧文 “What should I do if I get an error code?”（#1377）在本次核对时返回 HTTP 404。见[官方错误代码](/zh/guides/error-codes/)和[故障排除](/zh/guides/troubleshooting/)。官网 robrun.com 没有变化。
+
 ## 已宣布、尚未上线
 
 以下来自官方公告，属于计划而不是已有功能。除非另有说明，都没有公布上线日期。
@@ -107,7 +124,7 @@ Kefir [2026 年 11 月 24 日的公告](https://store.steampowered.com/news/app/
 - **领地防御**：Kefir 会让步行或开车闯入他人领地变得更难（11 月 13 日常见问题）。
 - **贵重物品**：Kefir 会研究如何让贵重物品的用途更清楚，并防止误卖（11 月 13 日常见问题）。
 - **亚洲或大洋洲服务器**：正在研究，但“至少在今年年底之前无法实现”（11 月 13 日常见问题）。
-- **反作弊**：Kefir 表示仍在测试和改进反作弊系统，包括硬件封禁，并曾为此暂时推迟部分即将推出的游戏机制（[11 月 23 日公告](https://store.steampowered.com/news/app/4262460/view/1849827110441426)）。11 月 23 日宣布的限制服务器已在 [12 月 1 日的更新](https://store.steampowered.com/news/app/4262460/view/1850460853003599)中上线；官方没有说硬件封禁已经实施。
+- **反作弊**：Kefir 表示仍在测试和改进反作弊系统，包括硬件封禁，并曾为此暂时推迟部分即将推出的游戏机制（[11 月 23 日公告](https://store.steampowered.com/news/app/4262460/view/1849827110441426)）。11 月 23 日宣布的限制服务器已在 [12 月 1 日的更新](https://store.steampowered.com/news/app/4262460/view/1850460853003599)中上线；官方没有说硬件封禁已经实施。[2026 年 12 月 4 日的更新](https://store.steampowered.com/news/app/4262460/view/1851095567578528)再次写明，当前重点是打击作弊者，原计划中的更新会推迟，在它发布之前将主要推出小型更新。
 
 ## 官方未说明的内容
 
@@ -127,6 +144,8 @@ Kefir 没有公布版本号、更新包大小、带日期的路线图，也没�
 - [STEAM AWARDS](https://store.steampowered.com/news/app/4262460/view/1849827110446112)（2026 年 11 月 24 日）
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024)（2026 年 11 月 27 日）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [帮助中心：Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
+- [帮助中心：Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)
 
 </div>

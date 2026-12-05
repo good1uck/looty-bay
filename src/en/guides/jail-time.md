@@ -9,7 +9,7 @@ description: How ROB RUN's weekly Federal Raid turns your assets into jail time 
 permalink: /en/guides/jail-time/
 ---
 
-This page collects every official statement we could find about **jail time** (in-game term: **Jail Time**) and **authority** in ROB RUN: the Kefir Help Center and Kefir's own posts on the [Steam news page](https://store.steampowered.com/news/app/4262460). Source check: December 3, 2026 (verified as of December 3, 2026, US Eastern). This is an unofficial fan site. Kefir has **not** published a full explanation of how jail time is calculated or what authority does, so much of this page is about what is still unconfirmed.
+This page collects every official statement we could find about **jail time** (in-game term: **Jail Time**) and **authority** in ROB RUN: the Kefir Help Center and Kefir's own posts on the [Steam news page](https://store.steampowered.com/news/app/4262460). Source check: December 4, 2026 (verified as of December 4, 2026, US Eastern). This is an unofficial fan site. Kefir has **not** published a full explanation of how jail time is calculated or what authority does, so much of this page is about what is still unconfirmed.
 
 ## Where jail time comes from: the Federal Raid
 
@@ -33,7 +33,9 @@ Three uses are stated in official sources:
 
 ## Daily and general jail-time limits
 
-The same [November 17, 2026 patch notes](https://store.steampowered.com/news/app/4262460/view/1849458702693254) say Kefir "introduced the day and general limits for Jail Time." The notes do **not** publish the limit values, and we found no official page that does. We do not guess them.
+The [November 17, 2026 patch notes](https://store.steampowered.com/news/app/4262460/view/1849458702693254) said Kefir "introduced the day and general limits for Jail Time," but those notes did **not** publish the values.
+
+The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) is the first official post we have found that states figures. It says Kefir "Limited jail time+ accumulation for progression on a single server to 40 years in total. The daily limit of 40 years remains." We quote that wording as written: the post says **jail time+**, not only "Jail Time," and it does not define the plus sign, so we do not treat the two as proven to be the same thing. What the post does state is a **40-year** cap on "jail time+" accumulation for progression on a **single server**, and that a **daily** limit of **40 years** remains. It does not say whether the cap resets at a wipe, how "progression" is counted, or where to see the total in the game.
 
 ## Prison and switching servers
 
@@ -49,7 +51,7 @@ We found no official text on:
 
 - how cash, plots, bases, and weapons are converted into jail time or authority (rates, formulas, or item lists);
 - where to see your current jail-time total in the game;
-- the values of the daily and general jail-time limits;
+- whether the December 4 "jail time+" figures are the same as the November 17 "day and general limits for Jail Time," what the plus sign means, whether the 40-year single-server cap resets at a wipe, or where the totals are shown;
 - which Shipments goods need jail time, and how much;
 - whether being arrested or surrendering during a cycle adds jail time;
 - what authority is used for;
@@ -64,6 +66,7 @@ If Kefir publishes any of this, we will update this page and the [patch log](/en
 - [Help Center: What is the Federal Raid (Wipe)?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/)
 - [Help Center: How do I unlock new goods?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1365-how-do-i-unlock-new-goods/)
 - [Help Center: Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 - [Patch notes, November 17, 2026](https://store.steampowered.com/news/app/4262460/view/1849458702693254)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218) (November 13, 2026)

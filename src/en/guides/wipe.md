@@ -19,7 +19,7 @@ The Steam store page describes the same loop in marketing language: in one week 
 
 Official pages do not, in the sources we checked, publish a universal countdown clock for every server, or a list of the exact items that become jail time versus authority. We do not invent those details. Banked money is [safe from theft until the next wipe](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1356-can-my-money-be-stolen/) — it is not safe from the wipe itself.
 
-Source check: December 2, 2026 (verified as of December 2, 2026, US Eastern).
+Source check: December 4, 2026 (verified as of December 4, 2026, US Eastern).
 
 ## Server regions and fresh servers
 
@@ -44,7 +44,7 @@ The Help Center article [Which Server should you choose and how to get access?](
 - **Veterans:** currently requires **at least 500 years of jail time** or purchases of **at least $17.99**, plus **TPM 2.0 and Secure Boot** enabled on your PC.
 - **Repeat Offenders:** "will be available in the future"; currently in development.
 
-These are the restricted servers launched in the [December 1, 2026 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599), which says players on them do not cross paths with players on standard servers and that Kefir may adjust the requirements later. Accumulated jail time carries over between wipes (see above), but official pages do not spell out how the Veterans check counts it or where to see your current total, so we do not guess. Details and the anti-cheat background: [anti-cheat and bans](/en/guides/anti-cheat-bans/). Everything official about jail time and authority is collected in the [jail time guide](/en/guides/jail-time/).
+These are the restricted servers launched in the [December 1, 2026 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599), which says players on them do not cross paths with players on standard servers and that Kefir may adjust the requirements later. The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) added “extended prompts upon entering Seasoned servers if the game identifies TPM 2.0 or Secure Boot errors.” That post uses the name **Seasoned servers**; this Help Center article still uses **Veterans** for the option that requires TPM 2.0 and Secure Boot. Kefir has not said whether the two names refer to the same option, so we do not treat them as the same. Official steps for those errors are on the [error codes page](/en/guides/error-codes/). Accumulated jail time carries over between wipes (see above), but official pages do not spell out how the Veterans check counts it or where to see your current total, so we do not guess. Details and the anti-cheat background: [anti-cheat and bans](/en/guides/anti-cheat-bans/). Everything official about jail time and authority is collected in the [jail time guide](/en/guides/jail-time/).
 
 <div class="sources">
 
@@ -56,6 +56,7 @@ These are the restricted servers launched in the [December 1, 2026 update](https
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 - [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 

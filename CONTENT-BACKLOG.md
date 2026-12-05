@@ -2,7 +2,7 @@
 
 Editorial rule: do not invent mechanics, numbers, or keybinds. A topic moves off this list only when both the English and Chinese pages exist, each claim is cited to an official source, and the source-check date is current.
 
-Verified against official sources as of December 3, 2026 (US Eastern). Steam news checked through the December 1, 2026 "ROB RUN: Update" post; no new Kefir Steam post on December 2 or 3 (only a December 2 third-party PlayGround.ru press item, not used as a source). Help Center checked December 3: no new article after #1396; #1388, #1390–#1395 and #1397–#1430 return 404; robrun.com unchanged.
+Verified against official sources as of December 4, 2026 (US Eastern). Steam news includes the December 4, 2026 "Update" post (gid 1851095567578528, posted 15:03 UTC). Help Center checked December 4: new Error Code Guide section (#1398–#1402, last updated about 13–14 hours before the check); article #1377 ("What should I do if I get an error code?") now returns 404; #1396 and #1389 unchanged in substance; #1388, #1390–#1395, #1397 (Sunday City, not ROB RUN), and #1403–#1440 return 404 or are not ROB RUN articles. robrun.com unchanged.
 
 ## Published in v1
 
@@ -32,6 +32,8 @@ Verified against official sources as of December 3, 2026 (US Eastern). Steam new
 - [x] Jail time and authority after a wipe (December 3, 2026; Help Center 1346, 1365, 1396; November 17 patch notes; December 1 update; November 13 and October 2 FAQs; Power Pyramid)
 - [x] December 2, 2026: Help Center #1396 server types (First-timers / Veterans / Repeat Offenders) applied to wipe, anti-cheat, patch log, sources (EN + ZH)
 - [x] December 1, 2026 update applied: patch log, anti-cheat (restricted servers launched: 500 years jail time or $17.99 purchases, TPM 2.0 + Secure Boot), troubleshooting, shipments, bases (red fuse), settlement ownership
+- [x] December 4, 2026 update applied: patch log, jail time (jail time+ 40-year single-server / daily caps, quoted as written), settlement nickname visibility, voice chat while hiding, vehicle/character collisions, Mesh Fence fix, anti-cheat technical notes and Seasoned-server TPM/Secure Boot prompts, troubleshooting (connection / min image quality)
+- [x] Official error codes guide (December 4, 2026): Help Center Error Code Guide #1398–#1402, including new E-0510–E-0532 TPM / Secure Boot steps; language switcher, hreflang, sitemap; linked from troubleshooting, anti-cheat, and wipe pages
 
 ## Next topics (official-source only)
 
@@ -54,13 +56,13 @@ Write these only when a Help Center article, Steam news post, or other official 
 15. B-Coins and cosmetics / not pay-to-win (short dedicated page if the shop changes).
 16. [x] Kernel-level Easy Anti-Cheat and ban policy, expanded for new players. (Published November 24, 2026; update when restricted servers or hardware bans ship.)
 17. Steam Deck, macOS, and Linux: keep as “not listed on the Steam page” until official requirements change.
-18. [x] Jail time and authority after a wipe, if Kefir later explains how they are used. (November 17, 2026 patch added daily and general jail-time limits; December 1, 2026 update launched restricted servers, some requiring at least 500 years of jail time.) (Published December 3, 2026 (US Eastern) as the jail-time page: Federal Raid conversion, Shipments unlocks, Veterans servers, voice chat in Prison / Lenny's Motel, the unpublished limits, and a list of what is unconfirmed. Kefir has not explained conversion rates, limit values, or what authority does; update the page if they do. Linked from the wipe, shipments, and anti-cheat pages.)
+18. [x] Jail time and authority after a wipe, if Kefir later explains how they are used. (November 17, 2026 patch added daily and general jail-time limits; December 1, 2026 update launched restricted servers, some requiring at least 500 years of jail time.) (Published December 3, 2026 (US Eastern) as the jail-time page. Updated December 4, 2026 with the Steam post's "jail time+" 40-year single-server total and 40-year daily limit, quoted as written; Kefir still has not defined the plus sign, conversion rates, or what authority does.)
 19. [x] Official communities and support email (standalone directory). (Published November 25, 2026 (US Eastern) on the support-and-feedback page, together with #29.)
 20. [x] Update cadence and the 6–12 month Early Access window; a dated patch log that only quotes Steam news. (Published November 26, 2026 (US Eastern) as the updates-and-patch-log page; add each new Steam change post to it.)
 21. [x] Voice chat issues and official microphone-permission steps. (Published November 29, 2026 (Beijing time) on the voice-chat-red-screen-fps-drop page, together with #22 and #23.)
 22. [x] Red screen / HDR official fix, quoted in full from the Help Center.
 23. [x] Mouse-movement FPS drop: quote the official article once it is captured in full. (Captured in full and published November 29, 2026 (Beijing time).)
-24. il2cpp load failure (already in troubleshooting; can split if it stays common).
+24. [x] Official error-code list, including TPM / Secure Boot EAC codes. (Published December 4, 2026 (US Eastern) as the error-codes page, from the new Help Center Error Code Guide, articles 1398–1402. Article #1377 now 404s. il2cpp remains on the troubleshooting page.)
 25. Police badges by district, and buying badges (November 4 notes), if official pages add detail.
 26. Notoriety levels and fence deals, only if Kefir publishes the level table.
 27. Accidental sale of valuable items (keys, lottery tickets, jammer / Buletti / Grand Hotel) — keep as a warning, not an item wiki.

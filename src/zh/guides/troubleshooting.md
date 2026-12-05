@@ -9,7 +9,7 @@ description: 官方给出的加载问题、错误代码、Easy Anti-Cheat、崩�
 permalink: /zh/guides/troubleshooting/
 ---
 
-如果这些步骤仍无法解决，Kefir 建议联系支持。帮助中心在[如何联系支持、找到官方社区？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1381-how-do-i-contact-support-and-find-official-communities/)中公布的邮箱是 **robrun.support@kefircyprus.com**。
+来源核对日期：2026 年 12 月 4 日（verified as of December 4, 2026，美国东部时间）。如果这些步骤仍无法解决，Kefir 建议联系支持。帮助中心在[如何联系支持、找到官方社区？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1381-how-do-i-contact-support-and-find-official-communities/)中公布的邮箱是 **robrun.support@kefircyprus.com**。
 
 ## 游戏无法加载、卡顿或崩溃
 
@@ -35,27 +35,32 @@ Steam 商店页写明，《ROB RUN》使用**内核级** Easy Anti-Cheat。帮�
 
 ## 错误代码
 
-下表中的代码和解决办法，全部来自[出现错误代码该怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1377-what-should-i-do-if-i-get-an-error-code/)。如果代码不在该文中，请复制错误窗口里的文字发给支持，不要轻信非官方对照表。
+以 2026 年 12 月 4 日（美国东部时间）的核对为准，Kefir 把官方错误代码放在了帮助中心的专门栏目[错误代码指南（Error Code Guide）](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)（文章 1398–1402）。旧文[出现错误代码该怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1377-what-should-i-do-if-i-get-an-error-code/)（#1377）在该次核对时返回 HTTP 404。完整官方原文，包括旧表里没有的 TPM 2.0 和安全启动（Secure Boot）长步骤（E-0510–E-0532），见本站的[官方错误代码页](/zh/guides/error-codes/)。如果你的代码不在其中，请复制错误窗口里的文字发给支持，不要轻信非官方对照表。
 
-| 代码 | 帮助中心的说明 | 官方解决办法 |
-| --- | --- | --- |
-| E-0101 / E-0110 | 游戏无法连接到服务器以下载配置或启动数据。 | 检查网络连接，并确认其他网站能正常打开。 |
-| E-0102 | 数据下载出错，或在到达电脑途中被拦截。常见于酒店、咖啡馆、公共 Wi-Fi 等访客网络，或杀毒 / 防火墙干扰。 | 改用没有认证页面的家庭网络，关闭代理，或暂时暂停杀毒软件的 HTTPS 扫描。 |
-| E-0124 | 游戏资源加载系统内部错误。 | 在 Steam 的 Properties 中验证游戏文件完整性。 |
-| E-0201 | 游戏已在运行，但与游戏服务器的连接中断且未能恢复。 | 检查连接并重启游戏。 |
-| E-0202 | 认证服务器没有响应。 | 确认其他网站能打开，并检查网络服务商是否有限制。若仍出现，复制错误文字发给支持。 |
-| E-0301 / E-0302 | 游戏版本过旧。 | 关闭游戏，重启 Steam，并更新游戏。 |
-| E-0303 / E-0304 | 游戏数据下载损坏，或与当前版本不匹配。 | 等待 10 到 15 分钟，关闭代理，在 Steam 的 Properties 中验证文件完整性，并更新游戏。 |
-| E-0401 | Steam 账户认证失败。 | 确认 Steam 处于在线模式，且登录的是正确账户。然后重启 Steam 和游戏。 |
-| E-0403 / E-0404 | 认证问题（Epic Online Services）。 | 在 Steam 中验证文件完整性，把游戏加入杀毒软件白名单，并重启电脑。 |
-| E-0405 | Steam 没有响应，或杀毒软件拦截了游戏的系统库。 | 检查杀毒隔离区，启动 Steam，并验证文件完整性。从 Steam 库直接启动游戏。 |
-| E-0406 | Steam 拒绝认证。 | 确认 Steam 已启动、处于在线状态（不是离线模式），且登录了正确账户。然后重启 Steam 和游戏。 |
-| E-0407 | Steam 认证错误。 | 重启 Steam 和游戏，检查网络，并尝试更换连接方式。若仍出现，复制错误文字发给支持。 |
-| E-0408 | Steam 认证请求超时。 | 确认 Steam 已打开，查看 Steam 服务状态，然后重启 Steam 和游戏。 |
-| E-0501 / E-0502 | Easy Anti-Cheat 未运行、已损坏，或被第三方软件拦截。 | 只通过 Steam 启动游戏，停止杀毒软件，在 Steam 的 Properties 中验证文件完整性，并重启电脑。 |
-| E-0503 | Easy Anti-Cheat 安全违规。 | 验证文件完整性并重新启动游戏。同时检查网络。可尝试在 Wi-Fi 和有线（Ethernet）之间切换，以排除某一种连接方式的问题。 |
-| E-0601 | 未检测到基本输入设备（键盘和鼠标）。常见于远程桌面或云串流。 | 启动游戏前，把实体键盘和鼠标直接接到电脑上，并避免远程访问会话。 |
-| E-0904 | 意外的游戏内部错误。 | 重启游戏。若仍出现，复制错误文字发给支持。 |
+[2026 年 12 月 4 日的更新](https://store.steampowered.com/news/app/4262460/view/1851095567578528)还提到“改进了连接性能”、提高了“游戏设置里的最低画质选项”（未公布新的最低值），以及“进入 Seasoned servers 时，如果游戏检测到 TPM 2.0 或安全启动错误，会显示更详细的提示”。关于 Seasoned 与 Veterans 这两个名称，见[反作弊与封禁](/zh/guides/anti-cheat-bans/)。
+
+该栏目目前记载的代码简述如下：
+
+| 代码 | 帮助中心的说明 |
+| --- | --- |
+| E-0101 / E-0110 | 游戏无法连接到服务器以下载配置或启动数据。通常由网络中断或临时访问限制引起。 |
+| E-0102 | 数据下载出错，或在到达电脑途中被拦截。常见于访客网络或杀毒 / 防火墙干扰。 |
+| E-0124 | 游戏资源加载系统内部错误。请在 Steam 中验证文件完整性。 |
+| E-0201 | 与游戏服务器的连接中断且未能恢复。请检查连接并重启游戏。 |
+| E-0202 | 认证服务器没有响应。 |
+| E-0301 / E-0302 | 游戏版本过旧（尚未下载最新补丁，或自动更新被推迟）。请关闭游戏，重启 Steam，并更新。 |
+| E-0303 / E-0304 | 游戏数据下载损坏，或与当前版本不匹配。 |
+| E-0401 | Steam 账户认证失败（与认证服务器的连接中断，或游戏在离线模式下启动）。 |
+| E-0403 / E-0404 | 认证问题（Epic Online Services）。 |
+| E-0405 | Steam 没有响应，或杀毒软件拦截了游戏的系统库。 |
+| E-0406 | Steam 拒绝认证。 |
+| E-0407 | Steam 认证错误。 |
+| E-0408 | Steam 认证请求超时。 |
+| E-0501 / E-0502 | Easy Anti-Cheat 未运行、已损坏，或被第三方软件拦截。 |
+| E-0503 | Easy Anti-Cheat 安全违规。 |
+| E-0510–E-0532 | Easy Anti-Cheat 无法验证安全启动、系统启动日志（Measured Boot）或 TPM。官方逐步说明见[错误代码页](/zh/guides/error-codes/)。 |
+| E-0601 | 未检测到基本输入设备（键盘和鼠标）。常见于远程桌面或云串流。 |
+| E-0904 | 意外的游戏内部错误。请重启游戏；若仍然出现，复制错误文字发给支持。 |
 
 ## 好友在其他服务器时如何会合
 
@@ -73,7 +78,8 @@ Steam 商店页写明，《ROB RUN》使用**内核级** Easy Anti-Cheat。帮�
 
 - [故障排除与支持](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/)
 - [游戏无法加载或一直卡顿](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1376-the-game-won-t-load-or-keeps-freezing-what-should-i-do/)
-- [出现错误代码该怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1377-what-should-i-do-if-i-get-an-error-code/)
+- [错误代码指南（Error Code Guide）](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [游戏崩溃了怎么办？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1379-what-should-i-do-if-the-game-crashes/)
 - [什么是 Easy Anti-Cheat？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1380-what-is-easy-anti-cheat/)
 - [ROB RUN Ban Policy](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1384-rob-run-ban-policy/)

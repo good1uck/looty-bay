@@ -46,6 +46,8 @@ Kefir 的[入门](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-
 
 11 月 4 日的公告写明：**Buletti** 不再能运输货件。
 
+[2026 年 12 月 4 日的更新](https://store.steampowered.com/news/app/4262460/view/1851095567578528)写明：修复了地块上 Mesh Fence 的问题。公告没有说明原先是什么问题，也没有说明现在的围栏如何运作。
+
 <div class="sources">
 
 ## 来源
@@ -56,6 +58,7 @@ Kefir 的[入门](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-
 - [抢劫与搜刮](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/)
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 
 </div>

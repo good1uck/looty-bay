@@ -9,7 +9,7 @@ description: 《ROB RUN》三个常见问题的帮助中心官方完整步骤：
 permalink: /zh/guides/voice-chat-red-screen-fps-drop/
 ---
 
-本页整理了 Kefir 帮助中心[故障排除与支持（Troubleshooting and Support）](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/)栏目里的三篇短文，按原顺序列出全部步骤。我们不添加任何自己的做法：不改注册表、不改配置文件，也不推荐第三方“提帧”工具。来源核对日期：2026 年 11 月 29 日（verified as of November 29, 2026，北京时间）。本站是非官方粉丝站；如果官方文章有改动，以官方文章为准。
+本页整理了 Kefir 帮助中心[故障排除与支持（Troubleshooting and Support）](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/)栏目里的三篇短文，按原顺序列出全部步骤。我们不添加任何自己的做法：不改注册表、不改配置文件，也不推荐第三方“提帧”工具。来源核对日期：2026 年 12 月 4 日（verified as of December 4, 2026，美国东部时间）。本站是非官方粉丝站；如果官方文章有改动，以官方文章为准。
 
 无法加载、崩溃、错误代码和 Easy Anti-Cheat 等问题，请看[故障排查指南](/zh/guides/troubleshooting/)。
 
@@ -27,6 +27,10 @@ permalink: /zh/guides/voice-chat-red-screen-fps-drop/
 8. 验证游戏文件完整性。文章为此给出了 [Steam 客服的官方说明](https://help.steampowered.com/zh-cn/faqs/view/0C48-FCBD-DA71-93EB)。
 
 文章没有说明有哪几种语音聊天模式，也没说它们在设置菜单的哪个位置，所以我们也不写。
+
+另外，[2026 年 12 月 4 日的更新](https://store.steampowered.com/news/app/4262460/view/1851095567578528)写明：“Now players cannot communicate through the voice channel while they are hiding, e.g. inside a wardrobe or a dumpster”，即玩家在躲藏时（例如躲在衣柜 wardrobe 或垃圾箱 dumpster 里）不能通过语音频道交流。这是一条游戏规则，不是排障步骤。公告没有说明这是否适用于所有地点，除衣柜和垃圾箱外也没有列出其他藏身处，因此我们不做补充。
+
+[2026 年 11 月 17 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849458702693254)还规定：没有地块、或尚未累计任何刑期（Jail Time）的玩家，在监狱（Prison）和 Lenny’s Motel 中不能使用语音聊天。见[刑期指南](/zh/guides/jail-time/)。
 
 ## 屏幕变红
 
@@ -53,6 +57,8 @@ permalink: /zh/guides/voice-chat-red-screen-fps-drop/
 
 ## 来源
 
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
+- [2026 年 11 月 17 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849458702693254)
 - [What should I do if voice chat is not working?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/)（Kefir 帮助中心）
 - [What should I do if the screen turns red?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/)（Kefir 帮助中心）
 - [What should I do if my FPS drops drastically when moving the mouse?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1383-what-should-i-do-if-my-fps-drops-drastically-when-moving-the-mouse/)（Kefir 帮助中心）

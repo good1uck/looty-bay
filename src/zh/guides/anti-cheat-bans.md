@@ -9,14 +9,14 @@ description: Kefir 官方对 Easy Anti-Cheat、《ROB RUN》封禁政策、封�
 permalink: /zh/guides/anti-cheat-bans/
 ---
 
-本页汇总官方来源中关于作弊和封禁的内容：Steam 商店页、三篇帮助中心文章，以及 Kefir 截至 2026 年 12 月 1 日发布的 Steam 公告。来源核对日期：2026 年 12 月 2 日（verified as of December 2, 2026，美国东部时间）。本页不构成法律意见，也不能替代官方原文。官方没有公开检测手段，并表示可以不予披露，所以本页不对此做任何猜测。
+本页汇总官方来源中关于作弊和封禁的内容：Steam 商店页、帮助中心文章（包括 2026 年 12 月 4 日的错误代码指南），以及 Kefir 截至 2026 年 12 月 4 日发布的 Steam 公告。来源核对日期：2026 年 12 月 4 日（verified as of December 4, 2026，美国东部时间）。本页不构成法律意见，也不能替代官方原文。官方没有公开检测手段，并表示可以不予披露，所以本页不对此做任何猜测。
 
 ## Easy Anti-Cheat
 
 - [Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)写明，《ROB RUN》使用**内核级** Easy Anti-Cheat（简称 EAC）。
 - 帮助中心文章[什么是 Easy Anti-Cheat？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1380-what-is-easy-anti-cheat/)说，EAC 用于防止作弊，使用作弊将导致**永久封禁**。如果遇到 EAC 错误，请向支持发送截图和你的 UID。
 
-EAC 相关错误代码（E-0501、E-0502、E-0503）及官方解决办法见[故障排除](/zh/guides/troubleshooting/)。
+EAC 相关错误代码，包括帮助中心[错误代码指南（Error Code Guide）](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)新增的 TPM 2.0 和安全启动（Secure Boot）代码（E-0501–E-0532），以及官方步骤，见本站的[错误代码页](/zh/guides/error-codes/)。
 
 ## 《ROB RUN》封禁政策
 
@@ -76,7 +76,9 @@ EAC 相关错误代码（E-0501、E-0502、E-0503）及官方解决办法见[故
 - 限制服务器上的玩家与普通服务器的玩家**不会相遇**。各类服务器的防护手段、反作弊及其更新都相同。
 - Kefir 还修复了几个有时导致**玩家举报**发送失败的问题。
 
-公告没有说明哪些地区有限制服务器、共有多少台，所以我们不做猜测。如何开启 TPM 2.0 或安全启动取决于你的电脑，《ROB RUN》官方页面没有说明。
+公告没有说明哪些地区有限制服务器、共有多少台，所以我们不做猜测。
+
+[2026 年 12 月 4 日的更新](https://store.steampowered.com/news/app/4262460/view/1851095567578528)增加了“进入 Seasoned servers 时，如果游戏检测到 TPM 2.0 或安全启动错误，会显示更详细的提示”，并提到对反作弊系统做了技术改进，但没有说明细节。该公告使用的名称是 **Seasoned servers**。下文帮助中心文章列出的仍是 **First-timers**（新手服）、**Veterans**（老手服）和 **Repeat Offenders**（惯犯服）；Kefir 没有说明 “Seasoned” 是不是其中某一项的别称，因此我们不把它们当成同一个名称。相关错误代码的官方 BIOS、TPM 和安全启动步骤，现已写在帮助中心文章 [Anti-Cheat](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1401-anti-cheat/)（#1401）和本站的[错误代码页](/zh/guides/error-codes/)中。
 
 ### 帮助中心：新手服、老手服和惯犯服
 
@@ -105,5 +107,7 @@ EAC 相关错误代码（E-0501、E-0502、E-0503）及官方解决办法见[故
 - [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426)（2026 年 11 月 23 日）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
 - [Which Server should you choose and how to get access?（该选哪个服务器？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
+- [Error Code Guide: Anti-Cheat](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1401-anti-cheat/)（#1401）
 
 </div>

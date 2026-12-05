@@ -39,6 +39,10 @@ In the same FAQ, under “Why Can You Jump Over a Property Fence in a Car?”, K
 
 A [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) says the **Buletti** can no longer transport shipments. The Help Center transport articles do not define the Buletti further. In the same November 13 FAQ, while discussing accidental sales of valuable items, Kefir gave this example: a jammer is needed to steal the Buletti from the Grand Hotel. Official pages we checked do not say whether that is the only way to obtain one, so we stop there. Shipments themselves are covered in the [bases guide](/en/guides/bases/).
 
+## December 4, 2026 patch note
+
+The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) says Kefir "Adjusted the way collisions between vehicles and characters are handled." The post does not describe the old or new behavior, so we do not either.
+
 <div class="sources">
 
 ## Sources
@@ -50,5 +54,6 @@ A [November 4, 2026 announcement](https://store.steampowered.com/news/app/426246
 - [Transport](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/135-transport/)
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055) (November 4, 2026)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218) (November 13, 2026)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 
 </div>

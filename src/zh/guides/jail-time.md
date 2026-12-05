@@ -9,7 +9,7 @@ description: 《ROB RUN》每周的联邦突袭如何把你的资产转换成刑
 permalink: /zh/guides/jail-time/
 ---
 
-本页汇总了我们能找到的、关于《ROB RUN》中**刑期**（游戏内术语：**Jail Time**）和 **authority** 的全部官方说法，来源是 Kefir 帮助中心和 Kefir 在 [Steam 新闻页](https://store.steampowered.com/news/app/4262460)上发布的公告。来源核对日期：2026 年 12 月 3 日（verified as of December 3, 2026，美国东部时间）。本站为非官方粉丝站点。Kefir **没有**完整说明刑期如何计算、authority 有什么作用，因此本页有不少内容是在说明哪些仍未确认。
+本页汇总了我们能找到的、关于《ROB RUN》中**刑期**（游戏内术语：**Jail Time**）和 **authority** 的全部官方说法，来源是 Kefir 帮助中心和 Kefir 在 [Steam 新闻页](https://store.steampowered.com/news/app/4262460)上发布的公告。来源核对日期：2026 年 12 月 4 日（verified as of December 4, 2026，美国东部时间）。本站为非官方粉丝站点。Kefir **没有**完整说明刑期如何计算、authority 有什么作用，因此本页有不少内容是在说明哪些仍未确认。
 
 ## 刑期从哪里来：联邦突袭
 
@@ -33,7 +33,9 @@ Kefir 上线前发布的 [Frequently Asked Questions](https://store.steampowered
 
 ## 每日刑期上限与总上限
 
-同一份 [11 月 17 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849458702693254)说，Kefir “加入了刑期的每日上限和总上限”（day and general limits for Jail Time）。说明里**没有**公布具体数值，我们也没有找到公布数值的官方页面，因此不做猜测。
+[2026 年 11 月 17 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849458702693254)曾写明，Kefir “加入了刑期的每日上限和总上限”（day and general limits for Jail Time），但那篇说明**没有**公布具体数值。
+
+[2026 年 12 月 4 日的更新](https://store.steampowered.com/news/app/4262460/view/1851095567578528)是我们找到的第一篇给出数字的官方公告。原文是：把同一台服务器上通过成长（progression）累计的 jail time+ 限制为总计 40 年；每日上限仍为 40 年。我们按原文转述：公告写的是 **jail time+**，而不只是 “Jail Time”，并且没有解释加号的含义，因此我们不能把两者当作已经证实是同一回事。公告明确写出的内容是：在**单一服务器**上，通过成长累计的 **jail time+** 上限为 **40 年**，以及**每日**上限仍为 **40 年**。它没有说明这个上限会不会在清档时重置、“成长”如何计算，以及在游戏里哪里能看到累计值。
 
 ## 监狱与换服
 
@@ -49,7 +51,7 @@ Kefir 上线前发布的 [Frequently Asked Questions](https://store.steampowered
 
 - 现金、地块、基地和武器如何换算成刑期或 authority（比例、公式或物品清单）；
 - 在游戏里哪里能看到自己当前的刑期总数；
-- 每日刑期上限和总上限的具体数值；
+- 12 月 4 日公告里的 “jail time+” 数字，是否就是 11 月 17 日所说的“每日上限和总上限”；加号是什么意思；40 年的单服上限会不会在清档时重置；以及这些数值在游戏里哪里显示；
 - 哪些货件商品需要刑期，需要多少；
 - 本轮中被捕或投降是否会增加刑期；
 - authority 的用途；
@@ -64,6 +66,7 @@ Kefir 上线前发布的 [Frequently Asked Questions](https://store.steampowered
 - [帮助中心：What is the Federal Raid (Wipe)?（什么是联邦突袭？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/)
 - [帮助中心：How do I unlock new goods?（怎么解锁新商品？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1365-how-do-i-unlock-new-goods/)
 - [帮助中心：Which Server should you choose and how to get access?（该选哪个服务器？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
 - [2026 年 11 月 17 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849458702693254)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)（2026 年 11 月 13 日）

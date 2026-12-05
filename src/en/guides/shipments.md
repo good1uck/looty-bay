@@ -9,7 +9,7 @@ description: Where to open the Shipments tab, what Kefir says unlocks new goods 
 permalink: /en/guides/shipments/
 ---
 
-This page collects everything official sources say about the **Shipments** tab in ROB RUN, the menu where you unlock new goods. Kefir has **not** published an unlock tree, a list of goods per level, prices, or jail-time thresholds, so this page does not list any. Source check: November 29, 2026 (verified as of November 29, 2026, US Eastern). This is an unofficial fan site; if an official page changes, trust the official page.
+This page collects everything official sources say about the **Shipments** tab in ROB RUN, the menu where you unlock new goods. Kefir has **not** published an unlock tree, a list of goods per level, prices, or jail-time thresholds, so this page does not list any. Source check: December 4, 2026 (verified as of December 4, 2026, US Eastern). This is an unofficial fan site; if an official page changes, trust the official page.
 
 ## What the Help Center says
 
@@ -46,7 +46,7 @@ Before launch, two developer posts described the same idea. They came out before
 
 The Help Center's [Federal Raid (Wipe)](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/) article says that every seven days plots, bases, weapons, and cash are wiped and converted into jail time and authority, and that accumulated jail time carries over. So jail time is one unlock route that survives a wipe. See the [wipe guide](/en/guides/wipe/).
 
-The November 17 patch also "introduced the day and general limits for Jail Time." The notes do not publish the limits. Separately, the November 23 [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426) post said planned restricted servers may require a minimum amount of jail time. The [December 1, 2026 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) launched them: depending on the server, joining requires either at least 500 years of jail time or at least $17.99 in total in-game purchases. See the [anti-cheat guide](/en/guides/anti-cheat-bans/) and the [jail time guide](/en/guides/jail-time/).
+The November 17 patch also "introduced the day and general limits for Jail Time." Those notes did not publish the values. The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) later stated a 40-year cap on "jail time+" accumulation for progression on a single server, with a daily limit of 40 years remaining; see the [jail time guide](/en/guides/jail-time/) for the exact wording and what is still unconfirmed. Separately, the November 23 [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426) post said planned restricted servers may require a minimum amount of jail time. The [December 1, 2026 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) launched them: depending on the server, joining requires either at least 500 years of jail time or at least $17.99 in total in-game purchases. See the [anti-cheat guide](/en/guides/anti-cheat-bans/) and the [jail time guide](/en/guides/jail-time/).
 
 ## "Shipments" as items
 

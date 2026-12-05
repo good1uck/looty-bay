@@ -30,6 +30,7 @@ This site only treats the following as official. Fan wikis, videos, and third-pa
 - [STEAM AWARDS](https://store.steampowered.com/news/app/4262460/view/1849827110446112) (November 24, 2026)
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024) (November 27, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 
 Pre-launch posts (before the November 4, 2026 Early Access launch; later patches may have changed details):
 
@@ -63,7 +64,7 @@ A full list is on the [Steam news page for the game](https://store.steampowered.
 - [Will the game receive updates?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1366-will-the-game-receive-updates/)
 - [What are the system requirements?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1375-what-are-the-system-requirements/)
 - [The game won't load or keeps freezing](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1376-the-game-won-t-load-or-keeps-freezing-what-should-i-do/)
-- [What should I do if I get an error code?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1377-what-should-i-do-if-i-get-an-error-code/)
+- [Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/) (articles 1398–1402; the older article #1377 returned HTTP 404 as of December 4, 2026)
 - [What should I do if the game crashes?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1379-what-should-i-do-if-the-game-crashes/)
 - [What is Easy Anti-Cheat?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1380-what-is-easy-anti-cheat/)
 - [How do I contact support and find official communities?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1381-how-do-i-contact-support-and-find-official-communities/)

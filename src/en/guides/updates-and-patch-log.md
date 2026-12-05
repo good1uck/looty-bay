@@ -9,7 +9,7 @@ description: How long Kefir expects ROB RUN to stay in Early Access, where updat
 permalink: /en/guides/updates-and-patch-log/
 ---
 
-This page only summarizes what Kefir has posted on the [ROB RUN Steam news page](https://store.steampowered.com/news/app/4262460), the [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/), and the [Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/). Each entry links to the original post, and the official post is the one to trust. Source check: December 2, 2026 (verified as of December 2, 2026, US Eastern). This is an unofficial fan site.
+This page only summarizes what Kefir has posted on the [ROB RUN Steam news page](https://store.steampowered.com/news/app/4262460), the [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/), and the [Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/). Each entry links to the original post, and the official post is the one to trust. Source check: December 4, 2026 (verified as of December 4, 2026, US Eastern). This is an unofficial fan site.
 
 ## How long Early Access is expected to last
 
@@ -96,6 +96,23 @@ Kefir's [November 24, 2026 post](https://store.steampowered.com/news/app/4262460
 
 **Help Center follow-up (checked December 2, 2026):** the new article [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/) names the Server window options **First-timers** (open to anyone), **Veterans** (currently at least 500 years of jail time or at least $17.99 in purchases, plus TPM 2.0 and Secure Boot), and **Repeat Offenders** (in development). There was no new Steam change post on December 2, 2026. See [wipes and servers](/en/guides/wipe/).
 
+### December 4, 2026: Update
+
+[Read the post](https://store.steampowered.com/news/app/4262460/view/1851095567578528). Kefir said it is focused on combating cheaters, that development of the planned update will therefore take longer, and that until that update is released it will mainly roll out minor updates. This post is one of those minor updates. The list:
+
+- Limited **jail time+** accumulation for progression on a single server to **40 years in total**. The daily limit of **40 years** remains. The post uses the wording "jail time+" and does not define the plus sign; see the [jail time guide](/en/guides/jail-time/).
+- Added extended prompts upon entering **Seasoned servers** if the game identifies TPM 2.0 or Secure Boot errors. Official steps for those errors are in the Help Center [Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/) and on our [error codes page](/en/guides/error-codes/). The post uses the name "Seasoned servers"; the Help Center article on the Server window still lists **First-timers**, **Veterans**, and **Repeat Offenders**. Kefir has not said whether "Seasoned" is another name for one of those options, so we do not treat them as the same.
+- Hid the settlement owner's nickname for all players except the owner themselves, their party, and clan members (see [settlement ownership](/en/guides/settlement-ownership/)).
+- Players cannot communicate through the voice channel while they are hiding, for example inside a wardrobe or a dumpster (see [voice chat](/en/guides/voice-chat-red-screen-fps-drop/)).
+- Adjusted the way collisions between vehicles and characters are handled. The post does not describe the new behavior (see [vehicles](/en/guides/vehicles/)).
+- Fixed the issue with the Mesh Fence on a land plot (see [bases](/en/guides/bases/)).
+- Technical improvements to the anti-cheat system (no further detail).
+- Some improvements to connection performance.
+- Increased the minimum image quality setting in the game settings. The post does not publish the new minimum value.
+- Fixed a number of visual errors and updated the localization.
+
+**Help Center follow-up (checked December 4, 2026):** Kefir published a new [Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/) section (articles 1398–1402), including previously unpublished Easy Anti-Cheat, TPM 2.0, and Secure Boot codes (E-0510–E-0532). The older article “What should I do if I get an error code?” (#1377) returned HTTP 404 on this check. See [official error codes](/en/guides/error-codes/) and [troubleshooting](/en/guides/troubleshooting/). The official site robrun.com was unchanged.
+
 ## Announced, but not shipped yet
 
 These come from official posts and are plans, not features. None has an announced release date unless one is stated.
@@ -107,7 +124,7 @@ These come from official posts and are plans, not features. None has an announce
 - **Property defenses:** Kefir will work on making it harder to breach someone else's territory on foot or by car (November 13 FAQ).
 - **Valuable items:** Kefir will look into making the purpose of valuable items clearer and protecting them from accidental sale (November 13 FAQ).
 - **Asia or Oceania servers:** being explored, but "such an expansion won't be possible until at least the end of this year" (November 13 FAQ).
-- **Anti-cheat:** Kefir says it is still testing and improving its anti-cheat systems, including hardware bans, and was temporarily delaying some upcoming in-game mechanics to prioritize this ([November 23 post](https://store.steampowered.com/news/app/4262460/view/1849827110441426)). The restricted servers announced on November 23 shipped in the [December 1 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599); hardware bans are not described as live.
+- **Anti-cheat:** Kefir says it is still testing and improving its anti-cheat systems, including hardware bans, and was temporarily delaying some upcoming in-game mechanics to prioritize this ([November 23 post](https://store.steampowered.com/news/app/4262460/view/1849827110441426)). The restricted servers announced on November 23 shipped in the [December 1 update](https://store.steampowered.com/news/app/4262460/view/1850460853003599); hardware bans are not described as live. The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) repeats that the focus is on combating cheaters, that development of the planned update will take longer, and that until it is released Kefir will mainly roll out minor updates.
 
 ## What we do not know
 
@@ -127,6 +144,8 @@ Kefir has not published version numbers, patch sizes, a roadmap with dates, or a
 - [STEAM AWARDS](https://store.steampowered.com/news/app/4262460/view/1849827110446112) (November 24, 2026)
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024) (November 27, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Help Center: Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
+- [Help Center: Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)
 
 </div>

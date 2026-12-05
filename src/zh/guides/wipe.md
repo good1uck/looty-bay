@@ -19,7 +19,7 @@ Steam 商店页用宣传语气描述了同一循环：一周之内，你可以�
 
 我们核对过的官方页面，没有公布适用于所有服务器的统一倒计时界面，也没有列出哪些东西会分别变成刑期或 authority。这些细节我们不编造。存进银行的钱[在下一次清档之前不会被偷](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1356-can-my-money-be-stolen/)——但躲不过清档本身。
 
-来源核对日期：2026 年 12 月 2 日（verified as of December 2, 2026，美国东部时间）。
+来源核对日期：2026 年 12 月 4 日（verified as of December 4, 2026，美国东部时间）。
 
 ## 服务器地区和新服
 
@@ -44,7 +44,7 @@ Steam 商店页用宣传语气描述了同一循环：一周之内，你可以�
 - **老手服（Veterans）**：目前要求**刑期至少 500 年**或**消费至少 17.99 美元**，并且电脑须开启 **TPM 2.0 和安全启动（Secure Boot）**。
 - **惯犯服（Repeat Offenders）**：“将在未来开放”，目前仍在开发中。
 
-这些就是 [2026 年 12 月 1 日更新](https://store.steampowered.com/news/app/4262460/view/1850460853003599)上线的限制服务器。公告说，这些服务器上的玩家不会与普通服务器的玩家相遇，Kefir 之后也可能调整准入要求。累计刑期在清档后会保留（见上文），但官方页面没有具体说明老手服如何计算刑期，也没有说明在哪里查看自己当前的总数，所以我们不做猜测。更多背景见[反作弊与封禁](/zh/guides/anti-cheat-bans/)。关于刑期和 authority 的全部官方说法，见[刑期指南](/zh/guides/jail-time/)。（中文服务器名称为本站意译，游戏内以英文名称为准。）
+这些就是 [2026 年 12 月 1 日更新](https://store.steampowered.com/news/app/4262460/view/1850460853003599)上线的限制服务器。公告说，这些服务器上的玩家不会与普通服务器的玩家相遇，Kefir 之后也可能调整准入要求。[2026 年 12 月 4 日的更新](https://store.steampowered.com/news/app/4262460/view/1851095567578528)增加了“进入 Seasoned servers 时，如果游戏检测到 TPM 2.0 或安全启动错误，会显示更详细的提示”。该公告使用的名称是 **Seasoned servers**；这篇帮助中心文章把需要 TPM 2.0 和安全启动的选项仍称为 **Veterans**（老手服）。Kefir 没有说明这两个名称是否指同一选项，因此我们不把它们当成一回事。这些错误的官方步骤见[错误代码页](/zh/guides/error-codes/)。累计刑期在清档后会保留（见上文），但官方页面没有具体说明老手服如何计算刑期，也没有说明在哪里查看自己当前的总数，所以我们不做猜测。更多背景见[反作弊与封禁](/zh/guides/anti-cheat-bans/)。关于刑期和 authority 的全部官方说法，见[刑期指南](/zh/guides/jail-time/)。（中文服务器名称为本站意译，游戏内以英文名称为准。）
 
 <div class="sources">
 
@@ -56,6 +56,7 @@ Steam 商店页用宣传语气描述了同一循环：一周之内，你可以�
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
 - [Which Server should you choose and how to get access?（该选哪个服务器？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 

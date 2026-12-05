@@ -9,14 +9,14 @@ description: What Kefir officially says about Easy Anti-Cheat, the ROB RUN ban p
 permalink: /en/guides/anti-cheat-bans/
 ---
 
-This page collects what official sources say about cheating and bans: the Steam store page, three Help Center articles, and Kefir’s Steam posts up to December 1, 2026. Source check: December 2, 2026 (verified as of December 2, 2026, US Eastern). It is not legal advice and does not replace the official text. Official pages do not publish detection methods, and Kefir says it may keep them private, so this page does not speculate about them.
+This page collects what official sources say about cheating and bans: the Steam store page, Help Center articles (including the December 4, 2026 Error Code Guide), and Kefir’s Steam posts up to December 4, 2026. Source check: December 4, 2026 (verified as of December 4, 2026, US Eastern). It is not legal advice and does not replace the official text. Official pages do not publish detection methods, and Kefir says it may keep them private, so this page does not speculate about them.
 
 ## Easy Anti-Cheat
 
 - The [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/) says ROB RUN uses **kernel-level Easy Anti-Cheat** (EAC).
 - [What is Easy Anti-Cheat?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1380-what-is-easy-anti-cheat/) says EAC protects the game from cheats and that using them results in a **permanent ban**. If you get an EAC error, send support a screenshot and your UID.
 
-EAC error codes (E-0501, E-0502, E-0503) and their official fixes are in the [troubleshooting guide](/en/guides/troubleshooting/).
+EAC error codes, including the TPM 2.0 and Secure Boot codes added in the Help Center [Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/) (E-0501–E-0532), are listed with the official steps on our [error codes page](/en/guides/error-codes/).
 
 ## The ROB RUN ban policy
 
@@ -76,7 +76,9 @@ The [December 1, 2026 update post](https://store.steampowered.com/news/app/42624
 - Players on restricted servers **do not cross paths** with players on standard servers. Protection methods, anti-cheat, and its updates stay the same across all server types.
 - Kefir also fixed several issues that sometimes prevented **player reports** from being sent.
 
-The post does not say which regions have restricted servers or how many there are, so we do not guess. How to turn TPM 2.0 or Secure Boot on depends on your PC and is not explained in official ROB RUN pages.
+The post does not say which regions have restricted servers or how many there are, so we do not guess.
+
+The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) added “extended prompts upon entering Seasoned servers if the game identifies TPM 2.0 or Secure Boot errors,” and mentioned further technical improvements to the anti-cheat system without describing them. That post uses the name **Seasoned servers**. The Help Center article below still lists **First-timers**, **Veterans**, and **Repeat Offenders**; Kefir has not said whether “Seasoned” is another name for one of those options, so we do not treat them as the same. Official BIOS, TPM, and Secure Boot steps for the related error codes are now in Help Center article [Anti-Cheat](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1401-anti-cheat/) (#1401) and on our [error codes page](/en/guides/error-codes/).
 
 ### Help Center: First-timers, Veterans, and Repeat Offenders
 
@@ -105,5 +107,7 @@ We could not find official text on: how to report a cheater beyond the death-scr
 - [Anti-Cheat Measures and Servers](https://store.steampowered.com/news/app/4262460/view/1849827110441426) (November 23, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 - [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
+- [Error Code Guide: Anti-Cheat](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1401-anti-cheat/) (#1401)
 
 </div>

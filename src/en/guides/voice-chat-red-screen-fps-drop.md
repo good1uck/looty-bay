@@ -9,7 +9,7 @@ description: The full official Help Center checklists for three common ROB RUN p
 permalink: /en/guides/voice-chat-red-screen-fps-drop/
 ---
 
-This page collects three short Help Center articles from Kefir's [Troubleshooting and Support](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/) section and lists every step they give, in the same order. We add nothing of our own: no registry edits, config files, or third-party "FPS boost" tweaks. Source check: November 29, 2026 (verified as of November 29, 2026, Beijing time). This is an unofficial fan site; if the official article changes, trust the article.
+This page collects three short Help Center articles from Kefir's [Troubleshooting and Support](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/140-troubleshooting-and-support/) section and lists every step they give, in the same order. We add nothing of our own: no registry edits, config files, or third-party "FPS boost" tweaks. Source check: December 4, 2026 (verified as of December 4, 2026, US Eastern). This is an unofficial fan site; if the official article changes, trust the article.
 
 For loading problems, crashes, error codes, and Easy Anti-Cheat, see the main [troubleshooting guide](/en/guides/troubleshooting/).
 
@@ -27,6 +27,10 @@ The article [What should I do if voice chat is not working?](https://kefirgames.
 8. Verify the integrity of the game files. The article points to the official [Steam Support instructions](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB) for this.
 
 The article does not name the voice chat modes or say where they are in the settings menu, so we do not either.
+
+Separately, the [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) says: "Now players cannot communicate through the voice channel while they are hiding, e.g. inside a wardrobe or a dumpster." That is a game rule, not a troubleshooting step. The post does not say whether this applies in every location, or list other hiding spots besides a wardrobe and a dumpster, so we do not add any.
+
+The [November 17, 2026 patch notes](https://store.steampowered.com/news/app/4262460/view/1849458702693254) also restrict voice chat in the Prison and at Lenny's Motel for players who don't own a land plot or haven't accumulated any Jail Time yet. See the [jail time guide](/en/guides/jail-time/).
 
 ## The screen turns red
 
@@ -53,6 +57,8 @@ The articles do not give a recommended polling-rate value, specific driver or BI
 
 ## Sources
 
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
+- [Patch notes, November 17, 2026](https://store.steampowered.com/news/app/4262460/view/1849458702693254)
 - [What should I do if voice chat is not working?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1387-what-should-i-do-if-voice-chat-is-not-working/) (Kefir Help Center)
 - [What should I do if the screen turns red?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1385-what-should-i-do-if-the-screen-turns-red/) (Kefir Help Center)
 - [What should I do if my FPS drops drastically when moving the mouse?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1383-what-should-i-do-if-my-fps-drops-drastically-when-moving-the-mouse/) (Kefir Help Center)

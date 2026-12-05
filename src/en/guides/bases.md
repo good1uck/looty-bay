@@ -46,6 +46,8 @@ The [Transport](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/135-tr
 
 The November 4 announcement says the **Buletti** can no longer transport shipments.
 
+The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) says it "Fixed the issue with the Mesh Fence on a land plot." The post does not describe what the issue was or how the fence works now.
+
 <div class="sources">
 
 ## Sources
@@ -56,6 +58,7 @@ The November 4 announcement says the **Buletti** can no longer transport shipmen
 - [Looting and Robbing](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/)
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 
 </div>
