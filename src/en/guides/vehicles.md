@@ -37,7 +37,7 @@ In the same FAQ, under “Why Can You Jump Over a Property Fence in a Car?”, K
 
 ## The Buletti and shipments
 
-A [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) says the **Buletti** can no longer transport shipments. The Help Center transport articles do not define the Buletti further. In the same November 13 FAQ, while discussing accidental sales of valuable items, Kefir gave this example: a jammer is needed to steal the Buletti from the Grand Hotel. Official pages we checked do not say whether that is the only way to obtain one, so we stop there. Shipments themselves are covered in the [bases guide](/en/guides/bases/).
+A [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) says the **Buletti** can no longer transport shipments. The Help Center transport articles do not define the Buletti further. In the same November 13 FAQ, while discussing accidental sales of valuable items, Kefir gave this example: a jammer is needed to steal the Buletti from the Grand Hotel. Official pages we checked do not say whether that is the only way to obtain one, so we stop there. Shipments themselves are covered in the [bases guide](/en/guides/bases/) and the [cargo guide](/en/guides/cargo/).
 
 ## December 4, 2026 patch note
 

@@ -25,6 +25,7 @@ const paths = {
   "streamer-mode": { en: "/en/guides/streamer-mode/", zh: "/zh/guides/streamer-mode/" },
   "jail-time": { en: "/en/guides/jail-time/", zh: "/zh/guides/jail-time/" },
   "error-codes": { en: "/en/guides/error-codes/", zh: "/zh/guides/error-codes/" },
+  cargo: { en: "/en/guides/cargo/", zh: "/zh/guides/cargo/" },
 };
 
 export default {

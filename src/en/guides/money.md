@@ -23,7 +23,7 @@ Kefir does not, in that article, rank these methods by profit or publish payout 
 
 In a [November 13, 2026 FAQ](https://store.steampowered.com/news/app/4262460/view/1849192144187218), Kefir said **solo players** get built-in perks, “such as Notoriety level 4 right from the start, along with bonuses when selling goods and collecting loot.” The post does not spell out the size of those bonuses.
 
-The [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) said Kefir massively increased profits from base businesses, including farms, labs, and contraband; increased cash found in dumpsters; and made dismantling and selling shipments more profitable while reducing drop rates and increasing dismantling time. Those are patch notes, not a current price list.
+The [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) said Kefir massively increased profits from base businesses, including farms, labs, and contraband; increased cash found in dumpsters; and made dismantling and selling shipments more profitable while reducing drop rates and increasing dismantling time. Those are patch notes, not a current price list. What official pages say — and do not say — about cargo, dumpster cash, and dismantling shipments is collected on the [cargo guide](/en/guides/cargo/).
 
 ## Selling loot
 

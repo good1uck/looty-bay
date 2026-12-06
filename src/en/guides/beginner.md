@@ -30,7 +30,7 @@ In a [November 4, 2026 announcement](https://store.steampowered.com/news/app/426
 
 The Getting Started section says weapons spawn as city loot and can also be bought on the **Black Market** — either directly from **Lenny** or through the laptop at your base. Official pages do not publish a starter buy list, so we do not invent one.
 
-To earn, the Help Center lists official methods: collect and sell loot, haul and flip cargo, produce goods at your base, or join the police. Settlement owners and clans that control territories also collect taxes. Details are on the [money guide](/en/guides/money/).
+To earn, the Help Center lists official methods: collect and sell loot, haul and flip cargo, produce goods at your base, or join the police. Settlement owners and clans that control territories also collect taxes. Details are on the [money guide](/en/guides/money/). Official pages say very little about cargo itself; see the [cargo guide](/en/guides/cargo/).
 
 To open a bank account, [visit the Looty Bay Bank as a Civilian](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1355-how-do-i-open-a-bank-account-and-why-launder-money/), then run cash through the **Laundering Desk** at your base. Laundering takes time. [Cash can be stolen or confiscated](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1356-can-my-money-be-stolen/); banked money is safe from theft until the next wipe. You can only [store cash at Lenny’s](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/); stolen goods can go in your base, but other players can raid you.
 

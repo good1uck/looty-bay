@@ -55,7 +55,7 @@ Patch notes also use "shipments" for items you carry and break down:
 - The November 4 announcement made "dismantling and selling shipments much more profitable," but reduced their drop rates and made dismantling take longer.
 - The same announcement says the **Buletti** can no longer transport shipments. See the [vehicles guide](/en/guides/vehicles/).
 
-Official pages do not explain how these shipment items relate to the Shipments tab. We do not assume a link.
+Official pages do not explain how these shipment items relate to the Shipments tab. We do not assume a link. The [cargo guide](/en/guides/cargo/) collects the official wording on cargo, dumpster cash, and these shipment items, and notes the same gap.
 
 ## Not officially published (as of this check)
 

@@ -37,7 +37,7 @@ permalink: /zh/guides/vehicles/
 
 ## Buletti 与货件
 
-[2026 年 11 月 4 日的公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)写明：**Buletti** 不再能运输货件（shipments）。帮助中心的交通工具条目没有进一步解释 Buletti 是什么。在上述 11 月 13 日问答里，谈到误卖掉贵重物品时，Kefir 举过这个例子：要从 Grand Hotel（格兰酒店）偷走 Buletti，需要干扰器（jammer）。我们核对过的官方页面没有说明这是不是获得它的唯一途径，因此写到这里为止。货件本身见[基地指南](/zh/guides/bases/)。
+[2026 年 11 月 4 日的公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)写明：**Buletti** 不再能运输货件（shipments）。帮助中心的交通工具条目没有进一步解释 Buletti 是什么。在上述 11 月 13 日问答里，谈到误卖掉贵重物品时，Kefir 举过这个例子：要从 Grand Hotel（格兰酒店）偷走 Buletti，需要干扰器（jammer）。我们核对过的官方页面没有说明这是不是获得它的唯一途径，因此写到这里为止。货件本身见[基地指南](/zh/guides/bases/)和[货物指南](/zh/guides/cargo/)。
 
 ## 2026 年 12 月 4 日更新说明
 

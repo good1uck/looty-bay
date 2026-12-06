@@ -30,7 +30,7 @@ permalink: /zh/guides/beginner/
 
 入门栏目写明：武器会作为城市战利品刷新，也可以在**黑市**（Black Market）购买——既可以直接从 **Lenny** 处买，也可以通过基地里的笔记本电脑购买。官方页面没有公布入门采购清单，所以我们也不编一份。
 
-赚钱方面，帮助中心列出的官方途径是：收集并出售战利品、运输并倒卖货物、在基地生产、或加入警察。定居点（settlement）所有者和控制地盘的帮派（clan）也可以收税。细节见[赚钱指南](/zh/guides/money/)。
+赚钱方面，帮助中心列出的官方途径是：收集并出售战利品、运输并倒卖货物、在基地生产、或加入警察。定居点（settlement）所有者和控制地盘的帮派（clan）也可以收税。细节见[赚钱指南](/zh/guides/money/)。官方对货物（cargo）本身着墨很少，见[货物指南](/zh/guides/cargo/)。
 
 要开银行账户，请[以平民身份前往 Looty Bay Bank](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1355-how-do-i-open-a-bank-account-and-why-launder-money/)，再把现金放到基地的**洗钱桌**（Laundering Desk）上处理。洗钱需要时间。[现金可能被偷走或没收](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1356-can-my-money-be-stolen/)；存进银行的钱在下一次清档之前不会被偷，但躲不过清档本身。现金只能存放在 [Lenny’s](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/)；赃物可以放进基地，但其他玩家可以来抄家。
 
