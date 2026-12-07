@@ -26,6 +26,7 @@ const paths = {
   "jail-time": { en: "/en/guides/jail-time/", zh: "/zh/guides/jail-time/" },
   "error-codes": { en: "/en/guides/error-codes/", zh: "/zh/guides/error-codes/" },
   cargo: { en: "/en/guides/cargo/", zh: "/zh/guides/cargo/" },
+  "base-production": { en: "/en/guides/base-production/", zh: "/zh/guides/base-production/" },
 };
 
 export default {

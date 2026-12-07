@@ -15,7 +15,7 @@ The [Districts, Settlements & Base](https://kefirgames.helpshift.com/hc/en/14-ro
 
 The [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) says Tier 1 settlements and land rentals now cost **documents** instead of cash. Unlock and purchase costs of certain items in Tier 2 and Tier 3 settlements were increased. That post does not explain how to obtain those documents.
 
-Kefir’s [Getting Started](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-getting-started/) section lists “run production at your base” as one path after the intro quests. The November 4 notes mention base businesses including **farms**, **labs**, and **contraband**, and say their profits were massively increased. A [November 20 patch](https://store.steampowered.com/news/app/4262460/view/1849827110432538) added a warning when a player who does not have a home location is about to buy contraband.
+Kefir’s [Getting Started](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-getting-started/) section lists “run production at your base” as one path after the intro quests. The November 4 notes mention base businesses including **farms**, **labs**, and **contraband**, and say their profits were massively increased. A [November 20 patch](https://store.steampowered.com/news/app/4262460/view/1849827110432538) added a warning when a player who does not have a home location is about to buy contraband. See the [base production guide](/en/guides/base-production/) for everything official pages say about farms, labs, and contraband (checked December 6, 2026, US Eastern).
 
 ## Owning a settlement
 

@@ -21,7 +21,7 @@ Kefir 的[入门（Getting Started）](https://kefirgames.helpshift.com/hc/en/14
 
 [2026 年 11 月 4 日的公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)把以下几条作为互不相同的经济改动列出：
 
-- 大幅提高基地产业的利润，包括农场（farms）、实验室（labs）、违禁品（contraband）等
+- 大幅提高基地产业的利润，包括农场（farms）、实验室（labs）、违禁品（contraband）等。这些产业的官方表述已整理在[基地生产指南](/zh/guides/base-production/)。
 - 增加垃圾箱（dumpsters）里能找到的现金
 - 大幅提高拆解和出售货件（shipments）的收益，但降低了掉落率，并延长了拆解时间
 

@@ -2,7 +2,7 @@
 
 Editorial rule: do not invent mechanics, numbers, or keybinds. A topic moves off this list only when both the English and Chinese pages exist, each claim is cited to an official source, and the source-check date is current.
 
-Verified against official sources as of December 5, 2026 (US Eastern). No new Steam community announcements since the December 4, 2026 "Update" post (gid 1851095567578528, posted 15:03 UTC). Help Center sections 131–141 unchanged from the December 4 check; article #1377 still returns 404; #1388, #1395, and #1403–#1460 return 404; #1390–#1394 and #1397 still belong to Sunday City, not ROB RUN. robrun.com unchanged.
+Verified against official sources as of December 6, 2026 (US Eastern). No new Steam community announcements since the December 4, 2026 "Update" post (gid 1851095567578528, posted 15:03 UTC). Help Center sections 131–141 unchanged from the December 5 check; article #1377 still returns 404; #1388, #1395, and #1403–#1460 return 404; #1390–#1394 and #1397 still belong to Sunday City, not ROB RUN. robrun.com unchanged.
 
 ## Published in v1
 
@@ -35,6 +35,7 @@ Verified against official sources as of December 5, 2026 (US Eastern). No new St
 - [x] December 4, 2026 update applied: patch log, jail time (jail time+ 40-year single-server / daily caps, quoted as written), settlement nickname visibility, voice chat while hiding, vehicle/character collisions, Mesh Fence fix, anti-cheat technical notes and Seasoned-server TPM/Secure Boot prompts, troubleshooting (connection / min image quality)
 - [x] Official error codes guide (December 4, 2026): Help Center Error Code Guide #1398–#1402, including new E-0510–E-0532 TPM / Secure Boot steps; language switcher, hreflang, sitemap; linked from troubleshooting, anti-cheat, and wipe pages
 - [x] Cargo, hauling, and dumpster cash (December 5, 2026): Help Center 1354 / Getting Started, November 4 economy notes, and pre-launch cargo wording; language switcher, hreflang, sitemap; linked from money, beginner, shipments, and vehicles pages
+- [x] Base production: farms, labs, and contraband (December 6, 2026): Help Center 1354 / Getting Started / rent-a-plot / raids / wipe, November 4 and November 20 notes, and pre-launch Base Management, Playtest News, Power Pyramid, Gameplay Overview, and First Look posts; language switcher, hreflang, sitemap; linked from money, bases, cargo, and beginner pages
 
 ## Next topics (official-source only)
 
@@ -46,7 +47,7 @@ Write these only when a Help Center article, Steam news post, or other official 
 4. [x] Helicopters: central-district purchase rule and loot finds.
 5. [x] Lockpicking other players’ trunks, including cop cars.
 6. [x] Cargo: hauling and flipping, versus dumpster cash (patch notes mention both). (Published December 5, 2026 (US Eastern) as the cargo page, built on Help Center articles 1354 and 1342 / Getting Started, the November 4, 2026 announcement, the November 24 Steam Awards flavor line, the December 4 voice-chat hiding rule, and pre-launch Base Management and Playtest News posts. Official pages still do not explain how cargo works or whether it is the same as shipments; update the page if Kefir publishes that.)
-7. Base production: farms, labs, and contraband, without inventing recipes or cycle times.
+7. [x] Base production: farms, labs, and contraband, without inventing recipes or cycle times. (Published December 6, 2026 (US Eastern) as the base-production page. Official pages still do not publish recipes, cycle times, or payouts; update the page if Kefir publishes them.)
 8. [x] Shipments unlock tree, but only if Kefir publishes one; otherwise a short “what official pages say about the H key tab.” (Published November 29, 2026 (US Eastern) as the shipments page, built on Help Center article 1365 “How do I unlock new goods?”. No unlock tree has been published; update the page if Kefir publishes one. The bases page now links to it.)
 9. [x] Settlement ownership and collecting tax in person. (Published November 30, 2026 (US Eastern) as the settlement-ownership page, built on Help Center article 1362. No prices, tax rates, or collection details are published; update the page if Kefir publishes them. The bases and clans pages now link to it.)
 10. Fresh servers versus aged servers (pistol-only patrol cops at open).

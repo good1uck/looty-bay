@@ -21,7 +21,7 @@ Those two sentences are the entire current Help Center description of cargo. The
 
 The [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) lists, as distinct economy changes:
 
-- Massively increased profits from base businesses, including farms, labs, contraband, and more
+- Massively increased profits from base businesses, including farms, labs, contraband, and more. Official wording on those businesses is collected on the [base production guide](/en/guides/base-production/).
 - Increased the amount of cash found in dumpsters
 - Made dismantling and selling shipments much more profitable, but reduced their drop rates and increased the duration of dismantling
 

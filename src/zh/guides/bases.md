@@ -15,7 +15,7 @@ permalink: /zh/guides/bases/
 
 [2026 年 11 月 4 日的公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)写明：1 级定居点和地租现在消耗的是**文件**（documents），而不是现金。2 级和 3 级定居点中部分物品的解锁和购买成本被提高。该公告没有说明这些文件如何获得。
 
-Kefir 的[入门](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-getting-started/)栏目把“在基地里做生产”列为序章之后的道路之一。11 月 4 日的说明提到了包括**农场**（farm）、**实验室**（lab）和**违禁品**（contraband）在内的基地产业，并称其利润被大幅提高。[11 月 20 日的更新](https://store.steampowered.com/news/app/4262460/view/1849827110432538)还增加了一条警告：没有居住地点的玩家在即将购买违禁品时会收到提示。
+Kefir 的[入门](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-getting-started/)栏目把“在基地里做生产”列为序章之后的道路之一。11 月 4 日的说明提到了包括**农场**（farm）、**实验室**（lab）和**违禁品**（contraband）在内的基地产业，并称其利润被大幅提高。[11 月 20 日的更新](https://store.steampowered.com/news/app/4262460/view/1849827110432538)还增加了一条警告：没有居住地点的玩家在即将购买违禁品时会收到提示。官方关于农场、实验室和违禁品的全部说法，见[基地生产指南](/zh/guides/base-production/)（2026 年 12 月 6 日核对，美国东部时间）。
 
 ## 拥有定居点
 
