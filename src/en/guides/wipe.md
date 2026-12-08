@@ -32,7 +32,7 @@ In [ROB RUN: First Changes & Server Schedule](https://store.steampowered.com/new
 
 In [ROB RUN: Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218) (November 13, 2026), Kefir answered “Do you plan to open servers in other regions, such as Asia or Oceania?” They said they see the requests and are exploring the technical possibilities, but “such an expansion won't be possible until at least the end of this year.”
 
-The same November 4 announcement says that when a fresh server opens, **patrol cops will only have access to pistols**, and better gear unlocks as the server gets older.
+The same November 4 announcement says that when a fresh server opens, **patrol cops will only have access to pistols**, and better gear unlocks as the server gets older. See the [fresh vs. older servers guide](/en/guides/fresh-vs-aged-servers/) for what official pages say about server age, patrol-cop gear, and wipe-age matchmaking.
 
 A later [November 20, 2026 patch](https://store.steampowered.com/news/app/4262460/view/1849827110432538) added online friends to the servers list, so you can see which server a friend is already in. Switching to that server still follows the Help Center method described in [troubleshooting](/en/guides/troubleshooting/) unless Kefir publishes a simpler selector — in the November 13 FAQ they said they plan to make server selection simpler, because you currently have to surrender and head back to prison.
 

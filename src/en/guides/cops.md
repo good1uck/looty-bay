@@ -15,7 +15,7 @@ The [Police and Arrests](https://kefirgames.helpshift.com/hc/en/14-rob-run/secti
 
 A [November 20, 2026 patch](https://store.steampowered.com/news/app/4262460/view/1849827110432538) added a check for vacant cop spots **before** the equipment selection window can be opened. That matches a common complaint Kefir addressed in their [November 13 FAQ](https://store.steampowered.com/news/app/4262460/view/1849192144187218): it can be inconvenient to wait for an open Police Officer slot. They said increasing the number of cops risks disrupting balance, but they “will definitely work on improving police duty.”
 
-On a **fresh server**, the [November 4 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) says patrol cops only have access to pistols at first; better gear unlocks as the server gets older. That post also says cops can now buy police badges, with the selection depending on the district they live in, and that badges earned through looting and cop salaries were significantly reduced.
+On a **fresh server**, the [November 4 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) says patrol cops only have access to pistols at first; better gear unlocks as the server gets older. See the [fresh vs. older servers guide](/en/guides/fresh-vs-aged-servers/). That post also says cops can now buy police badges, with the selection depending on the district they live in, and that badges earned through looting and cop salaries were significantly reduced.
 
 ## Pay and risk
 

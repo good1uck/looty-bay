@@ -27,6 +27,7 @@ const paths = {
   "error-codes": { en: "/en/guides/error-codes/", zh: "/zh/guides/error-codes/" },
   cargo: { en: "/en/guides/cargo/", zh: "/zh/guides/cargo/" },
   "base-production": { en: "/en/guides/base-production/", zh: "/zh/guides/base-production/" },
+  "fresh-vs-aged-servers": { en: "/en/guides/fresh-vs-aged-servers/", zh: "/zh/guides/fresh-vs-aged-servers/" },
 };
 
 export default {
