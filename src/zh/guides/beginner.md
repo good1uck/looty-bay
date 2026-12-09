@@ -38,7 +38,7 @@ permalink: /zh/guides/beginner/
 
 ## 服务器和与好友会合
 
-Kefir 目前列出两个地区：EU（欧洲）和 East US（美国东部）。新服开放时间，以及亚洲 / 大洋洲服务器的问题，见[清档与服务器](/zh/guides/wipe/)。如果好友已经在其他服务器，官方的切换方法写在[故障排除](/zh/guides/troubleshooting/)。
+Kefir 目前列出两个地区：EU（欧洲）和 East US（美国东部）。新服开放时间，以及亚洲 / 大洋洲服务器的问题，见[清档与服务器](/zh/guides/wipe/)和[亚洲和大洋洲玩家指南](/zh/guides/asia-oceania/)。如果好友已经在其他服务器，官方的切换方法写在[故障排除](/zh/guides/troubleshooting/)。
 
 <div class="sources">
 

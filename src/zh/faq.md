@@ -27,7 +27,7 @@ Kefir 帮助中心写明：每七天，地块（plot）、基地、武器和现�
 
 ## 目前有哪些服务器地区？
 
-在[2026 年 11 月 4 日的 Steam 公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)里，Kefir 说游戏目前有两个地区：**EU**（欧洲）和 **East US**（美国东部），并会在条件允许时增加更多地区。在[11 月 13 日的问答](https://store.steampowered.com/news/app/4262460/view/1849192144187218)中，他们表示，向亚洲或大洋洲等其他地区扩展“最早也要到今年年底才有可能”。详见[清档与服务器](/zh/guides/wipe/)。
+在[2026 年 11 月 4 日的 Steam 公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)里，Kefir 说游戏目前有两个地区：**EU**（欧洲）和 **East US**（美国东部），并会在条件允许时增加更多地区。在[11 月 13 日的问答](https://store.steampowered.com/news/app/4262460/view/1849192144187218)中，他们表示，向亚洲或大洋洲等其他地区扩展“最早也要到今年年底才有可能”。详见[清档与服务器](/zh/guides/wipe/)和[亚洲和大洋洲玩家指南](/zh/guides/asia-oceania/)。
 
 ## 好友在其他服务器时怎么一起玩？
 

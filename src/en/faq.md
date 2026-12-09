@@ -27,7 +27,7 @@ Kefir’s Help Center says that every seven days, plots, bases, weapons, and cas
 
 ## Which server regions exist?
 
-In a [November 4, 2026 Steam announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055), Kefir said the game currently has two regions, **EU** and **East US**, and that more regions will be added when they can. In a [November 13, 2026 FAQ](https://store.steampowered.com/news/app/4262460/view/1849192144187218), they said expansion to other regions such as Asia or Oceania “won't be possible until at least the end of this year.” See the [wipe and servers guide](/en/guides/wipe/).
+In a [November 4, 2026 Steam announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055), Kefir said the game currently has two regions, **EU** and **East US**, and that more regions will be added when they can. In a [November 13, 2026 FAQ](https://store.steampowered.com/news/app/4262460/view/1849192144187218), they said expansion to other regions such as Asia or Oceania “won't be possible until at least the end of this year.” See the [wipe and servers guide](/en/guides/wipe/) and the [Asia and Oceania players guide](/en/guides/asia-oceania/).
 
 ## How do I play with a friend on another server?
 

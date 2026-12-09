@@ -38,7 +38,7 @@ The same November 4 announcement says Tier 1 settlements and land rentals now co
 
 ## Servers and meeting friends
 
-Kefir currently lists two regions, EU and East US. Fresh-server times and the Asia/Oceania question are covered in the [wipe and servers guide](/en/guides/wipe/). If a friend is already on another server, the official way to switch is in [troubleshooting](/en/guides/troubleshooting/).
+Kefir currently lists two regions, EU and East US. Fresh-server times and the Asia/Oceania question are covered in the [wipe and servers guide](/en/guides/wipe/) and the [Asia and Oceania players guide](/en/guides/asia-oceania/). If a friend is already on another server, the official way to switch is in [troubleshooting](/en/guides/troubleshooting/).
 
 <div class="sources">
 

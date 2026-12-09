@@ -30,7 +30,7 @@ In [ROB RUN: First Changes & Server Schedule](https://store.steampowered.com/new
 - They plan to open **at least one fresh server per day in each region**: EU at **5 PM UTC** (12:00 PM Eastern), East US at **8 PM Eastern**.
 - Additional servers will open automatically as needed, including outside those scheduled times.
 
-In [ROB RUN: Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218) (November 13, 2026), Kefir answered “Do you plan to open servers in other regions, such as Asia or Oceania?” They said they see the requests and are exploring the technical possibilities, but “such an expansion won't be possible until at least the end of this year.”
+In [ROB RUN: Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218) (November 13, 2026), Kefir answered “Do you plan to open servers in other regions, such as Asia or Oceania?” They said they see the requests and are exploring the technical possibilities, but “such an expansion won't be possible until at least the end of this year.” For players in those regions, see the [Asia and Oceania players guide](/en/guides/asia-oceania/).
 
 The same November 4 announcement says that when a fresh server opens, **patrol cops will only have access to pistols**, and better gear unlocks as the server gets older. See the [fresh vs. older servers guide](/en/guides/fresh-vs-aged-servers/) for what official pages say about server age, patrol-cop gear, and wipe-age matchmaking.
 
