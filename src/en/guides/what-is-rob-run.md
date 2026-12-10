@@ -19,7 +19,7 @@ The game is still being built in public. Kefir says it expects ROB RUN to stay i
 
 The Steam page lists the game as **free to play**. In the Early Access FAQ on that page, Kefir says: “No, we don’t plan to change the price when the game leaves Early Access.”
 
-The Help Center article [Do purchases affect gameplay?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) says **B-Coins** can only be used to purchase cosmetic items: they do not affect stats, balance, or game progression. The Help Center does not, in the articles we checked, publish a price list for B-Coin packs, so we do not invent one.
+The Help Center article [Do purchases affect gameplay?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) says **B-Coins** can only be used to purchase cosmetic items: they do not affect stats, balance, or game progression. The Help Center does not, in the articles we checked, publish a price list for B-Coin packs, so we do not invent one. The [B-Coins and cosmetics guide](/en/guides/b-coins-cosmetics/) collects the official statements on this question.
 
 ## Platforms
 

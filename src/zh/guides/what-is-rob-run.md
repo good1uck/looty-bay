@@ -19,7 +19,7 @@ Kefir 同时是开发商和发行商。商店页写明：每个警察和每个�
 
 Steam 页将其标为**免费游玩**。同一页的抢先体验说明里，Kefir 写道：游戏离开抢先体验时，不打算改价格。
 
-帮助中心文章[付费购买会影响玩法吗？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/)写明：**B-Coins** 只能用于购买外观，不影响属性、平衡或游戏进度。我们核对过的帮助中心文章没有公布 B-Coins 礼包价格，因此这里也不编造价目表。
+帮助中心文章[付费购买会影响玩法吗？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/)写明：**B-Coins** 只能用于购买外观，不影响属性、平衡或游戏进度。我们核对过的帮助中心文章没有公布 B-Coins 礼包价格，因此这里也不编造价目表。官方关于这个问题的说法汇总在 [B-Coins 与外观指南](/zh/guides/b-coins-cosmetics/)。
 
 ## 平台
 

@@ -11,7 +11,7 @@ permalink: /zh/faq/
 
 ## 《ROB RUN》免费吗？
 
-是的。[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)将其标为免费游玩（Free to Play）。Kefir 还表示，游戏离开抢先体验（Early Access）时，不打算改价格。可选的 [B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) 只能购买外观，不影响属性、平衡或进度。详见[游戏介绍](/zh/guides/what-is-rob-run/)。
+是的。[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)将其标为免费游玩（Free to Play）。Kefir 还表示，游戏离开抢先体验（Early Access）时，不打算改价格。可选的 [B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) 只能购买外观，不影响属性、平衡或进度。详见[游戏介绍](/zh/guides/what-is-rob-run/)和 [B-Coins 与外观指南](/zh/guides/b-coins-cosmetics/)。
 
 ## 能在 PS5、Xbox 或手机上玩吗？
 

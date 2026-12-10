@@ -43,7 +43,7 @@ permalink: /zh/guides/money/
 
 ## 内购
 
-[B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) 只能购买外观，不影响属性、平衡或进度。
+[B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) 只能购买外观，不影响属性、平衡或进度。官方关于外观、清档和老手服（Veterans）消费门槛的说法，见 [B-Coins 与外观指南](/zh/guides/b-coins-cosmetics/)。
 
 <div class="sources">
 

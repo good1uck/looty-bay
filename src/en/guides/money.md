@@ -43,7 +43,7 @@ You can only [store cash at Lenny’s](https://kefirgames.helpshift.com/hc/en/14
 
 ## Purchases
 
-[B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) buy cosmetic items only and do not affect stats, balance, or progression.
+[B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) buy cosmetic items only and do not affect stats, balance, or progression. See the [B-Coins and cosmetics guide](/en/guides/b-coins-cosmetics/) for what official pages say about cosmetics, the wipe, and the purchase requirement for Veterans servers.
 
 <div class="sources">
 

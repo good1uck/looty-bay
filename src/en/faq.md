@@ -11,7 +11,7 @@ Short answers. Each one links to the longer guide and to the official page we us
 
 ## Is ROB RUN free?
 
-Yes. The [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/) lists it as free to play. Kefir also says it does not plan to change the price when the game leaves Early Access. Optional [B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) buy cosmetic items only and do not affect stats, balance, or progression. See [What is ROB RUN](/en/guides/what-is-rob-run/).
+Yes. The [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/) lists it as free to play. Kefir also says it does not plan to change the price when the game leaves Early Access. Optional [B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) buy cosmetic items only and do not affect stats, balance, or progression. See [What is ROB RUN](/en/guides/what-is-rob-run/) and the [B-Coins and cosmetics guide](/en/guides/b-coins-cosmetics/).
 
 ## Is it on PS5, Xbox, or a phone?
 
