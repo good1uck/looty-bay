@@ -35,6 +35,8 @@ Kefir 也说过：在交货点蹲守目前仍是游戏的一部分，而且你�
 
 在[2026 年 11 月 13 日的问答](https://store.steampowered.com/news/app/4262460/view/1849192144187218)里，Kefir 说单人玩家一开始就处于 4 级恶名，并且在出售物品和收集战利品时有加成。他们还说，罪犯的载具比警车更灵活，城里散布的坡道（ramp）可以帮助甩开追捕；你也可以提前侦察路线、藏好逃逸车辆、拆除警报，或恐吓 NPC，而不必和多名警察正面对射。
 
+**更新（[2026 年 12 月 10 日](https://store.steampowered.com/news/app/4262460/view/1851729137113431)）：** 在**混合模式（Mixed mode）**中，“单人玩家现在一开始就处于 5 级恶名”。同一次实验性更新还在城里新增了临时的**单人模式（Solo mode）**，组队玩家不能进入；该模式中单人加成被关闭，警察数量减少到三名，而单人玩家仍然可以选择混合模式。Kefir 还表示提高了**头号通缉（Most Wanted）**状态的触发门槛：杀死三名 NPC 仍然可以很快获得这个状态，但现在可以杀死更多和平玩家之后才会触发。公告没有给出新的门槛数值。详见[更新日志](/zh/guides/updates-and-patch-log/)。
+
 ## 组队人数
 
 同一篇问答里，Kefir 说他们测试过超过三人的队伍，**目前不打算扩大组队人数**，因为更大的队伍会减少偶遇。该公告没有提供完整的组队界面说明。
@@ -50,5 +52,6 @@ Kefir 也说过：在交货点蹲守目前仍是游戏的一部分，而且你�
 - [抢劫与搜刮](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [Steam 上的 ROB RUN](https://store.steampowered.com/app/4262460/ROB_RUN/)
+- [Update，2026 年 12 月 10 日](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
 
 </div>

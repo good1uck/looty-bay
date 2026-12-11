@@ -33,6 +33,7 @@ permalink: /zh/sources/
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024)（2026 年 11 月 27 日）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431)（2026 年 12 月 10 日；实验性单人模式、混合模式的单人加成与警察数量、警察装备与闪光弹、头号通缉门槛）
 
 上线前的公告（2026 年 11 月 4 日抢先体验上线之前发布；后续补丁可能已改变细节）：
 

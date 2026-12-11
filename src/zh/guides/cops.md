@@ -23,6 +23,17 @@ permalink: /zh/guides/cops/
 
 帮助中心的死亡规则写明：[警察只会失去部门发放的装备](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1344-what-do-i-lose-when-i-die/)；个人物品和装备不受影响。11 月 4 日的公告还延长了警察的重生时间，并且连续死亡后的延迟会更长。
 
+## 2026 年 12 月 10 日：警察数量、装备补充和闪光弹
+
+Kefir 在[2026 年 12 月 10 日的实验性更新](https://store.steampowered.com/news/app/4262460/view/1851729137113431)中，改动了几项与警察有关的内容：
+
+- 在城里新增的临时**单人模式（Solo mode）**中（组队玩家不能进入），警察数量**减少到三名**，单人加成（Solo bonuses）被关闭。
+- 在**混合模式（Mixed mode）**中，警察数量**增加到五名**。
+- 警察装备的补充时间（cop gear refill time）**延长 2 秒**。
+- 警察携带的**闪光弹（flashbangs）**数量减少。公告没有给出原来或现在的具体数量。
+
+公告没有说明这些警察数量指的是玩家警察、AI 巡逻警察，还是两者都包括，因此我们不下结论。Kefir 称单人模式是实验性的，并表示之后可能会调整或关闭。详见[更新日志](/zh/guides/updates-and-patch-log/)。
+
 ## 投降与贿赂
 
 根据“警察与逮捕”栏目：
@@ -45,5 +56,6 @@ permalink: /zh/guides/cops/
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
+- [Update，2026 年 12 月 10 日](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
 
 </div>

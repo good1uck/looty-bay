@@ -31,6 +31,7 @@ This site only treats the following as official. Fan wikis, videos, and third-pa
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024) (November 27, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) (December 10, 2026; experimental Solo mode, Mixed mode Solo bonus and cop count, cop gear and flashbangs, Most Wanted threshold)
 
 Pre-launch posts (before the November 4, 2026 Early Access launch; later patches may have changed details):
 

@@ -23,6 +23,17 @@ The November 13 FAQ asked why cops earn less than criminals. Kefir said it comes
 
 The Help Center’s death rules say [Police Officers only lose department-issued gear](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1344-what-do-i-lose-when-i-die/); personal items and equipment remain untouched. The November 4 announcement increased cop respawn time, with an even longer delay after each consecutive death.
 
+## December 10, 2026: cop counts, gear refill, and flashbangs
+
+Kefir's [December 10, 2026 experimental update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) changed several things that affect cops:
+
+- In the new temporary **Solo mode** in the city, which players in a party cannot join, the number of cops is **reduced to three**, and Solo bonuses are disabled.
+- In **Mixed mode**, the number of cops was **increased to five**.
+- **Cop gear refill time** was increased **by 2 seconds**.
+- The number of **flashbangs** cops carry was reduced. The post does not give the old or new number.
+
+The post does not say whether these cop counts apply to player cops, AI patrol cops, or both, so we do not say. Kefir calls the Solo mode experimental and says it may tweak or disable it later. See the [patch log](/en/guides/updates-and-patch-log/).
+
 ## Surrender and bribes
 
 From the Police and Arrests section:
@@ -45,5 +56,6 @@ Criminals remain a real threat, and Kefir has said the Police are meant to stay 
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
+- [Update, December 10, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
 
 </div>

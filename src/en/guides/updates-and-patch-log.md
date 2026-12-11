@@ -113,6 +113,20 @@ Kefir's [November 24, 2026 post](https://store.steampowered.com/news/app/4262460
 
 **Help Center follow-up (checked December 4, 2026):** Kefir published a new [Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/) section (articles 1398–1402), including previously unpublished Easy Anti-Cheat, TPM 2.0, and Secure Boot codes (E-0510–E-0532). The older article “What should I do if I get an error code?” (#1377) returned HTTP 404 on this check. See [official error codes](/en/guides/error-codes/) and [troubleshooting](/en/guides/troubleshooting/). The official site robrun.com was unchanged.
 
+### December 10, 2026: Update (experimental Solo mode)
+
+[Read the post](https://store.steampowered.com/news/app/4262460/view/1851729137113431). Kefir calls this "a small experimental update." The list:
+
+- Added a **temporary Solo mode** in the city that players in a party cannot join. In this mode, **Solo bonuses are disabled** and the **number of cops is reduced to three**. Solo players can still play in **Mixed mode**. Kefir says it will monitor how this mode performs and "may tweak or disable it later." The post does not explain how to choose between Solo mode and Mixed mode, so we do not describe a menu or steps.
+- Increased the Solo bonus in Mixed mode: **Solo players now start at Notoriety level 5** right away. The [November 13 FAQ](https://store.steampowered.com/news/app/4262460/view/1849192144187218) had said solo players start at Notoriety level 4 (see [making money](/en/guides/money/) and [heists](/en/guides/heists/)).
+- Increased the number of cops in Mixed mode to **five**.
+- Increased **cop gear refill time by 2 seconds**.
+- Reduced the number of **flashbangs** cops carry. The post does not give the old or new number.
+- Increased the threshold for the **Most Wanted** status. Killing three NPCs still lets you get this status quickly, but you can now kill more peaceful players before triggering it. The post does not give the new threshold.
+- Made technical improvements to the anti-cheat (no further detail; see [anti-cheat and bans](/en/guides/anti-cheat-bans/)).
+
+See also [party size](/en/guides/party-and-gear-durability/) and [cops](/en/guides/cops/).
+
 ## Announced, but not shipped yet
 
 These come from official posts and are plans, not features. None has an announced release date unless one is stated.
@@ -145,6 +159,7 @@ Kefir has not published version numbers, patch sizes, a roadmap with dates, or a
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024) (November 27, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) (December 10, 2026)
 - [Help Center: Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 - [Help Center: Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)
 

@@ -9,7 +9,7 @@ description: What Kefir officially says about Easy Anti-Cheat, the ROB RUN ban p
 permalink: /en/guides/anti-cheat-bans/
 ---
 
-This page collects what official sources say about cheating and bans: the Steam store page, Help Center articles (including the December 4, 2026 Error Code Guide), and Kefir’s Steam posts up to December 4, 2026. Source check: December 4, 2026 (verified as of December 4, 2026, US Eastern). It is not legal advice and does not replace the official text. Official pages do not publish detection methods, and Kefir says it may keep them private, so this page does not speculate about them.
+This page collects what official sources say about cheating and bans: the Steam store page, Help Center articles (including the December 4, 2026 Error Code Guide), and Kefir’s Steam posts up to December 10, 2026. Source check: December 10, 2026 (verified as of December 10, 2026, US Eastern). It is not legal advice and does not replace the official text. Official pages do not publish detection methods, and Kefir says it may keep them private, so this page does not speculate about them.
 
 ## Easy Anti-Cheat
 
@@ -80,6 +80,8 @@ The post does not say which regions have restricted servers or how many there ar
 
 The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) added “extended prompts upon entering Seasoned servers if the game identifies TPM 2.0 or Secure Boot errors,” and mentioned further technical improvements to the anti-cheat system without describing them. That post uses the name **Seasoned servers**. The Help Center article below still lists **First-timers**, **Veterans**, and **Repeat Offenders**; Kefir has not said whether “Seasoned” is another name for one of those options, so we do not treat them as the same. Official BIOS, TPM, and Secure Boot steps for the related error codes are now in Help Center article [Anti-Cheat](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1401-anti-cheat/) (#1401) and on our [error codes page](/en/guides/error-codes/).
 
+The [December 10, 2026 experimental update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) lists "Made technical improvements to the anti-cheat" and gives no further detail.
+
 ### Help Center: First-timers, Veterans, and Repeat Offenders
 
 A Help Center article in the Getting Started section, [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/) (checked December 2, 2026, US Eastern), names the options in the **Server** window:
@@ -109,5 +111,6 @@ We could not find official text on: how to report a cheater beyond the death-scr
 - [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Error Code Guide: Anti-Cheat](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1401-anti-cheat/) (#1401)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) (December 10, 2026)
 
 </div>

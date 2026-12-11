@@ -23,6 +23,8 @@ permalink: /zh/guides/money/
 
 在[2026 年 11 月 13 日的问答](https://store.steampowered.com/news/app/4262460/view/1849192144187218)里，Kefir 说**单人玩家**有内置优势，“例如一开始就处于 4 级恶名（Notoriety），并且在出售物品和收集战利品时有加成”。该公告没有写出加成的具体数值。
 
+**更新（[2026 年 12 月 10 日](https://store.steampowered.com/news/app/4262460/view/1851729137113431)）：** Kefir 表示提高了**混合模式（Mixed mode）**中的单人加成，原文为 “Solo players now start at Notoriety level 5 right away”，即单人玩家现在一开始就处于 5 级恶名。同一次实验性更新还在城里新增了临时的**单人模式（Solo mode）**：组队玩家不能进入，而且该模式中“单人加成被关闭”（Solo bonuses are disabled）。Kefir 表示之后可能会调整或关闭这个模式。公告没有说明出售和收集战利品的加成是否有变化。详见[更新日志](/zh/guides/updates-and-patch-log/)。
+
 [2026 年 11 月 4 日的公告](https://store.steampowered.com/news/app/4262460/view/1848557880479055)还提到：他们大幅提高了基地产业（包括农场、实验室和违禁品）的利润，增加了垃圾箱里能找到的现金，并提高了拆解和出售货件（shipment）的收益，同时降低了掉率、延长了拆解时间。这些是更新说明，不是当前价目表。官方页面关于货物（cargo）、垃圾箱现金，以及拆解货件（shipments）说过和没说过的内容，已整理在[货物指南](/zh/guides/cargo/)。农场、实验室和违禁品见[基地生产指南](/zh/guides/base-production/)。
 
 ## 出售战利品
@@ -57,5 +59,6 @@ permalink: /zh/guides/money/
 - [付费购买会影响玩法吗？](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
+- [Update，2026 年 12 月 10 日](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
 
 </div>

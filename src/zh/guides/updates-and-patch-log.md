@@ -113,6 +113,20 @@ Kefir [2026 年 11 月 24 日的公告](https://store.steampowered.com/news/app/
 
 **帮助中心后续（2026 年 12 月 4 日核对）：** Kefir 新发布了[错误代码指南（Error Code Guide）](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)栏目（文章 1398–1402），其中包含此前未公布的 Easy Anti-Cheat、TPM 2.0 和安全启动代码（E-0510–E-0532）。旧文 “What should I do if I get an error code?”（#1377）在本次核对时返回 HTTP 404。见[官方错误代码](/zh/guides/error-codes/)和[故障排除](/zh/guides/troubleshooting/)。官网 robrun.com 没有变化。
 
+### 2026 年 12 月 10 日：Update（实验性单人模式）
+
+[阅读原帖](https://store.steampowered.com/news/app/4262460/view/1851729137113431)。Kefir 称这是“一次小型实验性更新”（a small experimental update）。改动列表如下：
+
+- 在城里新增了一个**临时的单人模式（Solo mode）**，组队的玩家不能进入。在这个模式中，**单人加成（Solo bonuses）被关闭**，**警察数量减少到三名**。单人玩家仍然可以选择**混合模式（Mixed mode）**。Kefir 表示会观察这个模式的表现，“之后可能会调整或关闭”。公告没有说明如何在单人模式和混合模式之间选择，因此我们不描述菜单或操作步骤。
+- 提高了混合模式中的单人加成：**单人玩家现在一开始就处于 5 级恶名（Notoriety）**。[11 月 13 日的问答](https://store.steampowered.com/news/app/4262460/view/1849192144187218)当时说单人玩家一开始是 4 级恶名（见[赚钱指南](/zh/guides/money/)和[抢劫指南](/zh/guides/heists/)）。
+- 混合模式中的警察数量增加到 **5 名**。
+- 警察装备的补充时间（cop gear refill time）**延长 2 秒**。
+- 减少了警察携带的**闪光弹（flashbangs）**数量。公告没有给出原来或现在的具体数量。
+- 提高了**头号通缉（Most Wanted）**状态的触发门槛。杀死三名 NPC 仍然可以很快获得这个状态，但现在可以杀死更多和平玩家之后才会触发。公告没有给出新的门槛数值。
+- 对反作弊做了技术改进（没有更多细节；见[反作弊与封禁](/zh/guides/anti-cheat-bans/)）。
+
+另见[组队人数](/zh/guides/party-and-gear-durability/)和[警察](/zh/guides/cops/)。
+
 ## 已宣布、尚未上线
 
 以下来自官方公告，属于计划而不是已有功能。除非另有说明，都没有公布上线日期。
@@ -145,6 +159,7 @@ Kefir 没有公布版本号、更新包大小、带日期的路线图，也没�
 - [Steam Awards: 3 Days to Nominate!](https://store.steampowered.com/news/app/4262460/view/1850460852989024)（2026 年 11 月 27 日）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
+- [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431)（2026 年 12 月 10 日）
 - [帮助中心：Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 - [帮助中心：Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)
 

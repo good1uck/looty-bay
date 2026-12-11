@@ -35,6 +35,8 @@ The [Looting and Robbing](https://kefirgames.helpshift.com/hc/en/14-rob-run/sect
 
 In the [November 13, 2026 FAQ](https://store.steampowered.com/news/app/4262460/view/1849192144187218), Kefir said solo players already get Notoriety level 4 from the start, plus bonuses when selling goods and collecting loot. They also said criminal vehicles are more maneuverable than police cruisers, and that ramps around the city can help you shake a chase — and that you can scout a route, hide a getaway car, disable alarms, or intimidate NPCs rather than take a shootout with several cops.
 
+**Update, [December 10, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137113431):** in **Mixed mode**, "Solo players now start at Notoriety level 5 right away." The same experimental update added a temporary **Solo mode** in the city that players in a party cannot join; there, Solo bonuses are disabled and the number of cops is reduced to three, while solo players can still play in Mixed mode. Kefir also said it increased the threshold for the **Most Wanted** status: "Killing three NPCs still lets you get this status quickly, but you can now kill more peaceful players before triggering it." The post does not give the new threshold. See the [patch log](/en/guides/updates-and-patch-log/).
+
 ## Parties
 
 In that same FAQ, Kefir said they tested parties of more than three people and are **not planning to expand party size for now**, because larger parties reduced random encounters. They did not publish a full party-UI guide in that post.
@@ -50,5 +52,6 @@ In that same FAQ, Kefir said they tested parties of more than three people and a
 - [Looting and Robbing](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [ROB RUN on Steam](https://store.steampowered.com/app/4262460/ROB_RUN/)
+- [Update, December 10, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
 
 </div>

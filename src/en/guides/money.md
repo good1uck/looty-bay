@@ -23,6 +23,8 @@ Kefir does not, in that article, rank these methods by profit or publish payout 
 
 In a [November 13, 2026 FAQ](https://store.steampowered.com/news/app/4262460/view/1849192144187218), Kefir said **solo players** get built-in perks, “such as Notoriety level 4 right from the start, along with bonuses when selling goods and collecting loot.” The post does not spell out the size of those bonuses.
 
+**Update, [December 10, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137113431):** Kefir said it increased the Solo bonus in **Mixed mode**, and that "Solo players now start at Notoriety level 5 right away." The same experimental update added a temporary **Solo mode** in the city, which players in a party cannot join and in which "Solo bonuses are disabled." Kefir says it may tweak or disable that mode later. The post does not say whether the selling and loot-collection bonuses changed. See the [patch log](/en/guides/updates-and-patch-log/).
+
 The [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262460/view/1848557880479055) said Kefir massively increased profits from base businesses, including farms, labs, and contraband; increased cash found in dumpsters; and made dismantling and selling shipments more profitable while reducing drop rates and increasing dismantling time. Those are patch notes, not a current price list. What official pages say — and do not say — about cargo, dumpster cash, and dismantling shipments is collected on the [cargo guide](/en/guides/cargo/). Farms, labs, and contraband are collected on the [base production guide](/en/guides/base-production/).
 
 ## Selling loot
@@ -57,5 +59,6 @@ You can only [store cash at Lenny’s](https://kefirgames.helpshift.com/hc/en/14
 - [Do purchases affect gameplay?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
+- [Update, December 10, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
 
 </div>
