@@ -9,7 +9,7 @@ description: 官方对《ROB RUN》组队人数（最多三人，暂无扩容计
 permalink: /zh/guides/party-and-gear-durability/
 ---
 
-玩家常问两个问题：“为什么不能五人组队？”“武器能修吗？”这两个问题都在 Kefir 2026 年 11 月 13 日的 [常见问题公告](https://store.steampowered.com/news/app/4262460/view/1849192144187218)中回答过，本页转述该公告，以及 2026 年 12 月 10 日关于单人模式（Solo mode）和混合模式（Mixed mode）的实验性更新。来源核对日期：2026 年 12 月 10 日（美国东部时间）。
+玩家常问两个问题：“为什么不能五人组队？”“武器能修吗？”这两个问题都在 Kefir 2026 年 11 月 13 日的 [常见问题公告](https://store.steampowered.com/news/app/4262460/view/1849192144187218)中回答过，本页转述该公告，以及 2026 年 12 月 10 日关于单人模式（Solo mode）和混合模式（Mixed mode）的实验性更新、2026 年 12 月 11 日的热修复（Hotfix）。来源核对日期：2026 年 12 月 11 日（美国东部时间）。
 
 ## 组队人数
 
@@ -21,6 +21,8 @@ permalink: /zh/guides/party-and-gear-durability/
 ## 单人模式与混合模式（2026 年 12 月 10 日）
 
 [2026 年 12 月 10 日的实验性更新](https://store.steampowered.com/news/app/4262460/view/1851729137113431)在城里新增了一个**临时的单人模式（Solo mode），组队的玩家不能进入**。在这个模式中，单人加成（Solo bonuses）被关闭，警察数量减少到三名。**单人玩家仍然可以选择混合模式（Mixed mode）。** Kefir 表示会观察这个模式的表现，“之后可能会调整或关闭”。公告没有说明玩家如何在两种模式之间选择。在混合模式中，Kefir 提高了单人加成，单人玩家“现在一开始就处于 5 级恶名（Notoriety）”，并把警察数量增加到五名。该公告没有改变最多三人的组队人数。
+
+[2026 年 12 月 11 日的热修复](https://store.steampowered.com/news/app/4262460/view/1851729137119017)列出 “Brought back 4 cops in Mixed mode.”，即混合模式的警察数量恢复为 4 名，所以混合模式现在是**四名**警察。热修复没有提到单人模式或组队人数。
 
 ## 装备耐久与维修
 
@@ -41,5 +43,6 @@ permalink: /zh/guides/party-and-gear-durability/
 - [ROB RUN: Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)（2026 年 11 月 13 日）
 - [Steam 公告，2026 年 9 月 10 日](https://store.steampowered.com/news/app/4262460/view/1843481262692060)
 - [Update，2026 年 12 月 10 日](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
+- [Hotfix，2026 年 12 月 11 日](https://store.steampowered.com/news/app/4262460/view/1851729137119017)
 
 </div>

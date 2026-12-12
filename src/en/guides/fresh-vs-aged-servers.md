@@ -9,7 +9,7 @@ description: What official ROB RUN posts say about freshly opened servers, patro
 permalink: /en/guides/fresh-vs-aged-servers/
 ---
 
-This page collects what official sources say about **fresh servers** (servers that have just opened) and **older servers** (servers that have been running for a while) in ROB RUN. The only officially stated gameplay difference tied to server age is about **patrol cops' starting gear**. Server age is a different idea from the **First-timers / Veterans / Repeat Offenders** server types, which are about who may join; both are explained below. Source check: December 7, 2026 (verified as of December 7, 2026, US Eastern). This is an unofficial fan site; if an official page changes, trust the official page.
+This page collects what official sources say about **fresh servers** (servers that have just opened) and **older servers** (servers that have been running for a while) in ROB RUN. The only officially stated gameplay difference tied to server age is about **patrol cops' starting gear**. Server age is a different idea from the **First-timers / Veterans / Repeat Offenders** server types, which are about who may join; both are explained below. Source check: December 11, 2026 (verified as of December 11, 2026, US Eastern). This is an unofficial fan site; if an official page changes, trust the official page.
 
 ## When fresh servers open
 
@@ -50,6 +50,8 @@ The [December 1, 2026 update](https://store.steampowered.com/news/app/4262460/vi
 
 That is the official statement that servers differ by how far they are into their wipe cycle (“wipe age”), and that city matchmaking groups players from servers with similar wipe ages. The post does not define how wipe age is measured or displayed. The Help Center article [What is the Federal Raid (Wipe)?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/) says every seven days, all plots, bases, weapons, and cash are wiped.
 
+The [December 11, 2026 hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017) says: "Adjusted matchmaking rules in the city to reduce encounters between players from servers with vastly different wipe ages." It does not describe the new rules or say how large a wipe-age gap now counts as "vastly different."
+
 ## Not the same thing: First-timers, Veterans, Repeat Offenders
 
 The Help Center article [Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/) says the **Server** window offers **First-timers**, **Veterans**, or **Repeat Offenders** (“will be available in the future”). First-timers is available to any player; Veterans currently requires at least 500 years of jail time or at least $17.99 in purchases, plus TPM 2.0 and Secure Boot.
@@ -73,6 +75,7 @@ Only when Kefir publishes these will we add them.
 - [ROB RUN: First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055) (November 4, 2026)
 - [Playtest News](https://store.steampowered.com/news/app/4262460/view/1847920302245290) (November 1, 2026, pre-launch)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
+- [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017) (December 11, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218) (November 13, 2026)
 - [How do I become a cop?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1351-how-do-i-become-a-cop/) (Help Center)

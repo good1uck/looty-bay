@@ -9,7 +9,7 @@ description: 官方对《ROB RUN》新开服务器（fresh servers）、巡逻�
 permalink: /zh/guides/fresh-vs-aged-servers/
 ---
 
-本页整理官方来源对《ROB RUN》**新服**（刚开放的服务器，fresh servers）和**老服务器**（已经运行一段时间的服务器）的说法。官方明确提到、与服务器运行时长挂钩的玩法差异，只有**巡逻警察的初始装备**这一条。服务器运行时长和**新手服（First-timers）/ 老手服（Veterans）/ 惯犯服（Repeat Offenders）**这几种服务器类型是两回事，后者是关于谁能进入；两者下面都会说明。来源核对：2026 年 12 月 7 日（美国东部时间；verified as of December 7, 2026, US Eastern）。这是非官方粉丝站点；如果官方页面有更新，以官方为准。
+本页整理官方来源对《ROB RUN》**新服**（刚开放的服务器，fresh servers）和**老服务器**（已经运行一段时间的服务器）的说法。官方明确提到、与服务器运行时长挂钩的玩法差异，只有**巡逻警察的初始装备**这一条。服务器运行时长和**新手服（First-timers）/ 老手服（Veterans）/ 惯犯服（Repeat Offenders）**这几种服务器类型是两回事，后者是关于谁能进入；两者下面都会说明。来源核对：2026 年 12 月 11 日（美国东部时间；verified as of December 11, 2026, US Eastern）。这是非官方粉丝站点；如果官方页面有更新，以官方为准。
 
 ## 新服什么时候开放
 
@@ -50,6 +50,8 @@ permalink: /zh/guides/fresh-vs-aged-servers/
 
 这是官方说明服务器会因处于清档周期的不同阶段（“wipe age”，清档时间）而有所不同，城市匹配会把清档时间相近的服务器的玩家分到一起。公告没有定义清档时间如何计算或显示。帮助中心文章 [What is the Federal Raid (Wipe)?（什么是联邦突袭（清档）？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/)写明，每七天，所有地块、基地、武器和现金都会被清空。
 
+[2026 年 12 月 11 日的热修复（Hotfix）](https://store.steampowered.com/news/app/4262460/view/1851729137119017)写明：“Adjusted matchmaking rules in the city to reduce encounters between players from servers with vastly different wipe ages.”（调整了城市内的匹配规则，减少来自清档时间相差很大的服务器的玩家之间的相遇。）热修复没有说明新规则的具体内容，也没有说明清档时间相差多少才算“相差很大”。
+
 ## 不是一回事：新手服、老手服、惯犯服
 
 帮助中心文章 [Which Server should you choose and how to get access?（该选哪个服务器、如何获得进入资格？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)写明，**服务器**（Server）窗口里有**新手服（First-timers）**、**老手服（Veterans）**或**惯犯服（Repeat Offenders）**（“将在未来开放”）。新手服任何玩家都能加入；老手服目前要求刑期至少 500 年或消费至少 17.99 美元，并且需要开启 TPM 2.0 和安全启动（Secure Boot）。
@@ -73,6 +75,7 @@ permalink: /zh/guides/fresh-vs-aged-servers/
 - [ROB RUN: First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)（2026 年 11 月 4 日）
 - [Playtest News](https://store.steampowered.com/news/app/4262460/view/1847920302245290)（2026 年 11 月 1 日，上线前）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
+- [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017)（2026 年 12 月 11 日）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)（2026 年 11 月 13 日）
 - [How do I become a cop?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1351-how-do-i-become-a-cop/)（帮助中心）

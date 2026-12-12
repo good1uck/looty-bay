@@ -32,6 +32,7 @@ This site only treats the following as official. Fan wikis, videos, and third-pa
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) (December 10, 2026; experimental Solo mode, Mixed mode Solo bonus and cop count, cop gear and flashbangs, Most Wanted threshold)
+- [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017) (December 11, 2026; city matchmaking by wipe age, 4 cops in Mixed mode)
 
 Pre-launch posts (before the November 4, 2026 Early Access launch; later patches may have changed details):
 

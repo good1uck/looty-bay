@@ -9,7 +9,7 @@ description: Official statements on ROB RUN party size (up to three, no expansio
 permalink: /en/guides/party-and-gear-durability/
 ---
 
-Two questions come up often: "why can't I play in a party of five?" and "can I repair my weapons?" Both were answered in Kefir's [November 13, 2026 FAQ post](https://store.steampowered.com/news/app/4262460/view/1849192144187218), This page quotes that post, plus the December 10, 2026 experimental update about Solo and Mixed mode. Source check: December 10, 2026 (verified as of December 10, 2026).
+Two questions come up often: "why can't I play in a party of five?" and "can I repair my weapons?" Both were answered in Kefir's [November 13, 2026 FAQ post](https://store.steampowered.com/news/app/4262460/view/1849192144187218), This page quotes that post, plus the December 10, 2026 experimental update about Solo and Mixed mode and the December 11, 2026 hotfix. Source check: December 11, 2026 (verified as of December 11, 2026, US Eastern).
 
 ## Party size
 
@@ -21,6 +21,8 @@ Two questions come up often: "why can't I play in a party of five?" and "can I r
 ## Solo mode and Mixed mode (December 10, 2026)
 
 The [December 10, 2026 experimental update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) added a **temporary Solo mode in the city that players in a party cannot join**. In that mode, Solo bonuses are disabled and the number of cops is reduced to three. **Solo players can still play in Mixed mode.** Kefir says it will monitor how the mode performs and "may tweak or disable it later." The post does not explain how a player chooses between the two modes. In Mixed mode, Kefir increased the Solo bonus so that solo players "now start at Notoriety level 5 right away," and increased the number of cops to five. The post does not change the party size of up to three.
+
+The [December 11, 2026 hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017) lists "Brought back 4 cops in Mixed mode," so the Mixed mode cop count is now **four**. The hotfix does not mention Solo mode or party size.
 
 ## Gear durability and repair
 
@@ -41,5 +43,6 @@ We found no official text on how much durability is lost per death, what happens
 - [ROB RUN: Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218) (November 13, 2026)
 - [Steam post, September 10, 2026](https://store.steampowered.com/news/app/4262460/view/1843481262692060)
 - [Update, December 10, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
+- [Hotfix, December 11, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137119017)
 
 </div>

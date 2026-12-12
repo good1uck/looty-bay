@@ -9,7 +9,7 @@ description: How long Kefir expects ROB RUN to stay in Early Access, where updat
 permalink: /en/guides/updates-and-patch-log/
 ---
 
-This page only summarizes what Kefir has posted on the [ROB RUN Steam news page](https://store.steampowered.com/news/app/4262460), the [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/), and the [Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/). Each entry links to the original post, and the official post is the one to trust. Source check: December 4, 2026 (verified as of December 4, 2026, US Eastern). This is an unofficial fan site.
+This page only summarizes what Kefir has posted on the [ROB RUN Steam news page](https://store.steampowered.com/news/app/4262460), the [Steam store page](https://store.steampowered.com/app/4262460/ROB_RUN/), and the [Help Center](https://kefirgames.helpshift.com/hc/en/14-rob-run/). Each entry links to the original post, and the official post is the one to trust. Source check: December 11, 2026 (verified as of December 11, 2026, US Eastern). This is an unofficial fan site.
 
 ## How long Early Access is expected to last
 
@@ -127,6 +127,13 @@ Kefir's [November 24, 2026 post](https://store.steampowered.com/news/app/4262460
 
 See also [party size](/en/guides/party-and-gear-durability/) and [cops](/en/guides/cops/).
 
+### December 11, 2026: Hotfix
+
+[Read the post](https://store.steampowered.com/news/app/4262460/view/1851729137119017). Kefir calls this "a small update." It was posted at 11:39 UTC (6:39 AM US Eastern). The list:
+
+- Adjusted **matchmaking rules in the city** "to reduce encounters between players from servers with vastly different wipe ages." The post does not describe the new rules (see [fresh vs. older servers](/en/guides/fresh-vs-aged-servers/)).
+- **Brought back 4 cops in Mixed mode.** The December 10 update had increased the number of cops in Mixed mode to five (see [cops](/en/guides/cops/) and [party size](/en/guides/party-and-gear-durability/)). The post does not mention the temporary Solo mode.
+
 ## Announced, but not shipped yet
 
 These come from official posts and are plans, not features. None has an announced release date unless one is stated.
@@ -160,6 +167,7 @@ Kefir has not published version numbers, patch sizes, a roadmap with dates, or a
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) (December 10, 2026)
+- [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017) (December 11, 2026)
 - [Help Center: Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 - [Help Center: Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)
 

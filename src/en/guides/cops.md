@@ -28,11 +28,17 @@ The Help Center’s death rules say [Police Officers only lose department-issued
 Kefir's [December 10, 2026 experimental update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) changed several things that affect cops:
 
 - In the new temporary **Solo mode** in the city, which players in a party cannot join, the number of cops is **reduced to three**, and Solo bonuses are disabled.
-- In **Mixed mode**, the number of cops was **increased to five**.
+- In **Mixed mode**, the number of cops was **increased to five**. A later hotfix brought this back to four; see below.
 - **Cop gear refill time** was increased **by 2 seconds**.
 - The number of **flashbangs** cops carry was reduced. The post does not give the old or new number.
 
 The post does not say whether these cop counts apply to player cops, AI patrol cops, or both, so we do not say. Kefir calls the Solo mode experimental and says it may tweak or disable it later. See the [patch log](/en/guides/updates-and-patch-log/).
+
+## December 11, 2026 hotfix: 4 cops in Mixed mode
+
+Kefir's [December 11, 2026 hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017) lists: "Brought back 4 cops in Mixed mode." So after this hotfix, the Mixed mode cop count is **four**, not the five set by the December 10 update. The hotfix does not mention the temporary Solo mode, where the December 10 update reduced the number of cops to three, and it does not say whether the count applies to player cops, AI patrol cops, or both.
+
+Source check: December 11, 2026 (verified as of December 11, 2026, US Eastern).
 
 ## Surrender and bribes
 
@@ -57,5 +63,6 @@ Criminals remain a real threat, and Kefir has said the Police are meant to stay 
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 - [Update, December 10, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
+- [Hotfix, December 11, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137119017)
 
 </div>

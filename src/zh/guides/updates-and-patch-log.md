@@ -9,7 +9,7 @@ description: Kefir 预计《ROB RUN》的抢先体验会持续多久、更新在
 permalink: /zh/guides/updates-and-patch-log/
 ---
 
-本页只整理 Kefir 在 [ROB RUN 的 Steam 新闻页](https://store.steampowered.com/news/app/4262460)、[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)和[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/)上发布的内容。每一条都附有原帖链接，内容以官方原文为准。来源核对日期：2026 年 12 月 4 日（verified as of December 4, 2026，美国东部时间）。本站为非官方粉丝站点。
+本页只整理 Kefir 在 [ROB RUN 的 Steam 新闻页](https://store.steampowered.com/news/app/4262460)、[Steam 商店页](https://store.steampowered.com/app/4262460/ROB_RUN/)和[帮助中心](https://kefirgames.helpshift.com/hc/en/14-rob-run/)上发布的内容。每一条都附有原帖链接，内容以官方原文为准。来源核对日期：2026 年 12 月 11 日（verified as of December 11, 2026，美国东部时间）。本站为非官方粉丝站点。
 
 ## 抢先体验预计持续多久
 
@@ -127,6 +127,13 @@ Kefir [2026 年 11 月 24 日的公告](https://store.steampowered.com/news/app/
 
 另见[组队人数](/zh/guides/party-and-gear-durability/)和[警察](/zh/guides/cops/)。
 
+### 2026 年 12 月 11 日：Hotfix（热修复）
+
+[阅读原帖](https://store.steampowered.com/news/app/4262460/view/1851729137119017)。Kefir 称这是“一次小型更新”（a small update）。发布时间是 11:39 UTC（北京时间 19:39）。改动列表如下：
+
+- 调整了**城市内的匹配规则**，“减少来自清档时间（wipe age）相差很大的服务器的玩家之间的相遇”。公告没有说明新规则的具体内容（见[新服与老服务器](/zh/guides/fresh-vs-aged-servers/)）。
+- **混合模式（Mixed mode）的警察数量恢复为 4 名**（“Brought back 4 cops in Mixed mode.”）。12 月 10 日的更新曾把混合模式的警察数量增加到五名（见[警察](/zh/guides/cops/)和[组队人数](/zh/guides/party-and-gear-durability/)）。公告没有提到临时单人模式（Solo mode）。
+
 ## 已宣布、尚未上线
 
 以下来自官方公告，属于计划而不是已有功能。除非另有说明，都没有公布上线日期。
@@ -160,6 +167,7 @@ Kefir 没有公布版本号、更新包大小、带日期的路线图，也没�
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431)（2026 年 12 月 10 日）
+- [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017)（2026 年 12 月 11 日）
 - [帮助中心：Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 - [帮助中心：Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)
 

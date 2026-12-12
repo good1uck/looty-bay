@@ -28,11 +28,17 @@ permalink: /zh/guides/cops/
 Kefir 在[2026 年 12 月 10 日的实验性更新](https://store.steampowered.com/news/app/4262460/view/1851729137113431)中，改动了几项与警察有关的内容：
 
 - 在城里新增的临时**单人模式（Solo mode）**中（组队玩家不能进入），警察数量**减少到三名**，单人加成（Solo bonuses）被关闭。
-- 在**混合模式（Mixed mode）**中，警察数量**增加到五名**。
+- 在**混合模式（Mixed mode）**中，警察数量**增加到五名**。之后的一次热修复又把它改回了四名，见下文。
 - 警察装备的补充时间（cop gear refill time）**延长 2 秒**。
 - 警察携带的**闪光弹（flashbangs）**数量减少。公告没有给出原来或现在的具体数量。
 
 公告没有说明这些警察数量指的是玩家警察、AI 巡逻警察，还是两者都包括，因此我们不下结论。Kefir 称单人模式是实验性的，并表示之后可能会调整或关闭。详见[更新日志](/zh/guides/updates-and-patch-log/)。
+
+## 2026 年 12 月 11 日热修复：混合模式恢复为 4 名警察
+
+Kefir 在[2026 年 12 月 11 日的热修复（Hotfix）](https://store.steampowered.com/news/app/4262460/view/1851729137119017)中列出：“Brought back 4 cops in Mixed mode.”，即混合模式的警察数量恢复为 4 名。因此，这次热修复之后，混合模式的警察数量是**四名**，而不是 12 月 10 日更新设定的五名。热修复没有提到临时单人模式（12 月 10 日更新把该模式的警察数量减少到三名），也没有说明这个数量指的是玩家警察、AI 巡逻警察，还是两者都包括。
+
+来源核对日期：2026 年 12 月 11 日（美国东部时间；verified as of December 11, 2026, US Eastern）。
 
 ## 投降与贿赂
 
@@ -57,5 +63,6 @@ Kefir 在[2026 年 12 月 10 日的实验性更新](https://store.steampowered.c
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 - [Update，2026 年 12 月 10 日](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
+- [Hotfix，2026 年 12 月 11 日](https://store.steampowered.com/news/app/4262460/view/1851729137119017)
 
 </div>
