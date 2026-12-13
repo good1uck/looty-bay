@@ -33,7 +33,7 @@ The [November 4, 2026 announcement](https://store.steampowered.com/news/app/4262
 
 In the November 13 FAQ, Kefir said camping drop-off points is part of the game for now. You have several drop-off points, and you can scout first. They tried safe drop-off points with lower payouts in early playtests and found the game less intense, so they are leaving the current setup for now.
 
-The same FAQ says it is currently possible to sell a valuable item by accident — for example, they mention that a key can unlock a safe, a lottery ticket can land a large payout, or a jammer is needed to steal the Buletti from the Grand Hotel. They plan to make item purposes clearer. Treat that as a warning, not as a complete item guide; we are not building an item database.
+The same FAQ says it is currently possible to sell a valuable item by accident — for example, they mention that a key can unlock a safe, a lottery ticket can land a large payout, or a jammer is needed to steal the Buletti from the Grand Hotel. They plan to make item purposes clearer. Treat that as a warning, not as a complete item guide; we are not building an item database. What official pages say about this is collected on the [accidental sales guide](/en/guides/accidental-sale-valuable-items/).
 
 ## Banking, laundering, and theft
 

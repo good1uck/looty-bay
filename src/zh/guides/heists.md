@@ -29,6 +29,8 @@ permalink: /zh/guides/heists/
 
 Kefir 也说过：在交货点蹲守目前仍是游戏的一部分，而且你有多个交货点可选。
 
+出售之前请留意：Kefir 已确认贵重物品可能被误卖；见[误卖贵重物品指南](/zh/guides/accidental-sale-valuable-items/)。
+
 ## 恶名（Notoriety）
 
 [抢劫与搜刮](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/)栏目写明：在同一次进城期间连续抢劫，会提高你的**恶名**（Notoriety）等级。等级越高，销赃者给的交易越好。我们看到的帮助中心摘要没有列出每一级，也没有写出具体倍率，所以这里不编造。

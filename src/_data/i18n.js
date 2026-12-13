@@ -30,6 +30,7 @@ const paths = {
   "fresh-vs-aged-servers": { en: "/en/guides/fresh-vs-aged-servers/", zh: "/zh/guides/fresh-vs-aged-servers/" },
   "asia-oceania": { en: "/en/guides/asia-oceania/", zh: "/zh/guides/asia-oceania/" },
   "b-coins-cosmetics": { en: "/en/guides/b-coins-cosmetics/", zh: "/zh/guides/b-coins-cosmetics/" },
+  "accidental-sale-valuable-items": { en: "/en/guides/accidental-sale-valuable-items/", zh: "/zh/guides/accidental-sale-valuable-items/" },
 };
 
 export default {

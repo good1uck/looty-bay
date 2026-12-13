@@ -29,6 +29,8 @@ Look for a van marked with a dollar sign on your map in Looty Bay, or the Sales 
 
 Kefir has said that camping drop-off points is currently part of the game, and that you have several points to choose from.
 
+Before you sell, note that Kefir has confirmed valuable items can be sold by accident; see the [accidental sales guide](/en/guides/accidental-sale-valuable-items/).
+
 ## Notoriety
 
 The [Looting and Robbing](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/) section says that going on a heist streak during a single visit to the city raises your **Notoriety** level. The higher it is, the better deals you get from fences. The Help Center excerpt we have does not list every level or the exact payout multipliers, so we do not invent them.
