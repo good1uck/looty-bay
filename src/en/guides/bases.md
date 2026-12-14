@@ -29,7 +29,7 @@ To raid another player’s base, use a **decoder** on their Security System to g
 
 You can store stolen goods at your base, but other players can raid you. Cash itself can only be stored at Lenny’s. See the [money guide](/en/guides/money/).
 
-In the November 13 FAQ, Kefir said property fences were not designed to be the ultimate protection — the game already has air vehicles — and that getting over a fence does not automatically grant access to what is inside buildings. They said they plan to make it tougher to breach someone else’s territory on foot or by car.
+In the November 13 FAQ, Kefir said property fences were not designed to be the ultimate protection — the game already has air vehicles — and that getting over a fence does not automatically grant access to what is inside buildings. They said they plan to make it tougher to breach someone else’s territory on foot or by car. That answer and the related official notes are collected in the [property fences guide](/en/guides/property-fences-air-vehicles/).
 
 ## Unlocking goods (Shipments)
 

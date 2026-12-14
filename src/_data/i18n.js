@@ -31,6 +31,7 @@ const paths = {
   "asia-oceania": { en: "/en/guides/asia-oceania/", zh: "/zh/guides/asia-oceania/" },
   "b-coins-cosmetics": { en: "/en/guides/b-coins-cosmetics/", zh: "/zh/guides/b-coins-cosmetics/" },
   "accidental-sale-valuable-items": { en: "/en/guides/accidental-sale-valuable-items/", zh: "/zh/guides/accidental-sale-valuable-items/" },
+  "property-fences-air-vehicles": { en: "/en/guides/property-fences-air-vehicles/", zh: "/zh/guides/property-fences-air-vehicles/" },
 };
 
 export default {

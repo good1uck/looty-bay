@@ -35,7 +35,7 @@ Kefir 的[入门（Getting Started）](https://kefirgames.helpshift.com/hc/en/14
 
 [ROB RUN: Base Management](https://store.steampowered.com/news/app/4262460/view/1846651706680688)（2026 年 10 月 16 日）说，基地是一个可以“存放金钱、货物（cargo）和其他贵重物品，并组织生产”的地方。它还写明：“Cargo found in a location can be set up to open, bushes can be grown at your farm, and chemical reagents can be used in your laboratory.”（在某处找到的货物可以架起来打开，可以在农场种植灌木（bushes），化学试剂（chemical reagents）可以用在实验室里。）该公告没有说明如何架设或打开货物、灌木如何生长，或试剂如何使用——没有配方、投入物或计时。关于货物的措辞，见[货物指南](/zh/guides/cargo/)。
 
-同一篇公告还说，建造是“完全基于物品的”（fully item-based）：房屋、围栏、农场、车库这类结构，以及保险箱、货架、工作台（workbenches）、台钳（vises）、苗床（garden beds）、烹饪锅（cooking pots）等功能物件，都是“直接从背包里放置”的。你可以购买它们，在战利品里找到，或从“别人的包里”拿到。主建筑一开始只有“一台笔记本电脑、一个急救包和几个柜子”，“其他家具和工作台都要玩家自己布置”。工作台“也可以用模块（modules）升级，从而扩展功能”。公告没有公布模块清单，也没有说明每个模块做什么。
+同一篇公告还说，建造是“完全基于物品的”（fully item-based）：房屋、围栏、农场、车库这类结构，以及保险箱、货架、工作台（workbenches）、台钳（vises）、苗床（garden beds）、烹饪锅（cooking pots）等功能物件，都是“直接从背包里放置”的。你可以购买它们，在战利品里找到，或从“别人的包里”拿到。Kefir 关于房产围栏的说法，见[房产围栏指南](/zh/guides/property-fences-air-vehicles/)。主建筑一开始只有“一台笔记本电脑、一个急救包和几个柜子”，“其他家具和工作台都要玩家自己布置”。工作台“也可以用模块（modules）升级，从而扩展功能”。公告没有公布模块清单，也没有说明每个模块做什么。
 
 它还提到了仓库（warehouses）、地方不够停另一辆车时可以建车库、在战利品里找到直升机后可以建停机坪（helipad），以及在基地设置举升机（lift）来更换载具模块。这些只是结构示例，不是完整目录。载具细节见[载具指南](/zh/guides/vehicles/)。
 
