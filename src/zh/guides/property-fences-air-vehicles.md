@@ -58,6 +58,12 @@ permalink: /zh/guides/property-fences-air-vehicles/
 
 这些页面都没有说明围栏与安保系统、保险丝或防御模块之间是什么关系。基地防御和抄家见[基地指南](/zh/guides/bases/)。
 
+## 2026 年 12 月 18 日更新：围栏上的铁丝网伤害区
+
+[2026 年 12 月 18 日的更新](https://store.steampowered.com/news/app/4262460/view/1852363463737177)写明：“在游戏中新增了伤害区（damage zones），例如围栏上的铁丝网（barbed wire）。废弃检查站（abandoned checkpoint）的围栏上已经安装了铁丝网，但要在自己的基地放置，需要对应的围栏模块（fence module）。”公告没有公布伤害数值、围栏模块的获取方式，或铁丝网是否影响载具。
+
+来源核对日期：2026 年 12 月 19 日（北京时间，UTC+8；verified as of December 19, 2026, Beijing time）。
+
 ## 官方尚未公布（截至本次核对）
 
 - 汽车是如何翻过房产围栏的
@@ -81,5 +87,6 @@ permalink: /zh/guides/property-fences-air-vehicles/
 - [Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1845383656385404)（2026 年 10 月 2 日，上线前）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017)（2026 年 12 月 11 日）
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177)（2026 年 12 月 18 日）
 
 </div>

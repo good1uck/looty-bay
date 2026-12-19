@@ -49,6 +49,17 @@ These developer posts came out before the November 4, 2026 Early Access launch, 
 
 We do not treat pre-launch wording as a current tutorial.
 
+## December 18, 2026 update: gift-box cargo and Valuable Cargo event
+
+Kefir's [December 18, 2026 Christmas update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) adds two cargo-related notes:
+
+- Locations now feature Christmas decorations as well as **new types of cargo that look like gift boxes**.
+- During the **Valuable Cargo** city event, there is now a chance to obtain **extremely valuable cargo** instead of regular cargo.
+
+The post does not publish drop rates, payout amounts, or how the Valuable Cargo event starts, so we leave those unstated.
+
+Source check: December 19, 2026 (verified as of December 19, 2026, Beijing time, UTC+8).
+
 ## Not officially published (as of this check)
 
 - How to start a cargo haul, where to deliver or flip cargo, and what it pays
@@ -70,5 +81,7 @@ We will add these only if Kefir publishes them.
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [ROB RUN: Base Management](https://store.steampowered.com/news/app/4262460/view/1846651706680688) (October 16, 2026, pre-launch)
 - [Playtest News](https://store.steampowered.com/news/app/4262460/view/1847920302245290) (November 1, 2026, pre-launch)
+
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) (December 18, 2026)
 
 </div>

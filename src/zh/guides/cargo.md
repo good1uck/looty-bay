@@ -49,6 +49,17 @@ Kefir 的[入门（Getting Started）](https://kefirgames.helpshift.com/hc/en/14
 
 我们不会把上线前的措辞当成当前教程。
 
+## 2026 年 12 月 18 日更新：礼盒货物与 Valuable Cargo 事件
+
+Kefir 在[2026 年 12 月 18 日的圣诞更新](https://store.steampowered.com/news/app/4262460/view/1852363463737177)中新增了两项与货物（cargo）有关的说明：
+
+- 各地点新增圣诞装饰，以及**外观像礼盒的新类型货物**。
+- 在 **Valuable Cargo** 城市事件期间，现在有几率获得**极高价值货物（extremely valuable cargo）**，而非普通货物。
+
+公告没有公布触发几率、收益数额或 Valuable Cargo 事件的开启条件，因此我们不作补充。
+
+来源核对日期：2026 年 12 月 19 日（北京时间，UTC+8；verified as of December 19, 2026, Beijing time）。
+
 ## 官方尚未公布（截至本次核对）
 
 - 如何开始一次运货、在哪里交货或倒卖，以及收益是多少
@@ -70,5 +81,7 @@ Kefir 的[入门（Getting Started）](https://kefirgames.helpshift.com/hc/en/14
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [ROB RUN: Base Management](https://store.steampowered.com/news/app/4262460/view/1846651706680688)（2026 年 10 月 16 日，上线前）
 - [Playtest News](https://store.steampowered.com/news/app/4262460/view/1847920302245290)（2026 年 11 月 1 日，上线前）
+
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177)（2026 年 12 月 18 日）
 
 </div>

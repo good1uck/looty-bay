@@ -48,6 +48,17 @@ The November 4 announcement says the **Buletti** can no longer transport shipmen
 
 The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) says it "Fixed the issue with the Mesh Fence on a land plot." The post does not describe what the issue was or how the fence works now.
 
+## December 18, 2026 update: barbed wire, Eviction Right, and raid-block rules
+
+Kefir's [December 18, 2026 update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) made four base- and raid-related changes:
+
+- **Damage zones (barbed wire on fences):** Added damage zones such as barbed wire on fences. At the **abandoned checkpoint**, barbed wire is already installed on the fence; to place it at your base, you need the appropriate **fence module** (see also [property fences](/en/guides/property-fences-air-vehicles/)).
+- **Eviction Right barter:** The **Eviction Right** can now be bartered again, but requires more **decoders** than before, and the eviction process itself now takes longer. Exact decoder counts and timers are not published.
+- **Surrendering to the feds during a raid block:** Turning yourself in while your base has an active **raid block** now shows a separate warning message. If you surrender before the raid block expires, the contents of your base may be dropped as loot, and their value will not count toward your **jail time** (see [jail time](/en/guides/jail-time/)).
+- **Destroying valuable items during a raid block:** Added a restriction to prevent the destruction of valuable inventory items during an active **raid block**.
+
+Source check: December 19, 2026 (verified as of December 19, 2026, Beijing time, UTC+8).
+
 <div class="sources">
 
 ## Sources
@@ -60,5 +71,7 @@ The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/vi
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
+
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) (December 18, 2026)
 
 </div>

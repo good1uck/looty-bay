@@ -134,6 +134,32 @@ Kefir [2026 年 11 月 24 日的公告](https://store.steampowered.com/news/app/
 - 调整了**城市内的匹配规则**，“减少来自清档时间（wipe age）相差很大的服务器的玩家之间的相遇”。公告没有说明新规则的具体内容（见[新服与老服务器](/zh/guides/fresh-vs-aged-servers/)）。
 - **混合模式（Mixed mode）的警察数量恢复为 4 名**（“Brought back 4 cops in Mixed mode.”）。12 月 10 日的更新曾把混合模式的警察数量增加到五名（见[警察](/zh/guides/cops/)和[组队人数](/zh/guides/party-and-gear-durability/)）。公告没有提到临时单人模式（Solo mode）。
 
+### 2026 年 12 月 18 日：We made the finals!（2026 Steam 大奖入围决赛）
+
+[阅读原帖](https://store.steampowered.com/news/app/4262460/view/1852363463736765)。发布时间是 11:54 UTC（北京时间 19:54）。Kefir 宣布 ROB RUN 入围 **2026 Steam 大奖（Steam Awards 2026）**的 **“Defies Description”** 奖项决赛。玩家可在 [Steam 大奖投票页](https://store.steampowered.com/steamawards/2026)投票，投票截止时间为 **1 月 2 日** 10:00 AM PT / 1:00 PM ET（美国）/ 18:00 GMT / 19:00 CET（欧洲）（北京时间 1 月 3 日 02:00）。
+
+### 2026 年 12 月 18 日：Update（圣诞小型更新）
+
+[阅读原帖](https://store.steampowered.com/news/app/4262460/view/1852363463737177)。发布时间是 13:37 UTC（北京时间 21:37）。Kefir 表示团队当前的首要任务仍是提升游戏稳定性和持续改进，这次推出的是一次小型圣诞更新。完整改动如下：
+
+- **圣诞装饰与礼盒货物：** 各地点新增圣诞装饰，以及外观像礼盒的新类型货物（cargo，见[货物与垃圾箱现金](/zh/guides/cargo/)）。
+- **节日皮肤包：** 新增一套节日主题皮肤包（holiday-themed skin pack，见 [B-Coins 与外观](/zh/guides/b-coins-cosmetics/)）。公告未说明售价或包含的具体内容。
+- **可开启礼盒与更高稀有度战利品：** 战利品中新增可开启的礼盒（openable gift boxes），里面可开出普通物品和高价值物品；同时新增若干更高稀有度的战利品物品（包括可在背包/物品栏中直接开启的物品）。
+- **Valuable Cargo 城市事件：** 在 **Valuable Cargo** 城市事件期间，现在有几率获得“极高价值货物”（extremely valuable cargo）而非普通货物（见[货物与垃圾箱现金](/zh/guides/cargo/)）。
+- **装饰性车辆（试验性质）：** 在城市中以试验性质加入了随机摆放的装饰性车辆（见[载具与直升机](/zh/guides/vehicles/)）。
+- **标准警车座位数减少：** 标准警车（standard police car）的玩家座位数从 **4 座减少为 2 座**（见[警察](/zh/guides/cops/)和[载具与直升机](/zh/guides/vehicles/)）。
+- **携带消耗品移速调整：** 调整了角色携带部分消耗品（包括药品、护甲板和手雷）时的移动速度。公告未公布具体数值或增减方向。
+- **现金、银行与混合支付：** 在向商人（trader）购买或解锁人脉/关系（connections）时，现在可以自主选择优先用**现金**还是**银行账户**付款，同时也支持**混合支付**（mixed payment，见[赚钱与存钱](/zh/guides/money/)）。
+- **伤害区（围栏铁丝网）：** 新增伤害区（damage zones），例如围栏上的**铁丝网（barbed wire）**。在**废弃检查站（abandoned checkpoint）**的围栏上已直接安装铁丝网；若要在自己的基地放置，则需要对应的**围栏模块（fence module）**（见[基地](/zh/guides/bases/)和[房产围栏与空中载具](/zh/guides/property-fences-air-vehicles/)）。
+- **驱逐权（Eviction Right）恢复兑换：** **驱逐权**现已重新开放兑换（bartered），但需要消耗更多**解码器（decoders）**，且驱逐过程本身耗时更长（见[基地](/zh/guides/bases/)）。公告未公布具体数量和时长。
+- **抄家封锁期向联邦自首的规则变更：** 当基地处于活跃的**抄家封锁（raid block）**期间向联邦自首（surrendering to the feds）时，系统现在会弹出单独的警告提示。如果在抄家封锁结束前自首，基地内的物品可能会作为战利品掉落，且其价值不会计入你的**刑期（jail time）**（见[基地](/zh/guides/bases/)和[刑期与威望](/zh/guides/jail-time/)）。
+- **抄家封锁期禁止销毁贵重物品：** 新增限制，防止在活跃的**抄家封锁（raid block）**期间销毁物品栏中的贵重物品。
+- **界面、技术与细节修复：** 优化了部分 UI 窗口的易用性，实施了多项技术改进，并做了其他若干小改动和修复。
+
+Kefir 还在公告结尾表示，ROB RUN 是工作室目前的旗舰作品，已有庞大团队在持续开发并不断扩充人手，工作室承诺会长期支持这款游戏。
+
+来源核对日期：2026 年 12 月 19 日（北京时间，UTC+8；verified as of December 19, 2026, Beijing time）。
+
 ## 已宣布、尚未上线
 
 以下来自官方公告，属于计划而不是已有功能。除非另有说明，都没有公布上线日期。
@@ -168,6 +194,8 @@ Kefir 没有公布版本号、更新包大小、带日期的路线图，也没�
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431)（2026 年 12 月 10 日）
 - [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017)（2026 年 12 月 11 日）
+- [We made the finals!](https://store.steampowered.com/news/app/4262460/view/1852363463736765)（2026 年 12 月 18 日）
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177)（2026 年 12 月 18 日）
 - [帮助中心：Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 - [帮助中心：Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)
 

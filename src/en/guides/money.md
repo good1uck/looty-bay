@@ -43,6 +43,12 @@ The same FAQ says it is currently possible to sell a valuable item by accident �
 
 You can only [store cash at Lenny’s](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/). Stolen goods can be stored at your base, but other players can raid you.
 
+## December 18, 2026 update: cash, bank, and mixed payments
+
+Kefir's [December 18, 2026 update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) says: "Now, when making purchases from a trader or unlocking connections, you can choose how to pay first — with cash or from your bank account. Mixed payment options are also available." The same update also added openable gift boxes as loot (containing common or highly valuable items) and several higher-rarity loot items; see the [patch log](/en/guides/updates-and-patch-log/).
+
+Source check: December 19, 2026 (verified as of December 19, 2026, Beijing time, UTC+8).
+
 ## Purchases
 
 [B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) buy cosmetic items only and do not affect stats, balance, or progression. See the [B-Coins and cosmetics guide](/en/guides/b-coins-cosmetics/) for what official pages say about cosmetics, the wipe, and the purchase requirement for Veterans servers.
@@ -60,5 +66,7 @@ You can only [store cash at Lenny’s](https://kefirgames.helpshift.com/hc/en/14
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [Update, December 10, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
+
+- [Update, December 18, 2026](https://store.steampowered.com/news/app/4262460/view/1852363463737177)
 
 </div>

@@ -40,6 +40,12 @@ Kefir's [December 11, 2026 hotfix](https://store.steampowered.com/news/app/42624
 
 Source check: December 11, 2026 (verified as of December 11, 2026, US Eastern).
 
+## December 18, 2026 update: standard police car seats
+
+Kefir's [December 18, 2026 update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) states: "The number of player seats in the standard police car has been reduced from four to two." The post does not mention any other police vehicle. See also [vehicles](/en/guides/vehicles/).
+
+Source check: December 19, 2026 (verified as of December 19, 2026, Beijing time, UTC+8).
+
 ## Surrender and bribes
 
 From the Police and Arrests section:
@@ -64,5 +70,6 @@ Criminals remain a real threat, and Kefir has said the Police are meant to stay 
 - [Patch notes, November 20, 2026](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 - [Update, December 10, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
 - [Hotfix, December 11, 2026](https://store.steampowered.com/news/app/4262460/view/1851729137119017)
+- [Update, December 18, 2026](https://store.steampowered.com/news/app/4262460/view/1852363463737177)
 
 </div>

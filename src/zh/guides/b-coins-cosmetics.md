@@ -59,6 +59,12 @@ permalink: /zh/guides/b-coins-cosmetics/
 
 [ROB RUN BAN POLICY（ROB RUN 封禁政策）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1384-rob-run-ban-policy/)写明：“Making in-game purchases does not exempt a player from liability for violating the Rules, nor does it affect the application or scope of security measures.”（进行游戏内购买并不能让玩家免于承担违规责任，也不会影响安全措施的适用或范围。）它还把“Selling or reselling in-game items and virtual currency, as well as offering or advertising such services”（出售或转售游戏内物品和虚拟货币，以及提供或宣传此类服务）列为可能导致封禁的违规行为。我们没有找到官方的兑换码或“免费 B-Coins”活动；见[官方兑换码](/zh/guides/codes/)。
 
+## 2026 年 12 月 18 日更新：节日主题皮肤包
+
+Kefir 在[2026 年 12 月 18 日的圣诞更新](https://store.steampowered.com/news/app/4262460/view/1852363463737177)中写明：“新增了一套节日主题皮肤包（holiday-themed skin pack）。”公告没有说明它的价格、是否使用 B-Coins 或现金购买，也没有列出包含的具体物品。
+
+来源核对日期：2026 年 12 月 19 日（北京时间，UTC+8；verified as of December 19, 2026, Beijing time）。
+
 ## 官方尚未公布（截至本次核对）
 
 - B-Coins 礼包的价格
@@ -84,5 +90,7 @@ permalink: /zh/guides/b-coins-cosmetics/
 - [I made a purchase, but haven't received it. What should I do?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1369-i-made-a-purchase-but-haven-t-received-it-what-should-i-do/)（帮助中心）
 - [Where can I find my Steam receipt?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1370-where-can-i-find-my-steam-receipt/)（帮助中心）
 - [ROB RUN BAN POLICY](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1384-rob-run-ban-policy/)（帮助中心）
+
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177)（2026 年 12 月 18 日）
 
 </div>

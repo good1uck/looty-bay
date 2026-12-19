@@ -134,6 +134,32 @@ See also [party size](/en/guides/party-and-gear-durability/) and [cops](/en/guid
 - Adjusted **matchmaking rules in the city** "to reduce encounters between players from servers with vastly different wipe ages." The post does not describe the new rules (see [fresh vs. older servers](/en/guides/fresh-vs-aged-servers/)).
 - **Brought back 4 cops in Mixed mode.** The December 10 update had increased the number of cops in Mixed mode to five (see [cops](/en/guides/cops/) and [party size](/en/guides/party-and-gear-durability/)). The post does not mention the temporary Solo mode.
 
+### December 18, 2026: We made the finals! (Steam Awards 2026)
+
+[Read the post](https://store.steampowered.com/news/app/4262460/view/1852363463736765). Published at 11:54 UTC (19:54 Beijing time). Kefir announced that ROB RUN is a finalist in the **Steam Awards 2026** in the **"Defies Description"** category. Voting is on the [Steam Awards voting page](https://store.steampowered.com/steamawards/2026) and closes on **January 2** at 10:00 AM PT / 1:00 PM ET (US) / 18:00 GMT / 19:00 CET (Europe) (January 3, 02:00 Beijing time).
+
+### December 18, 2026: Update (Christmas update)
+
+[Read the post](https://store.steampowered.com/news/app/4262460/view/1852363463737177). Published at 13:37 UTC (21:37 Beijing time). Kefir says its top priority remains ROB RUN's stability and improvement, and describes this as a small Christmas update. Full list of changes:
+
+- **Christmas decorations and gift-box cargo:** Locations now feature Christmas decorations as well as new types of cargo that look like gift boxes (see [cargo](/en/guides/cargo/)).
+- **Holiday skin pack:** Added a new holiday-themed skin pack (see [B-Coins and cosmetics](/en/guides/b-coins-cosmetics/)). The post does not state its price or contents.
+- **Openable gift boxes and higher-rarity loot:** New openable gift boxes can now drop as loot, containing both common and highly valuable items. Several new loot items of higher rarity (including ones that can be opened in your inventory) were also added.
+- **Valuable Cargo city event:** During the **Valuable Cargo** city event, there is now a chance to obtain extremely valuable cargo instead of regular cargo (see [cargo](/en/guides/cargo/)).
+- **Decorative vehicles (trial):** Added random placements of decorative vehicles to the city on a trial basis (see [vehicles](/en/guides/vehicles/)).
+- **Standard police car seats:** The number of player seats in the standard police car has been reduced from **four to two** (see [cops](/en/guides/cops/) and [vehicles](/en/guides/vehicles/)).
+- **Consumables movement speed:** Adjusted the movement speed of characters carrying certain consumables, including medicine, armor plates, and grenades. Exact numbers are not published.
+- **Cash, bank, and mixed payment:** When making purchases from a trader or unlocking connections, you can now choose how to pay first — with **cash** or from your **bank account** — and **mixed payment** options are also available (see [money](/en/guides/money/)).
+- **Damage zones (barbed wire):** Added damage zones such as **barbed wire on fences**. At the **abandoned checkpoint**, barbed wire is already installed on the fence; to place it at your base, you need the appropriate **fence module** (see [bases](/en/guides/bases/) and [property fences](/en/guides/property-fences-air-vehicles/)).
+- **Eviction Right barter:** The **Eviction Right** can now be bartered again, but requires more **decoders**, and the eviction process itself now takes longer (see [bases](/en/guides/bases/)). Exact counts and timers are not published.
+- **Surrendering to the feds during a raid block:** Turning yourself in while your base has an active **raid block** now shows a separate warning message. If you surrender before the raid block expires, the contents of your base may be dropped as loot and their value will not count toward your **jail time** (see [bases](/en/guides/bases/) and [jail time](/en/guides/jail-time/)).
+- **Raid-block item destruction:** Added a restriction to prevent the destruction of valuable inventory items during an active **raid block**.
+- **UI, technical, and minor fixes:** Made some UI windows more user-friendly, implemented a number of technical improvements, and made other various minor changes and fixes.
+
+Kefir also stated that ROB RUN is the studio's flagship title, that a large and expanding team is working on it, and that the studio is committed to supporting the game for a long time to come.
+
+Source check: December 19, 2026 (verified as of December 19, 2026, Beijing time, UTC+8).
+
 ## Announced, but not shipped yet
 
 These come from official posts and are plans, not features. None has an announced release date unless one is stated.
@@ -168,6 +194,8 @@ Kefir has not published version numbers, patch sizes, a roadmap with dates, or a
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) (December 10, 2026)
 - [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017) (December 11, 2026)
+- [We made the finals!](https://store.steampowered.com/news/app/4262460/view/1852363463736765) (December 18, 2026)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) (December 18, 2026)
 - [Help Center: Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
 - [Help Center: Error Code Guide](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/141-error-code-guide/)
 

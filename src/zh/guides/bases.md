@@ -48,6 +48,17 @@ Kefir 的[入门](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-
 
 [2026 年 12 月 4 日的更新](https://store.steampowered.com/news/app/4262460/view/1851095567578528)写明：修复了地块上 Mesh Fence 的问题。公告没有说明原先是什么问题，也没有说明现在的围栏如何运作。
 
+## 2026 年 12 月 18 日更新：铁丝网、驱逐权与抄家封锁规则
+
+Kefir 在[2026 年 12 月 18 日的更新](https://store.steampowered.com/news/app/4262460/view/1852363463737177)中做了四项与基地和抄家相关的改动：
+
+- **伤害区（围栏铁丝网）：** 新增伤害区（damage zones），例如围栏上的铁丝网（barbed wire）。**废弃检查站（abandoned checkpoint）**的围栏上已安装铁丝网；若要在自己基地安装，需要对应的**围栏模块（fence module）**（另见[房产围栏与空中载具](/zh/guides/property-fences-air-vehicles/)）。
+- **驱逐权（Eviction Right）恢复兑换：** 驱逐权现已重新开放兑换（bartered），但需要比之前更多的**解码器（decoders）**，且驱逐过程耗时更长。公告未公布具体数量和时长。
+- **抄家封锁期向联邦自首：** 当基地处于活跃的**抄家封锁（raid block）**状态时向联邦自首，现在会显示单独的警告提示；若在抄家封锁结束前自首，基地内的物品可能会作为战利品掉落，且其价值不会计入**刑期（jail time）**（见[刑期与威望](/zh/guides/jail-time/)）。
+- **抄家封锁期禁止销毁贵重物品：** 新增限制，防止在活跃的**抄家封锁（raid block）**期间销毁物品栏中的贵重物品。
+
+来源核对日期：2026 年 12 月 19 日（北京时间，UTC+8；verified as of December 19, 2026, Beijing time）。
+
 <div class="sources">
 
 ## 来源
@@ -60,5 +71,7 @@ Kefir 的[入门](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/131-
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
+
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177)（2026 年 12 月 18 日）
 
 </div>

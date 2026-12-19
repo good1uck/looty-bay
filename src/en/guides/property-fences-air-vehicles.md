@@ -58,6 +58,12 @@ Fences are not the only defense official pages mention:
 
 None of these pages says how fences fit together with the Security System, fuses, or defense modules. Base defense and raids are covered in the [bases guide](/en/guides/bases/).
 
+## December 18, 2026 update: barbed wire damage zones on fences
+
+The [December 18, 2026 update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) states: "Added damage zones to the game, such as barbed wire on fences. At the abandoned checkpoint, the barbed wire has already been installed on the fence, but to place it at your base, you need the appropriate fence module." The post does not publish damage figures, how the fence module is obtained, or whether barbed wire affects vehicles.
+
+Source check: December 19, 2026 (verified as of December 19, 2026, Beijing time, UTC+8).
+
 ## Not officially published (as of this check)
 
 - How a car gets over a property fence
@@ -81,5 +87,6 @@ Only when Kefir publishes more will we add it.
 - [Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1845383656385404) (October 2, 2026, pre-launch)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017) (December 11, 2026)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) (December 18, 2026)
 
 </div>

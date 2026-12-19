@@ -35,6 +35,8 @@ permalink: /zh/sources/
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431)（2026 年 12 月 10 日；实验性单人模式、混合模式的单人加成与警察数量、警察装备与闪光弹、头号通缉门槛）
 - [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017)（2026 年 12 月 11 日；按清档时间调整城市匹配、混合模式恢复 4 名警察）
+- [We made the finals!](https://store.steampowered.com/news/app/4262460/view/1852363463736765)（2026 年 12 月 18 日；入围 2026 Steam 大奖“独乐乐不如众乐乐”之外的“Defies Description”奖项决赛，投票 1 月 2 日截止）
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177)（2026 年 12 月 18 日；圣诞小型更新：礼盒货物与可开启战利品、节日皮肤包、Valuable Cargo 事件、试验性装饰车辆、警车改为 2 座、携带消耗品移速调整、现金/银行/混合支付、围栏铁丝网伤害区、驱逐权恢复兑换、抄家封锁期投降与贵重物品销毁限制）
 
 上线前的公告（2026 年 11 月 4 日抢先体验上线之前发布；后续补丁可能已改变细节）：
 

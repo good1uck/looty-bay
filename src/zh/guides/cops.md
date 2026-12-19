@@ -40,6 +40,12 @@ Kefir 在[2026 年 12 月 11 日的热修复（Hotfix）](https://store.steampow
 
 来源核对日期：2026 年 12 月 11 日（美国东部时间；verified as of December 11, 2026, US Eastern）。
 
+## 2026 年 12 月 18 日更新：标准警车座位数改为 2 座
+
+Kefir 在[2026 年 12 月 18 日的更新](https://store.steampowered.com/news/app/4262460/view/1852363463737177)中写明：“标准警车（standard police car）的玩家座位数已从四座减少为两座。”公告没有提到其他警用载具。另见[载具与直升机](/zh/guides/vehicles/)。
+
+来源核对日期：2026 年 12 月 19 日（北京时间，UTC+8；verified as of December 19, 2026, Beijing time）。
+
 ## 投降与贿赂
 
 根据“警察与逮捕”栏目：
@@ -64,5 +70,6 @@ Kefir 在[2026 年 12 月 11 日的热修复（Hotfix）](https://store.steampow
 - [2026 年 11 月 20 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849827110432538)
 - [Update，2026 年 12 月 10 日](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
 - [Hotfix，2026 年 12 月 11 日](https://store.steampowered.com/news/app/4262460/view/1851729137119017)
+- [Update，2026 年 12 月 18 日](https://store.steampowered.com/news/app/4262460/view/1852363463737177)
 
 </div>

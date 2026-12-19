@@ -45,6 +45,12 @@ Kefir 上线前发布的 [Frequently Asked Questions](https://store.steampowered
 
 联邦突袭文章把 **authority** 列为资产转换的两种结果之一。在我们核对过的官方页面里，Kefir 没有说明 authority 有什么用、在哪里显示、是否会保留。其他网站关于 authority 的说法，请一律视为未确认。（本站暂不为 authority 定中文译名，以免误导。）
 
+## 2026 年 12 月 18 日更新：抄家封锁期向联邦自首的规则
+
+Kefir 在[2026 年 12 月 18 日的更新](https://store.steampowered.com/news/app/4262460/view/1852363463737177)中修改了向联邦自首（surrendering to the feds）的规则：当你的基地处于活跃的**抄家封锁（raid block）**期间自首时，现在会弹出单独的警告提示；如果在抄家封锁结束前自首，**基地内的物品可能会作为战利品掉落，且其价值不会计入你的刑期（jail time）**。公告没有说明抄家封锁持续多久。
+
+来源核对日期：2026 年 12 月 19 日（北京时间，UTC+8；verified as of December 19, 2026, Beijing time）。
+
 ## 官方未说明的内容
 
 我们没有找到以下内容的官方说明：
@@ -66,6 +72,7 @@ Kefir 上线前发布的 [Frequently Asked Questions](https://store.steampowered
 - [帮助中心：What is the Federal Raid (Wipe)?（什么是联邦突袭？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/)
 - [帮助中心：How do I unlock new goods?（怎么解锁新商品？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1365-how-do-i-unlock-new-goods/)
 - [帮助中心：Which Server should you choose and how to get access?（该选哪个服务器？）](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177)（2026 年 12 月 18 日）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599)（2026 年 12 月 1 日）
 - [2026 年 11 月 17 日更新说明](https://store.steampowered.com/news/app/4262460/view/1849458702693254)

@@ -43,6 +43,15 @@ A [November 4, 2026 announcement](https://store.steampowered.com/news/app/426246
 
 The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) says Kefir "Adjusted the way collisions between vehicles and characters are handled." The post does not describe the old or new behavior, so we do not either.
 
+## December 18, 2026 patch notes
+
+The [December 18, 2026 update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) includes two vehicle changes:
+
+- **Standard police car seats:** The number of player seats in the standard police car has been reduced from **four to two** (see also [cops](/en/guides/cops/)).
+- **Decorative vehicles (trial):** Added random placements of decorative vehicles to the city on a trial basis. The post does not say whether players can interact with them or how long the trial will run.
+
+Source check: December 19, 2026 (verified as of December 19, 2026, Beijing time, UTC+8).
+
 <div class="sources">
 
 ## Sources
@@ -55,5 +64,6 @@ The [December 4, 2026 update](https://store.steampowered.com/news/app/4262460/vi
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055) (November 4, 2026)
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218) (November 13, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) (December 18, 2026)
 
 </div>

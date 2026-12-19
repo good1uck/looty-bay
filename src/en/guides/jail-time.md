@@ -45,6 +45,12 @@ In [Answering Your Most Frequently Asked Questions](https://store.steampowered.c
 
 The Federal Raid article names **authority** as one of the two things your assets are converted into. In the official pages we checked, Kefir does not explain what authority does, where it is shown, or whether it carries over. Treat any claims about authority from other sites as unconfirmed.
 
+## December 18, 2026 update: surrendering to the feds during a raid block
+
+Kefir's [December 18, 2026 update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) changed the rules for surrendering to the feds: when you turn yourself in while your base has an active **raid block**, a separate warning message now appears. If you surrender before your raid block expires, **the contents of your base may be dropped as loot, and their value will not count toward your jail time**. The post does not state how long a raid block lasts.
+
+Source check: December 19, 2026 (verified as of December 19, 2026, Beijing time, UTC+8).
+
 ## Not officially stated
 
 We found no official text on:
@@ -66,6 +72,7 @@ If Kefir publishes any of this, we will update this page and the [patch log](/en
 - [Help Center: What is the Federal Raid (Wipe)?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1346-what-is-the-federal-raid-wipe/)
 - [Help Center: How do I unlock new goods?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1365-how-do-i-unlock-new-goods/)
 - [Help Center: Which Server should you choose and how to get access?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) (December 18, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [ROB RUN: Update](https://store.steampowered.com/news/app/4262460/view/1850460853003599) (December 1, 2026)
 - [Patch notes, November 17, 2026](https://store.steampowered.com/news/app/4262460/view/1849458702693254)

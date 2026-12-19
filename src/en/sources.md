@@ -33,6 +33,8 @@ This site only treats the following as official. Fan wikis, videos, and third-pa
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528) (December 4, 2026)
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851729137113431) (December 10, 2026; experimental Solo mode, Mixed mode Solo bonus and cop count, cop gear and flashbangs, Most Wanted threshold)
 - [Hotfix](https://store.steampowered.com/news/app/4262460/view/1851729137119017) (December 11, 2026; city matchmaking by wipe age, 4 cops in Mixed mode)
+- [We made the finals!](https://store.steampowered.com/news/app/4262460/view/1852363463736765) (December 18, 2026; Steam Awards 2026 finalist in "Defies Description", voting closes January 2)
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) (December 18, 2026; small Christmas update, gift-box cargo & loot, holiday skin pack, Valuable Cargo event, trial decorative vehicles, 2-seat police car, consumable carry speed, cash/bank/mixed trader payment, barbed-wire damage zones, Eviction Right barter return, surrender-during-raid-block rules, raid-block item-destruction restriction)
 
 Pre-launch posts (before the November 4, 2026 Early Access launch; later patches may have changed details):
 

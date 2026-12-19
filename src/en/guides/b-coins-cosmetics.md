@@ -59,6 +59,12 @@ This is an entry requirement for a server type, with jail time as the alternativ
 
 The [ROB RUN Ban Policy](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1384-rob-run-ban-policy/) says “Making in-game purchases does not exempt a player from liability for violating the Rules, nor does it affect the application or scope of security measures.” It also lists “Selling or reselling in-game items and virtual currency, as well as offering or advertising such services” among violations that can lead to a ban. We have not found an official redeem-code or “free B-Coins” program; see [official codes](/en/guides/codes/).
 
+## December 18, 2026 update: holiday-themed skin pack
+
+Kefir's [December 18, 2026 Christmas update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) says: "Added a new holiday-themed skin pack." The post does not state its price, whether it costs B-Coins or real money, or which items are included.
+
+Source check: December 19, 2026 (verified as of December 19, 2026, Beijing time, UTC+8).
+
 ## Not officially published (as of this check)
 
 - Prices of B-Coin packs
@@ -84,5 +90,7 @@ Only when Kefir publishes more will we add it.
 - [I made a purchase, but haven't received it. What should I do?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1369-i-made-a-purchase-but-haven-t-received-it-what-should-i-do/) (Help Center)
 - [Where can I find my Steam receipt?](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1370-where-can-i-find-my-steam-receipt/) (Help Center)
 - [ROB RUN BAN POLICY](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1384-rob-run-ban-policy/) (Help Center)
+
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177) (December 18, 2026)
 
 </div>

@@ -43,6 +43,15 @@ permalink: /zh/guides/vehicles/
 
 [2026 年 12 月 4 日的更新](https://store.steampowered.com/news/app/4262460/view/1851095567578528)写明：Kefir “调整了载具与角色之间的碰撞处理方式”。公告没有说明原先如何、现在又如何，因此我们也不补充。
 
+## 2026 年 12 月 18 日更新说明
+
+[2026 年 12 月 18 日的更新](https://store.steampowered.com/news/app/4262460/view/1852363463737177)包含两项与载具相关的改动：
+
+- **标准警车座位数：** 标准警车（standard police car）的玩家座位数从 **4 座减少为 2 座**（另见[警察](/zh/guides/cops/)）。
+- **装饰性车辆（试验性质）：** 在城市中以试验性质加入了随机摆放的装饰性车辆。公告没有说明玩家能否与它们交互，也没有说明试验会持续多久。
+
+来源核对日期：2026 年 12 月 19 日（北京时间，UTC+8；verified as of December 19, 2026, Beijing time）。
+
 <div class="sources">
 
 ## 来源
@@ -55,5 +64,6 @@ permalink: /zh/guides/vehicles/
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)（2026 年 11 月 4 日）
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)（2026 年 11 月 13 日）
 - [Update](https://store.steampowered.com/news/app/4262460/view/1851095567578528)（2026 年 12 月 4 日）
+- [Update](https://store.steampowered.com/news/app/4262460/view/1852363463737177)（2026 年 12 月 18 日）
 
 </div>

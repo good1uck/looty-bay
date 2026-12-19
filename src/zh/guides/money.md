@@ -43,6 +43,12 @@ permalink: /zh/guides/money/
 
 现金只能存放在 [Lenny’s](https://kefirgames.helpshift.com/hc/en/14-rob-run/section/132-looting-and-robbing/)。赃物可以放进基地，但其他玩家可以来抄家。
 
+## 2026 年 12 月 18 日更新：现金、银行与混合支付
+
+Kefir 在[2026 年 12 月 18 日的更新](https://store.steampowered.com/news/app/4262460/view/1852363463737177)中写明：现在向商人（trader）购买物品或解锁人脉/关系（connections）时，可以自行选择优先使用**现金**还是**银行账户**付款，同时也提供**混合支付（mixed payment）**选项。同一次更新还在战利品中加入了可开启的礼盒（内含普通或高价值物品）以及若干更高稀有度的战利品，详见[更新日志](/zh/guides/updates-and-patch-log/)。
+
+来源核对日期：2026 年 12 月 19 日（北京时间，UTC+8；verified as of December 19, 2026, Beijing time）。
+
 ## 内购
 
 [B-Coins](https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1368-do-purchases-affect-gameplay/) 只能购买外观，不影响属性、平衡或进度。官方关于外观、清档和老手服（Veterans）消费门槛的说法，见 [B-Coins 与外观指南](/zh/guides/b-coins-cosmetics/)。
@@ -60,5 +66,7 @@ permalink: /zh/guides/money/
 - [Answering Your Most Frequently Asked Questions](https://store.steampowered.com/news/app/4262460/view/1849192144187218)
 - [First Changes & Server Schedule](https://store.steampowered.com/news/app/4262460/view/1848557880479055)
 - [Update，2026 年 12 月 10 日](https://store.steampowered.com/news/app/4262460/view/1851729137113431)
+
+- [Update，2026 年 12 月 18 日](https://store.steampowered.com/news/app/4262460/view/1852363463737177)
 
 </div>
